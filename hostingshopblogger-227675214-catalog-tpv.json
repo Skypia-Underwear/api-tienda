@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T06:16:21.000Z",
-  "timestamp_ms": 1795933067874,
+  "generated_at": "2026-11-29T18:16:15.877Z",
+  "timestamp_ms": 1795976273045,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -8628,14 +8628,14 @@
       "categoryName": "Remera",
       "parentCategory": "INDUMENTARIA",
       "brand": "QP",
-      "gender": "Unisex",
+      "gender": "UNISEX",
       "season": "VERANO",
       "style": "Urbano / Casual",
       "material": "Algodón Peinado",
-      "ageGroup": "",
-      "sizes": "Surtido,M,L,XL",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, M, L, XL",
       "colors": "Surtido",
-      "image": "https://drive.google.com/thumbnail?id=1UbAGfRvTn8t3vjMAVObtAvl2A6PAJU6X&sz=s600-rw",
+      "image": "https://drive.google.com/thumbnail?id=15Ug9-vfZuzQVAorLmBIsHbKU3U4oSGPo&sz=s600-rw",
       "variations": [
         {
           "variation_id": "REME2271-Surtido-Surtido-Skypia Underwear",
@@ -8698,7 +8698,7 @@
           "visible": false
         }
       ],
-      "lastUpdate": "2026-11-24T03:00:00.000Z",
+      "lastUpdate": "2026-11-29T17:36:16.832Z",
       "fecha_creacion": ""
     },
     {
