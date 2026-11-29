@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T17:31:16.245Z",
-  "timestamp_ms": 1795800793751,
+  "generated_at": "2026-11-29T06:16:21.000Z",
+  "timestamp_ms": 1795933067874,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -206,6 +206,14 @@
     },
     "Verde Militar": {
       "hex": "4B5320",
+      "textEdge": "White"
+    },
+    "CHRISTI": {
+      "hex": "65A616-8B4513",
+      "textEdge": "White"
+    },
+    "DEMIN": {
+      "hex": "124A6D",
       "textEdge": "White"
     }
   },
@@ -520,13 +528,13 @@
       "categoryName": "Boxer",
       "parentCategory": "ROPA INTERIOR",
       "brand": "UOMO",
-      "gender": "Hombre",
+      "gender": "HOMBRE",
       "season": "SIN-TEMPORADA",
       "style": "Estampado",
       "material": "Algodon y poliester",
-      "ageGroup": "",
-      "sizes": "Surtido,S,M,L,XL,XXL,3XL",
-      "colors": "Surtido",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, S, M, L, XL, XXL, 3XL, 4XL",
+      "colors": "Surtido, Bordo",
       "image": "https://drive.google.com/thumbnail?id=1UnN25mJQXFJw4QqmVmQpssJrMbg0r2WL&sz=s600-rw",
       "variations": [
         {
@@ -577,6 +585,69 @@
           "color": "Surtido",
           "size": "XXL",
           "stock": 50
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-4XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "4XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "XL",
+          "stock": 1
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-XXL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "XXL",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-3XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "3XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-4XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "4XL",
+          "stock": 1
         }
       ],
       "prices": [
@@ -585,33 +656,53 @@
           "variedad_id": "BOXE4793-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 4500,
-          "precio_unitario": 4500,
+          "precio": 5500,
+          "precio_unitario": 5500,
           "cantidad_minima": 1,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BOXE4793-Docena",
           "variedad_id": "BOXE4793-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 3500,
-          "precio_unitario": 3500,
+          "precio": 4000,
+          "precio_unitario": 4000,
           "cantidad_minima": 12,
-          "visible": false
+          "visible": true
+        },
+        {
+          "id": "BOXE4793-Combo",
+          "variedad_id": "BOXE4793-Combo",
+          "nombre": "Combo",
+          "variedad": "Combo",
+          "precio": 4375,
+          "precio_unitario": 4375,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "BOXE4793-Fardo",
+          "variedad_id": "BOXE4793-Fardo",
+          "nombre": "Fardo",
+          "variedad": "Fardo",
+          "precio": 4375,
+          "precio_unitario": 4375,
+          "cantidad_minima": 1,
+          "visible": true
         },
         {
           "id": "BOXE4793-Pack x3",
           "variedad_id": "BOXE4793-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
-          "precio": 4250,
-          "precio_unitario": 4250,
+          "precio": 4500,
+          "precio_unitario": 4500,
           "cantidad_minima": 3,
-          "visible": false
+          "visible": true
         }
       ],
-      "lastUpdate": "2026-04-10T03:00:00.000Z",
+      "lastUpdate": "2026-11-28T20:00:25.562Z",
       "fecha_creacion": ""
     },
     {
@@ -1038,7 +1129,7 @@
           "precio": 4680,
           "precio_unitario": 4680,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE5151-Docena",
@@ -1048,7 +1139,7 @@
           "precio": 3640,
           "precio_unitario": 3640,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE5151-Pack x3",
@@ -1058,7 +1149,7 @@
           "precio": 4420,
           "precio_unitario": 4420,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-04-21T03:00:00.000Z",
@@ -1389,7 +1480,7 @@
           "precio": 4500,
           "precio_unitario": 4500,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE7915-Docena",
@@ -1399,7 +1490,7 @@
           "precio": 3500,
           "precio_unitario": 3500,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE7915-Pack x3",
@@ -1409,7 +1500,7 @@
           "precio": 4250,
           "precio_unitario": 4250,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-09-18T03:00:00.000Z",
@@ -1621,7 +1712,7 @@
           "precio": 27000,
           "precio_unitario": 27000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMP8564-Docena",
@@ -1631,7 +1722,7 @@
           "precio": 21000,
           "precio_unitario": 21000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-08T03:00:00.000Z",
@@ -1738,7 +1829,7 @@
           "precio": 70000,
           "precio_unitario": 70000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CONJ6330-Docena",
@@ -1748,7 +1839,7 @@
           "precio": 63000,
           "precio_unitario": 63000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CONJ6330-Curva",
@@ -1758,7 +1849,7 @@
           "precio": 67500,
           "precio_unitario": 67500,
           "cantidad_minima": 4,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-05-22T03:00:00.000Z",
@@ -1879,7 +1970,7 @@
           "precio": 18000,
           "precio_unitario": 18000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG2883-Docena",
@@ -1889,7 +1980,7 @@
           "precio": 14000,
           "precio_unitario": 14000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG2883-Curva",
@@ -1899,7 +1990,7 @@
           "precio": 15000,
           "precio_unitario": 15000,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-04-06T03:00:00.000Z",
@@ -2020,7 +2111,7 @@
           "precio": 23400,
           "precio_unitario": 23400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG9403-Docena",
@@ -2030,7 +2121,7 @@
           "precio": 18200,
           "precio_unitario": 18200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG9403-Curva",
@@ -2040,7 +2131,7 @@
           "precio": 19500,
           "precio_unitario": 19500,
           "cantidad_minima": 7,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-14T03:00:00.000Z",
@@ -2091,7 +2182,7 @@
           "precio": 3600,
           "precio_unitario": 3600,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "MEDI4227-Docena",
@@ -2101,7 +2192,7 @@
           "precio": 2800,
           "precio_unitario": 2800,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "MEDI4227-Pack x3",
@@ -2111,7 +2202,7 @@
           "precio": 3400,
           "precio_unitario": 3400,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-04-21T03:00:00.000Z",
@@ -2748,7 +2839,7 @@
           "precio": 14400,
           "precio_unitario": 14400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT7095-Docena",
@@ -2758,7 +2849,7 @@
           "precio": 11200,
           "precio_unitario": 11200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT7095-Curva",
@@ -2768,7 +2859,7 @@
           "precio": 12000,
           "precio_unitario": 12000,
           "cantidad_minima": 5,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-04-07T03:00:00.000Z",
@@ -3015,7 +3106,7 @@
           "precio": 64800,
           "precio_unitario": 64800,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMP2546-Docena",
@@ -3025,7 +3116,7 @@
           "precio": 50400,
           "precio_unitario": 50400,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-08T03:00:00.000Z",
@@ -3237,7 +3328,7 @@
           "precio": 39600,
           "precio_unitario": 39600,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "SUET1224-Docena",
@@ -3247,7 +3338,7 @@
           "precio": 30800,
           "precio_unitario": 30800,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "SUET1224-Curva",
@@ -3257,7 +3348,7 @@
           "precio": 33000,
           "precio_unitario": 33000,
           "cantidad_minima": 4,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-09T03:00:00.000Z",
@@ -3469,7 +3560,7 @@
           "precio": 45000,
           "precio_unitario": 45000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "SUET9180-Docena",
@@ -3479,7 +3570,7 @@
           "precio": 35000,
           "precio_unitario": 35000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "SUET9180-Curva",
@@ -3489,7 +3580,7 @@
           "precio": 37500,
           "precio_unitario": 37500,
           "cantidad_minima": 4,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-09T03:00:00.000Z",
@@ -3820,7 +3911,7 @@
           "precio": 68400,
           "precio_unitario": 68400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMP9305-Docena",
@@ -3830,7 +3921,7 @@
           "precio": 53200,
           "precio_unitario": 53200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-09T03:00:00.000Z",
@@ -3909,7 +4000,7 @@
           "precio": 90000,
           "precio_unitario": 90000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMP5784-Docena",
@@ -3919,7 +4010,7 @@
           "precio": 70000,
           "precio_unitario": 70000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-10T03:00:00.000Z",
@@ -4040,7 +4131,7 @@
           "precio": 14400,
           "precio_unitario": 14400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CALZ3504-Docena",
@@ -4050,7 +4141,7 @@
           "precio": 11200,
           "precio_unitario": 11200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-10T03:00:00.000Z",
@@ -4332,7 +4423,7 @@
           "precio": 14400,
           "precio_unitario": 14400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT4725-Docena",
@@ -4342,7 +4433,7 @@
           "precio": 11200,
           "precio_unitario": 11200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT4725-Curva",
@@ -4352,7 +4443,7 @@
           "precio": 12000,
           "precio_unitario": 12000,
           "cantidad_minima": 4,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-10T03:00:00.000Z",
@@ -4557,7 +4648,7 @@
           "precio": 27000,
           "precio_unitario": 27000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG7126-Docena",
@@ -4567,7 +4658,7 @@
           "precio": 21000,
           "precio_unitario": 21000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG7126-Curva",
@@ -4577,7 +4668,7 @@
           "precio": 22500,
           "precio_unitario": 22500,
           "cantidad_minima": 5,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-13T03:00:00.000Z",
@@ -4726,7 +4817,7 @@
           "precio": 16200,
           "precio_unitario": 16200,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMI9176-Docena",
@@ -4736,7 +4827,7 @@
           "precio": 12600,
           "precio_unitario": 12600,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMI9176-Pack x3",
@@ -4746,7 +4837,7 @@
           "precio": 15300,
           "precio_unitario": 15300,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-25T03:00:00.000Z",
@@ -4881,7 +4972,7 @@
           "precio": 14400,
           "precio_unitario": 14400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CHAL1354-Curva",
@@ -4891,7 +4982,7 @@
           "precio": 12000,
           "precio_unitario": 12000,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-26T03:00:00.000Z",
@@ -5068,7 +5159,7 @@
           "precio": 16200,
           "precio_unitario": 16200,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMI1911-Docena",
@@ -5078,7 +5169,7 @@
           "precio": 12600,
           "precio_unitario": 12600,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMI1911-Pack x3",
@@ -5088,7 +5179,7 @@
           "precio": 15300,
           "precio_unitario": 15300,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-28T03:00:00.000Z",
@@ -5237,7 +5328,7 @@
           "precio": 46800,
           "precio_unitario": 46800,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT5738-Docena",
@@ -5247,7 +5338,7 @@
           "precio": 36400,
           "precio_unitario": 36400,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT5738-Curva",
@@ -5257,7 +5348,7 @@
           "precio": 39000,
           "precio_unitario": 39000,
           "cantidad_minima": 7,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-28T03:00:00.000Z",
@@ -5630,7 +5721,7 @@
           "precio": 25200,
           "precio_unitario": 25200,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME4798-Docena",
@@ -5640,7 +5731,7 @@
           "precio": 19600,
           "precio_unitario": 19600,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME4798-Curva",
@@ -5650,7 +5741,7 @@
           "precio": 21000,
           "precio_unitario": 21000,
           "cantidad_minima": 5,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-06-28T03:00:00.000Z",
@@ -5897,7 +5988,7 @@
           "precio": 68400,
           "precio_unitario": 68400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMP5671-Docena",
@@ -5907,7 +5998,7 @@
           "precio": 53200,
           "precio_unitario": 53200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-06T03:00:00.000Z",
@@ -6238,7 +6329,7 @@
           "precio": 39600,
           "precio_unitario": 39600,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG2618-Docena",
@@ -6248,7 +6339,7 @@
           "precio": 30800,
           "precio_unitario": 30800,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG2618-Curva",
@@ -6258,7 +6349,7 @@
           "precio": 33000,
           "precio_unitario": 33000,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-13T03:00:00.000Z",
@@ -6540,7 +6631,7 @@
           "precio": 54000,
           "precio_unitario": 54000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT3853-Docena",
@@ -6550,7 +6641,7 @@
           "precio": 42000,
           "precio_unitario": 42000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "PANT3853-Curva",
@@ -6560,7 +6651,7 @@
           "precio": 45000,
           "precio_unitario": 45000,
           "cantidad_minima": 4,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-22T03:00:00.000Z",
@@ -6849,7 +6940,7 @@
           "precio": 77400,
           "precio_unitario": 77400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMP7014-Docena",
@@ -6859,7 +6950,7 @@
           "precio": 60200,
           "precio_unitario": 60200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-22T03:00:00.000Z",
@@ -7092,7 +7183,7 @@
           "precio": 19800,
           "precio_unitario": 19800,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG1309-Docena",
@@ -7102,7 +7193,7 @@
           "precio": 15400,
           "precio_unitario": 15400,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG1309-Curva",
@@ -7112,7 +7203,7 @@
           "precio": 16500,
           "precio_unitario": 16500,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-22T03:00:00.000Z",
@@ -7205,7 +7296,7 @@
           "precio": 3960,
           "precio_unitario": 3960,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE8078-Docena",
@@ -7215,7 +7306,7 @@
           "precio": 3080,
           "precio_unitario": 3080,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE8078-Pack x3",
@@ -7225,7 +7316,7 @@
           "precio": 3740,
           "precio_unitario": 3740,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-22T03:00:00.000Z",
@@ -7311,7 +7402,7 @@
           "precio": 37800,
           "precio_unitario": 37800,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BERM2366-Docena",
@@ -7321,7 +7412,7 @@
           "precio": 29400,
           "precio_unitario": 29400,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BERM2366-Curva",
@@ -7331,7 +7422,7 @@
           "precio": 31500,
           "precio_unitario": 31500,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-22T03:00:00.000Z",
@@ -7417,7 +7508,7 @@
           "precio": 34200,
           "precio_unitario": 34200,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "SHOR2420-Docena",
@@ -7427,7 +7518,7 @@
           "precio": 26600,
           "precio_unitario": 26600,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "SHOR2420-Curva",
@@ -7437,7 +7528,7 @@
           "precio": 28500,
           "precio_unitario": 28500,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-22T03:00:00.000Z",
@@ -7516,7 +7607,7 @@
           "precio": 23400,
           "precio_unitario": 23400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CHOM6216-Docena",
@@ -7526,7 +7617,7 @@
           "precio": 18200,
           "precio_unitario": 18200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CHOM6216-Curva",
@@ -7536,7 +7627,7 @@
           "precio": 19500,
           "precio_unitario": 19500,
           "cantidad_minima": 5,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-07-24T03:00:00.000Z",
@@ -7550,8 +7641,8 @@
       "name": "clasic",
       "price": 2500,
       "minor_surcharge": 0,
-      "category": "BOXER",
-      "categoryName": "BOXER",
+      "category": "Boxer",
+      "categoryName": "Boxer",
       "parentCategory": "ROPA INTERIOR",
       "brand": "UOMO",
       "gender": "HOMBRE",
@@ -8056,7 +8147,7 @@
           "precio": 5500,
           "precio_unitario": 5500,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE7529-Docena",
@@ -8066,7 +8157,7 @@
           "precio": 4000,
           "precio_unitario": 4000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE7529-Combo",
@@ -8076,7 +8167,7 @@
           "precio": 4375,
           "precio_unitario": 4375,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE7529-Fardo",
@@ -8086,7 +8177,7 @@
           "precio": 4375,
           "precio_unitario": 4375,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE7529-Pack x3",
@@ -8096,7 +8187,7 @@
           "precio": 4500,
           "precio_unitario": 4500,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-09-03T02:43:01.290Z",
@@ -8110,8 +8201,8 @@
       "name": "Dragon ball",
       "price": 2500,
       "minor_surcharge": 0,
-      "category": "BOXER",
-      "categoryName": "BOXER",
+      "category": "Boxer",
+      "categoryName": "Boxer",
       "parentCategory": "ROPA INTERIOR",
       "brand": "UOMO",
       "gender": "HOMBRE",
@@ -8301,7 +8392,7 @@
           "precio": 5500,
           "precio_unitario": 5500,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE8950-Docena",
@@ -8311,7 +8402,7 @@
           "precio": 4000,
           "precio_unitario": 4000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BOXE8950-Pack x3",
@@ -8321,7 +8412,7 @@
           "precio": 4500,
           "precio_unitario": 4500,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-09-04T16:16:08.735Z",
@@ -8372,7 +8463,7 @@
           "precio": 10800,
           "precio_unitario": 10800,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME4447-Docena",
@@ -8382,7 +8473,7 @@
           "precio": 8400,
           "precio_unitario": 8400,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME4447-Curva",
@@ -8392,7 +8483,7 @@
           "precio": 9000,
           "precio_unitario": 9000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -8499,7 +8590,7 @@
           "precio": 13500,
           "precio_unitario": 13500,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME2161-Docena",
@@ -8509,7 +8600,7 @@
           "precio": 10500,
           "precio_unitario": 10500,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME2161-Curva",
@@ -8519,7 +8610,7 @@
           "precio": 11250,
           "precio_unitario": 11250,
           "cantidad_minima": 9,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -8584,7 +8675,7 @@
           "precio": 9900,
           "precio_unitario": 9900,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME2271-Docena",
@@ -8594,7 +8685,7 @@
           "precio": 7700,
           "precio_unitario": 7700,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME2271-Curva",
@@ -8604,7 +8695,7 @@
           "precio": 8250,
           "precio_unitario": 8250,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -8711,7 +8802,7 @@
           "precio": 9000,
           "precio_unitario": 9000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME9224-Docena",
@@ -8721,7 +8812,7 @@
           "precio": 7000,
           "precio_unitario": 7000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME9224-Curva",
@@ -8731,7 +8822,7 @@
           "precio": 7500,
           "precio_unitario": 7500,
           "cantidad_minima": 9,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -8838,7 +8929,7 @@
           "precio": 8100,
           "precio_unitario": 8100,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME7312-Docena",
@@ -8848,7 +8939,7 @@
           "precio": 6300,
           "precio_unitario": 6300,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME7312-Curva",
@@ -8858,7 +8949,7 @@
           "precio": 6750,
           "precio_unitario": 6750,
           "cantidad_minima": 9,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -8965,7 +9056,7 @@
           "precio": 9000,
           "precio_unitario": 9000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME7033-Docena",
@@ -8975,7 +9066,7 @@
           "precio": 7000,
           "precio_unitario": 7000,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME7033-Curva",
@@ -8985,7 +9076,7 @@
           "precio": 7500,
           "precio_unitario": 7500,
           "cantidad_minima": 9,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9036,7 +9127,7 @@
           "precio": 15300,
           "precio_unitario": 15300,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME4544-Docena",
@@ -9046,7 +9137,7 @@
           "precio": 11900,
           "precio_unitario": 11900,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME4544-Curva",
@@ -9056,7 +9147,7 @@
           "precio": 12750,
           "precio_unitario": 12750,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9142,7 +9233,7 @@
           "precio": 23400,
           "precio_unitario": 23400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BUZO3000-Docena",
@@ -9152,7 +9243,7 @@
           "precio": 18200,
           "precio_unitario": 18200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BUZO3000-Curva",
@@ -9162,7 +9253,7 @@
           "precio": 19500,
           "precio_unitario": 19500,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9220,7 +9311,7 @@
           "precio": 32400,
           "precio_unitario": 32400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMP1147-Docena",
@@ -9230,7 +9321,7 @@
           "precio": 25200,
           "precio_unitario": 25200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9281,7 +9372,7 @@
           "precio": 25200,
           "precio_unitario": 25200,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BUZO5374-Docena",
@@ -9291,7 +9382,7 @@
           "precio": 19600,
           "precio_unitario": 19600,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BUZO5374-Curva",
@@ -9301,7 +9392,7 @@
           "precio": 21000,
           "precio_unitario": 21000,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9408,7 +9499,7 @@
           "precio": 12600,
           "precio_unitario": 12600,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME8602-Docena",
@@ -9418,7 +9509,7 @@
           "precio": 9800,
           "precio_unitario": 9800,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "REME8602-Curva",
@@ -9428,7 +9519,7 @@
           "precio": 10500,
           "precio_unitario": 10500,
           "cantidad_minima": 9,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9535,7 +9626,7 @@
           "precio": 8100,
           "precio_unitario": 8100,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMI5175-Docena",
@@ -9545,7 +9636,7 @@
           "precio": 6300,
           "precio_unitario": 6300,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMI5175-Pack x3",
@@ -9555,7 +9646,7 @@
           "precio": 7650,
           "precio_unitario": 7650,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9662,7 +9753,7 @@
           "precio": 8100,
           "precio_unitario": 8100,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMI7351-Docena",
@@ -9672,7 +9763,7 @@
           "precio": 6300,
           "precio_unitario": 6300,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "CAMI7351-Pack x3",
@@ -9682,7 +9773,7 @@
           "precio": 7650,
           "precio_unitario": 7650,
           "cantidad_minima": 3,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9817,7 +9908,7 @@
           "precio": 16200,
           "precio_unitario": 16200,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG3785-Docena",
@@ -9827,7 +9918,7 @@
           "precio": 12600,
           "precio_unitario": 12600,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG3785-Curva",
@@ -9837,7 +9928,7 @@
           "precio": 13500,
           "precio_unitario": 13500,
           "cantidad_minima": 13,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -9972,7 +10063,7 @@
           "precio": 25200,
           "precio_unitario": 25200,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG3424-Docena",
@@ -9982,7 +10073,7 @@
           "precio": 19600,
           "precio_unitario": 19600,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "JOGG3424-Curva",
@@ -9992,7 +10083,7 @@
           "precio": 21000,
           "precio_unitario": 21000,
           "cantidad_minima": 13,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -10078,7 +10169,7 @@
           "precio": 32400,
           "precio_unitario": 32400,
           "cantidad_minima": 1,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BUZO9207-Docena",
@@ -10088,7 +10179,7 @@
           "precio": 25200,
           "precio_unitario": 25200,
           "cantidad_minima": 12,
-          "visible": true
+          "visible": false
         },
         {
           "id": "BUZO9207-Curva",
@@ -10098,10 +10189,592 @@
           "precio": 27000,
           "precio_unitario": 27000,
           "cantidad_minima": 6,
-          "visible": true
+          "visible": false
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "BOXE002",
+      "sku": "BOXE002",
+      "secondarySku": "",
+      "model": "Dragónball",
+      "name": "Dragónball",
+      "price": 2500,
+      "minor_surcharge": 0,
+      "category": "Boxer",
+      "categoryName": "Boxer",
+      "parentCategory": "ROPA INTERIOR",
+      "brand": "",
+      "gender": "HOMBRE",
+      "season": "SIN-TEMPORADA",
+      "style": "",
+      "material": "",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 4 al 14, S, M, L, XL, XXL, 3XL, 4XL",
+      "colors": "Surtido, Bordo",
+      "image": "",
+      "variations": [
+        {
+          "variation_id": "BOXE002-Surtido-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Surtido-1-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "1",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-2-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "2",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-3-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "3",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-5-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "5",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-7-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "7",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-9-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "9",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-14-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "14",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-16-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "16",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-18-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "18",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-4 al 14-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "4 al 14",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Surtido-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Surtido-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Surtido-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Surtido-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Surtido-XXL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "XXL",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Surtido-3XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "3XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Surtido-4XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "4XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Bordo-1-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "1",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-2-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "2",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-3-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "3",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-5-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "5",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-7-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "7",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-9-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "9",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-14-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "14",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-16-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "16",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-18-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "18",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-4 al 14-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "4 al 14",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE002-Bordo-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Bordo-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Bordo-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Bordo-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Bordo-XXL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "XXL",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Bordo-3XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "3XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE002-Bordo-4XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bordo",
+          "size": "4XL",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "BOXE002-Menor",
+          "variedad_id": "BOXE002-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 5500,
+          "precio_unitario": 5500,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "BOXE002-Docena",
+          "variedad_id": "BOXE002-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 4000,
+          "precio_unitario": 4000,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "BOXE002-Combo",
+          "variedad_id": "BOXE002-Combo",
+          "nombre": "Combo",
+          "variedad": "Combo",
+          "precio": 4375,
+          "precio_unitario": 4375,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "BOXE002-Fardo",
+          "variedad_id": "BOXE002-Fardo",
+          "nombre": "Fardo",
+          "variedad": "Fardo",
+          "precio": 4375,
+          "precio_unitario": 4375,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "BOXE002-Pack x3",
+          "variedad_id": "BOXE002-Pack x3",
+          "nombre": "Pack x3",
+          "variedad": "Pack x3",
+          "precio": 4500,
+          "precio_unitario": 4500,
+          "cantidad_minima": 3,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-11-28T19:55:52.436Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "CHAL5451",
+      "sku": "CHAL5451",
+      "secondarySku": "",
+      "model": "Sin manga",
+      "name": "Sin manga",
+      "price": 21000,
+      "minor_surcharge": 0,
+      "category": "Chaleco",
+      "categoryName": "Chaleco",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "YD",
+      "gender": "UNISEX",
+      "season": "INVIERNO",
+      "style": "Combinado",
+      "material": "CIRE",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, S, M, L, XL, 2XL",
+      "colors": "Surtido, Rosa fuerte, Gris",
+      "image": "https://lh3.googleusercontent.com/d/1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332",
+      "variations": [
+        {
+          "variation_id": "CHAL5451-Surtido-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Surtido-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Surtido-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Surtido-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Surtido-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Surtido-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Rosa fuerte-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa fuerte",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Rosa fuerte-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa fuerte",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Rosa fuerte-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa fuerte",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Rosa fuerte-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa fuerte",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Rosa fuerte-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa fuerte",
+          "size": "XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Rosa fuerte-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa fuerte",
+          "size": "2XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Gris-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Gris-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Gris-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Gris-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Gris-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "XL",
+          "stock": 10
+        },
+        {
+          "variation_id": "CHAL5451-Gris-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "2XL",
+          "stock": 10
+        }
+      ],
+      "prices": [
+        {
+          "id": "CHAL5451-Menor",
+          "variedad_id": "CHAL5451-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 46200,
+          "precio_unitario": 46200,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "CHAL5451-Curva",
+          "variedad_id": "CHAL5451-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 38850,
+          "precio_unitario": 38850,
+          "cantidad_minima": 6,
+          "visible": true
+        },
+        {
+          "id": "CHAL5451-Media-Docena",
+          "variedad_id": "CHAL5451-Media-Docena",
+          "nombre": "Media-Docena",
+          "variedad": "Media-Docena",
+          "precio": 35700,
+          "precio_unitario": 35700,
+          "cantidad_minima": 6,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-11-28T21:36:01.587Z",
       "fecha_creacion": ""
     }
   ],
@@ -11226,30 +11899,50 @@
         "variedad_id": "BOXE4793-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 4500,
-        "precio_unitario": 4500,
+        "precio": 5500,
+        "precio_unitario": 5500,
         "cantidad_minima": 1,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BOXE4793-Docena",
         "variedad_id": "BOXE4793-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 3500,
-        "precio_unitario": 3500,
+        "precio": 4000,
+        "precio_unitario": 4000,
         "cantidad_minima": 12,
-        "visible": false
+        "visible": true
+      },
+      {
+        "id": "BOXE4793-Combo",
+        "variedad_id": "BOXE4793-Combo",
+        "nombre": "Combo",
+        "variedad": "Combo",
+        "precio": 4375,
+        "precio_unitario": 4375,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "BOXE4793-Fardo",
+        "variedad_id": "BOXE4793-Fardo",
+        "nombre": "Fardo",
+        "variedad": "Fardo",
+        "precio": 4375,
+        "precio_unitario": 4375,
+        "cantidad_minima": 1,
+        "visible": true
       },
       {
         "id": "BOXE4793-Pack x3",
         "variedad_id": "BOXE4793-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
-        "precio": 4250,
-        "precio_unitario": 4250,
+        "precio": 4500,
+        "precio_unitario": 4500,
         "cantidad_minima": 3,
-        "visible": false
+        "visible": true
       }
     ],
     "BOXE4797": [
@@ -11293,7 +11986,7 @@
         "precio": 4680,
         "precio_unitario": 4680,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE5151-Docena",
@@ -11303,7 +11996,7 @@
         "precio": 3640,
         "precio_unitario": 3640,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE5151-Pack x3",
@@ -11313,7 +12006,7 @@
         "precio": 4420,
         "precio_unitario": 4420,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "BOXE7915": [
@@ -11325,7 +12018,7 @@
         "precio": 4500,
         "precio_unitario": 4500,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE7915-Docena",
@@ -11335,7 +12028,7 @@
         "precio": 3500,
         "precio_unitario": 3500,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE7915-Pack x3",
@@ -11345,7 +12038,7 @@
         "precio": 4250,
         "precio_unitario": 4250,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "CALZ3504": [
@@ -11357,7 +12050,7 @@
         "precio": 14400,
         "precio_unitario": 14400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CALZ3504-Docena",
@@ -11367,7 +12060,7 @@
         "precio": 11200,
         "precio_unitario": 11200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMP2546": [
@@ -11379,7 +12072,7 @@
         "precio": 64800,
         "precio_unitario": 64800,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMP2546-Docena",
@@ -11389,7 +12082,7 @@
         "precio": 50400,
         "precio_unitario": 50400,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMP5784": [
@@ -11401,7 +12094,7 @@
         "precio": 90000,
         "precio_unitario": 90000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMP5784-Docena",
@@ -11411,7 +12104,7 @@
         "precio": 70000,
         "precio_unitario": 70000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMP8564": [
@@ -11423,7 +12116,7 @@
         "precio": 27000,
         "precio_unitario": 27000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMP8564-Docena",
@@ -11433,7 +12126,7 @@
         "precio": 21000,
         "precio_unitario": 21000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMP9305": [
@@ -11445,7 +12138,7 @@
         "precio": 68400,
         "precio_unitario": 68400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMP9305-Docena",
@@ -11455,7 +12148,7 @@
         "precio": 53200,
         "precio_unitario": 53200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       }
     ],
     "CONJ6330": [
@@ -11467,7 +12160,7 @@
         "precio": 70000,
         "precio_unitario": 70000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CONJ6330-Docena",
@@ -11477,7 +12170,7 @@
         "precio": 63000,
         "precio_unitario": 63000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CONJ6330-Curva",
@@ -11487,7 +12180,7 @@
         "precio": 67500,
         "precio_unitario": 67500,
         "cantidad_minima": 4,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG2883": [
@@ -11499,7 +12192,7 @@
         "precio": 18000,
         "precio_unitario": 18000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG2883-Docena",
@@ -11509,7 +12202,7 @@
         "precio": 14000,
         "precio_unitario": 14000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG2883-Curva",
@@ -11519,7 +12212,7 @@
         "precio": 15000,
         "precio_unitario": 15000,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG7126": [
@@ -11531,7 +12224,7 @@
         "precio": 27000,
         "precio_unitario": 27000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG7126-Docena",
@@ -11541,7 +12234,7 @@
         "precio": 21000,
         "precio_unitario": 21000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG7126-Curva",
@@ -11551,7 +12244,7 @@
         "precio": 22500,
         "precio_unitario": 22500,
         "cantidad_minima": 5,
-        "visible": true
+        "visible": false
       }
     ],
     "MEDI4227": [
@@ -11563,7 +12256,7 @@
         "precio": 3600,
         "precio_unitario": 3600,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "MEDI4227-Docena",
@@ -11573,7 +12266,7 @@
         "precio": 2800,
         "precio_unitario": 2800,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "MEDI4227-Pack x3",
@@ -11583,7 +12276,7 @@
         "precio": 3400,
         "precio_unitario": 3400,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "PANT4725": [
@@ -11595,7 +12288,7 @@
         "precio": 14400,
         "precio_unitario": 14400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT4725-Docena",
@@ -11605,7 +12298,7 @@
         "precio": 11200,
         "precio_unitario": 11200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT4725-Curva",
@@ -11615,7 +12308,7 @@
         "precio": 12000,
         "precio_unitario": 12000,
         "cantidad_minima": 4,
-        "visible": true
+        "visible": false
       }
     ],
     "PANT7095": [
@@ -11627,7 +12320,7 @@
         "precio": 14400,
         "precio_unitario": 14400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT7095-Docena",
@@ -11637,7 +12330,7 @@
         "precio": 11200,
         "precio_unitario": 11200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT7095-Curva",
@@ -11647,7 +12340,7 @@
         "precio": 12000,
         "precio_unitario": 12000,
         "cantidad_minima": 5,
-        "visible": true
+        "visible": false
       }
     ],
     "SUET1224": [
@@ -11659,7 +12352,7 @@
         "precio": 39600,
         "precio_unitario": 39600,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "SUET1224-Docena",
@@ -11669,7 +12362,7 @@
         "precio": 30800,
         "precio_unitario": 30800,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "SUET1224-Curva",
@@ -11679,7 +12372,7 @@
         "precio": 33000,
         "precio_unitario": 33000,
         "cantidad_minima": 4,
-        "visible": true
+        "visible": false
       }
     ],
     "SUET9180": [
@@ -11691,7 +12384,7 @@
         "precio": 45000,
         "precio_unitario": 45000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "SUET9180-Docena",
@@ -11701,7 +12394,7 @@
         "precio": 35000,
         "precio_unitario": 35000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "SUET9180-Curva",
@@ -11711,7 +12404,7 @@
         "precio": 37500,
         "precio_unitario": 37500,
         "cantidad_minima": 4,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMI9176": [
@@ -11723,7 +12416,7 @@
         "precio": 16200,
         "precio_unitario": 16200,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMI9176-Docena",
@@ -11733,7 +12426,7 @@
         "precio": 12600,
         "precio_unitario": 12600,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMI9176-Pack x3",
@@ -11743,7 +12436,7 @@
         "precio": 15300,
         "precio_unitario": 15300,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "CHAL1354": [
@@ -11755,7 +12448,7 @@
         "precio": 14400,
         "precio_unitario": 14400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CHAL1354-Curva",
@@ -11765,7 +12458,7 @@
         "precio": 12000,
         "precio_unitario": 12000,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMI1911": [
@@ -11777,7 +12470,7 @@
         "precio": 16200,
         "precio_unitario": 16200,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMI1911-Docena",
@@ -11787,7 +12480,7 @@
         "precio": 12600,
         "precio_unitario": 12600,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMI1911-Pack x3",
@@ -11797,7 +12490,7 @@
         "precio": 15300,
         "precio_unitario": 15300,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "PANT5738": [
@@ -11809,7 +12502,7 @@
         "precio": 46800,
         "precio_unitario": 46800,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT5738-Docena",
@@ -11819,7 +12512,7 @@
         "precio": 36400,
         "precio_unitario": 36400,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT5738-Curva",
@@ -11829,7 +12522,7 @@
         "precio": 39000,
         "precio_unitario": 39000,
         "cantidad_minima": 7,
-        "visible": true
+        "visible": false
       }
     ],
     "REME4798": [
@@ -11841,7 +12534,7 @@
         "precio": 25200,
         "precio_unitario": 25200,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME4798-Docena",
@@ -11851,7 +12544,7 @@
         "precio": 19600,
         "precio_unitario": 19600,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME4798-Curva",
@@ -11861,7 +12554,7 @@
         "precio": 21000,
         "precio_unitario": 21000,
         "cantidad_minima": 5,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMP5671": [
@@ -11873,7 +12566,7 @@
         "precio": 68400,
         "precio_unitario": 68400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMP5671-Docena",
@@ -11883,7 +12576,7 @@
         "precio": 53200,
         "precio_unitario": 53200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG2618": [
@@ -11895,7 +12588,7 @@
         "precio": 39600,
         "precio_unitario": 39600,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG2618-Docena",
@@ -11905,7 +12598,7 @@
         "precio": 30800,
         "precio_unitario": 30800,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG2618-Curva",
@@ -11915,7 +12608,7 @@
         "precio": 33000,
         "precio_unitario": 33000,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG9403": [
@@ -11927,7 +12620,7 @@
         "precio": 23400,
         "precio_unitario": 23400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG9403-Docena",
@@ -11937,7 +12630,7 @@
         "precio": 18200,
         "precio_unitario": 18200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG9403-Curva",
@@ -11947,7 +12640,7 @@
         "precio": 19500,
         "precio_unitario": 19500,
         "cantidad_minima": 7,
-        "visible": true
+        "visible": false
       }
     ],
     "PANT3853": [
@@ -11959,7 +12652,7 @@
         "precio": 54000,
         "precio_unitario": 54000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT3853-Docena",
@@ -11969,7 +12662,7 @@
         "precio": 42000,
         "precio_unitario": 42000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "PANT3853-Curva",
@@ -11979,7 +12672,7 @@
         "precio": 45000,
         "precio_unitario": 45000,
         "cantidad_minima": 4,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMP7014": [
@@ -11991,7 +12684,7 @@
         "precio": 77400,
         "precio_unitario": 77400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMP7014-Docena",
@@ -12001,7 +12694,7 @@
         "precio": 60200,
         "precio_unitario": 60200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG1309": [
@@ -12013,7 +12706,7 @@
         "precio": 19800,
         "precio_unitario": 19800,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG1309-Docena",
@@ -12023,7 +12716,7 @@
         "precio": 15400,
         "precio_unitario": 15400,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG1309-Curva",
@@ -12033,7 +12726,7 @@
         "precio": 16500,
         "precio_unitario": 16500,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "BOXE8078": [
@@ -12045,7 +12738,7 @@
         "precio": 3960,
         "precio_unitario": 3960,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE8078-Docena",
@@ -12055,7 +12748,7 @@
         "precio": 3080,
         "precio_unitario": 3080,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE8078-Pack x3",
@@ -12065,7 +12758,7 @@
         "precio": 3740,
         "precio_unitario": 3740,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "BERM2366": [
@@ -12077,7 +12770,7 @@
         "precio": 37800,
         "precio_unitario": 37800,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BERM2366-Docena",
@@ -12087,7 +12780,7 @@
         "precio": 29400,
         "precio_unitario": 29400,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BERM2366-Curva",
@@ -12097,7 +12790,7 @@
         "precio": 31500,
         "precio_unitario": 31500,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "SHOR2420": [
@@ -12109,7 +12802,7 @@
         "precio": 34200,
         "precio_unitario": 34200,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "SHOR2420-Docena",
@@ -12119,7 +12812,7 @@
         "precio": 26600,
         "precio_unitario": 26600,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "SHOR2420-Curva",
@@ -12129,7 +12822,7 @@
         "precio": 28500,
         "precio_unitario": 28500,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "CHOM6216": [
@@ -12141,7 +12834,7 @@
         "precio": 23400,
         "precio_unitario": 23400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CHOM6216-Docena",
@@ -12151,7 +12844,7 @@
         "precio": 18200,
         "precio_unitario": 18200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CHOM6216-Curva",
@@ -12161,7 +12854,7 @@
         "precio": 19500,
         "precio_unitario": 19500,
         "cantidad_minima": 5,
-        "visible": true
+        "visible": false
       }
     ],
     "BOXE7529": [
@@ -12173,7 +12866,7 @@
         "precio": 5500,
         "precio_unitario": 5500,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE7529-Docena",
@@ -12183,7 +12876,7 @@
         "precio": 4000,
         "precio_unitario": 4000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE7529-Combo",
@@ -12193,7 +12886,7 @@
         "precio": 4375,
         "precio_unitario": 4375,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE7529-Fardo",
@@ -12203,7 +12896,7 @@
         "precio": 4375,
         "precio_unitario": 4375,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE7529-Pack x3",
@@ -12213,7 +12906,7 @@
         "precio": 4500,
         "precio_unitario": 4500,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "BOXE8950": [
@@ -12225,7 +12918,7 @@
         "precio": 5500,
         "precio_unitario": 5500,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE8950-Docena",
@@ -12235,7 +12928,7 @@
         "precio": 4000,
         "precio_unitario": 4000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BOXE8950-Pack x3",
@@ -12245,7 +12938,7 @@
         "precio": 4500,
         "precio_unitario": 4500,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "REME4447": [
@@ -12257,7 +12950,7 @@
         "precio": 10800,
         "precio_unitario": 10800,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME4447-Docena",
@@ -12267,7 +12960,7 @@
         "precio": 8400,
         "precio_unitario": 8400,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME4447-Curva",
@@ -12277,7 +12970,7 @@
         "precio": 9000,
         "precio_unitario": 9000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       }
     ],
     "REME2161": [
@@ -12289,7 +12982,7 @@
         "precio": 13500,
         "precio_unitario": 13500,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME2161-Docena",
@@ -12299,7 +12992,7 @@
         "precio": 10500,
         "precio_unitario": 10500,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME2161-Curva",
@@ -12309,7 +13002,7 @@
         "precio": 11250,
         "precio_unitario": 11250,
         "cantidad_minima": 9,
-        "visible": true
+        "visible": false
       }
     ],
     "REME2271": [
@@ -12321,7 +13014,7 @@
         "precio": 9900,
         "precio_unitario": 9900,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME2271-Docena",
@@ -12331,7 +13024,7 @@
         "precio": 7700,
         "precio_unitario": 7700,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME2271-Curva",
@@ -12341,7 +13034,7 @@
         "precio": 8250,
         "precio_unitario": 8250,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "REME9224": [
@@ -12353,7 +13046,7 @@
         "precio": 9000,
         "precio_unitario": 9000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME9224-Docena",
@@ -12363,7 +13056,7 @@
         "precio": 7000,
         "precio_unitario": 7000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME9224-Curva",
@@ -12373,7 +13066,7 @@
         "precio": 7500,
         "precio_unitario": 7500,
         "cantidad_minima": 9,
-        "visible": true
+        "visible": false
       }
     ],
     "REME7312": [
@@ -12385,7 +13078,7 @@
         "precio": 8100,
         "precio_unitario": 8100,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME7312-Docena",
@@ -12395,7 +13088,7 @@
         "precio": 6300,
         "precio_unitario": 6300,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME7312-Curva",
@@ -12405,7 +13098,7 @@
         "precio": 6750,
         "precio_unitario": 6750,
         "cantidad_minima": 9,
-        "visible": true
+        "visible": false
       }
     ],
     "REME7033": [
@@ -12417,7 +13110,7 @@
         "precio": 9000,
         "precio_unitario": 9000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME7033-Docena",
@@ -12427,7 +13120,7 @@
         "precio": 7000,
         "precio_unitario": 7000,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME7033-Curva",
@@ -12437,7 +13130,7 @@
         "precio": 7500,
         "precio_unitario": 7500,
         "cantidad_minima": 9,
-        "visible": true
+        "visible": false
       }
     ],
     "REME4544": [
@@ -12449,7 +13142,7 @@
         "precio": 15300,
         "precio_unitario": 15300,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME4544-Docena",
@@ -12459,7 +13152,7 @@
         "precio": 11900,
         "precio_unitario": 11900,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME4544-Curva",
@@ -12469,7 +13162,7 @@
         "precio": 12750,
         "precio_unitario": 12750,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       }
     ],
     "BUZO3000": [
@@ -12481,7 +13174,7 @@
         "precio": 23400,
         "precio_unitario": 23400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BUZO3000-Docena",
@@ -12491,7 +13184,7 @@
         "precio": 18200,
         "precio_unitario": 18200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BUZO3000-Curva",
@@ -12501,7 +13194,7 @@
         "precio": 19500,
         "precio_unitario": 19500,
         "cantidad_minima": 6,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMP1147": [
@@ -12513,7 +13206,7 @@
         "precio": 32400,
         "precio_unitario": 32400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMP1147-Docena",
@@ -12523,7 +13216,7 @@
         "precio": 25200,
         "precio_unitario": 25200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       }
     ],
     "BUZO5374": [
@@ -12535,7 +13228,7 @@
         "precio": 25200,
         "precio_unitario": 25200,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BUZO5374-Docena",
@@ -12545,7 +13238,7 @@
         "precio": 19600,
         "precio_unitario": 19600,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BUZO5374-Curva",
@@ -12555,7 +13248,7 @@
         "precio": 21000,
         "precio_unitario": 21000,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       }
     ],
     "REME8602": [
@@ -12567,7 +13260,7 @@
         "precio": 12600,
         "precio_unitario": 12600,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME8602-Docena",
@@ -12577,7 +13270,7 @@
         "precio": 9800,
         "precio_unitario": 9800,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "REME8602-Curva",
@@ -12587,7 +13280,7 @@
         "precio": 10500,
         "precio_unitario": 10500,
         "cantidad_minima": 9,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMI5175": [
@@ -12599,7 +13292,7 @@
         "precio": 8100,
         "precio_unitario": 8100,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMI5175-Docena",
@@ -12609,7 +13302,7 @@
         "precio": 6300,
         "precio_unitario": 6300,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMI5175-Pack x3",
@@ -12619,7 +13312,7 @@
         "precio": 7650,
         "precio_unitario": 7650,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "CAMI7351": [
@@ -12631,7 +13324,7 @@
         "precio": 8100,
         "precio_unitario": 8100,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMI7351-Docena",
@@ -12641,7 +13334,7 @@
         "precio": 6300,
         "precio_unitario": 6300,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "CAMI7351-Pack x3",
@@ -12651,7 +13344,7 @@
         "precio": 7650,
         "precio_unitario": 7650,
         "cantidad_minima": 3,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG3785": [
@@ -12663,7 +13356,7 @@
         "precio": 16200,
         "precio_unitario": 16200,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG3785-Docena",
@@ -12673,7 +13366,7 @@
         "precio": 12600,
         "precio_unitario": 12600,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG3785-Curva",
@@ -12683,7 +13376,7 @@
         "precio": 13500,
         "precio_unitario": 13500,
         "cantidad_minima": 13,
-        "visible": true
+        "visible": false
       }
     ],
     "JOGG3424": [
@@ -12695,7 +13388,7 @@
         "precio": 25200,
         "precio_unitario": 25200,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG3424-Docena",
@@ -12705,7 +13398,7 @@
         "precio": 19600,
         "precio_unitario": 19600,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "JOGG3424-Curva",
@@ -12715,7 +13408,7 @@
         "precio": 21000,
         "precio_unitario": 21000,
         "cantidad_minima": 13,
-        "visible": true
+        "visible": false
       }
     ],
     "BUZO9207": [
@@ -12727,7 +13420,7 @@
         "precio": 32400,
         "precio_unitario": 32400,
         "cantidad_minima": 1,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BUZO9207-Docena",
@@ -12737,7 +13430,7 @@
         "precio": 25200,
         "precio_unitario": 25200,
         "cantidad_minima": 12,
-        "visible": true
+        "visible": false
       },
       {
         "id": "BUZO9207-Curva",
@@ -12746,6 +13439,90 @@
         "variedad": "Curva",
         "precio": 27000,
         "precio_unitario": 27000,
+        "cantidad_minima": 6,
+        "visible": false
+      }
+    ],
+    "BOXE002": [
+      {
+        "id": "BOXE002-Menor",
+        "variedad_id": "BOXE002-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 5500,
+        "precio_unitario": 5500,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "BOXE002-Docena",
+        "variedad_id": "BOXE002-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 4000,
+        "precio_unitario": 4000,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "BOXE002-Combo",
+        "variedad_id": "BOXE002-Combo",
+        "nombre": "Combo",
+        "variedad": "Combo",
+        "precio": 4375,
+        "precio_unitario": 4375,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "BOXE002-Fardo",
+        "variedad_id": "BOXE002-Fardo",
+        "nombre": "Fardo",
+        "variedad": "Fardo",
+        "precio": 4375,
+        "precio_unitario": 4375,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "BOXE002-Pack x3",
+        "variedad_id": "BOXE002-Pack x3",
+        "nombre": "Pack x3",
+        "variedad": "Pack x3",
+        "precio": 4500,
+        "precio_unitario": 4500,
+        "cantidad_minima": 3,
+        "visible": true
+      }
+    ],
+    "CHAL5451": [
+      {
+        "id": "CHAL5451-Menor",
+        "variedad_id": "CHAL5451-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 46200,
+        "precio_unitario": 46200,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "CHAL5451-Curva",
+        "variedad_id": "CHAL5451-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 38850,
+        "precio_unitario": 38850,
+        "cantidad_minima": 6,
+        "visible": true
+      },
+      {
+        "id": "CHAL5451-Media-Docena",
+        "variedad_id": "CHAL5451-Media-Docena",
+        "nombre": "Media-Docena",
+        "variedad": "Media-Docena",
+        "precio": 35700,
+        "precio_unitario": 35700,
         "cantidad_minima": 6,
         "visible": true
       }
