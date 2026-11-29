@@ -846,7 +846,7 @@
               "codigo": 11,
               "categoria": "Chaleco",
               "nombre": "CHAL5451",
-              "carpeta_id": "14o1yvQJJ8bn8b5Kg-68YhklTtU-Vndxl",
+              "carpeta_id": "1d5aVomMpu7qA81nSUmZJvSxZFWYfyKv7",
               "descripcion": {
                 "modelo": {
                   "label": "Modelo",
@@ -1198,5 +1198,5 @@
     "banco": "Mercado Pago"
   },
   "aplicar_marca_agua": false,
-  "timestamp_ms": 1795905175232
+  "timestamp_ms": 1795949294755
 }
