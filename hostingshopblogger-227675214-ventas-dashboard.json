@@ -2734,63 +2734,6 @@
           "montoIva": 0
         },
         {
-          "id": "VTA_TEST_SIM_ENT_15_182bd3",
-          "fecha": "2026-09-01 20:57",
-          "origen": "Pedido Local",
-          "estado": "ENTREGADO",
-          "total": 19000,
-          "clienteId": "CLI_TEST_SIM",
-          "nombreCliente": "Publico General",
-          "clienteInfo": {
-            "id": "CLI_TEST_SIM",
-            "nombre": "Publico General",
-            "celular": "",
-            "email": ""
-          },
-          "celularCliente": "",
-          "emailCliente": "",
-          "tiendaId": "Skypia Underwear",
-          "metodoPago": "EFECTIVO",
-          "cajaId": "CR_TEST_SIM_Q_3_ce0284ef",
-          "asesor": "skypia.underwear@gmail.com",
-          "fechaCaja": "2026-10-06",
-          "bancoTransferencia": "N/A",
-          "aliasTransferencia": "N/A",
-          "costoEnvio": 0,
-          "recargoTransferencia": 0,
-          "recargoMenor": 0,
-          "detalles": [
-            {
-              "id": "VTA_TEST_SIM_ENT_15_182bd3-71",
-              "descripcion": "PRD_TEST_SIM",
-              "cantidad": 1,
-              "precioUnitario": 19000,
-              "subtotal": 19000,
-              "tipoPrecio": "N/A",
-              "productoId": "PRD_TEST_SIM",
-              "color": "N/A",
-              "talle": "N/A",
-              "variedadId": ""
-            }
-          ],
-          "pagoEfectivo": 0,
-          "montoProductos": 19000,
-          "subtotal": 19000,
-          "tipoVenta": "LOCAL",
-          "compraMinima": 0,
-          "pagoMixto": false,
-          "desactivarRecargoTransferencia": false,
-          "tipoComprobante": "TICKET_COMUN",
-          "estadoFacturacion": "NO_FISCAL",
-          "puntoVenta": "",
-          "numeroComprobante": "",
-          "cae": "",
-          "caeVencimiento": "",
-          "facturaPdfUrl": "",
-          "netoGravado": 0,
-          "montoIva": 0
-        },
-        {
           "id": "VTA_TEST_SIM_CAN_21_b97359",
           "fecha": "2026-10-17 20:57",
           "origen": "Pedido Local",
@@ -3059,7 +3002,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.1.35",
+        "printerIp": "192.168.1.34",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": true,
         "afipUserToken": "",
@@ -3233,5 +3176,5 @@
     "BUZO9207": "https://drive.google.com/thumbnail?id=1lgMZGPa_H5s1yq6b52Unp6ctSUWN9HYM&sz=s600-rw",
     "CHAL5451": "https://lh3.googleusercontent.com/d/1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332"
   },
-  "timestamp_ms": 1795997259669
+  "timestamp_ms": 1796040511604
 }
