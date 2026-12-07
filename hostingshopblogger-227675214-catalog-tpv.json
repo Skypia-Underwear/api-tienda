@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T20:01:18.226Z",
-  "timestamp_ms": 1796587388882,
+  "generated_at": "2026-12-07T08:16:34.638Z",
+  "timestamp_ms": 1796631466873,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -31,7 +31,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.1.34",
+        "printerIp": "192.168.0.3",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": true,
         "afipUserToken": "",
@@ -612,7 +612,7 @@
           "store_id": "Skypia Underwear",
           "color": "Bordo",
           "size": "M",
-          "stock": 10
+          "stock": 8
         },
         {
           "variation_id": "BOXE4793-Bordo-L-Skypia Underwear",
