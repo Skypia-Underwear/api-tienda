@@ -341,6 +341,71 @@
           "facturaPdfUrl": "",
           "netoGravado": 0,
           "montoIva": 0
+        },
+        {
+          "id": "2f17ee32",
+          "fecha": "2026-12-06 17:13",
+          "origen": "Pedido Local",
+          "estado": "ENTREGADO",
+          "total": 10000,
+          "clienteId": "CLI001",
+          "nombreCliente": "Publico General",
+          "clienteInfo": {
+            "id": "CLI001",
+            "nombre": "Publico General",
+            "celular": "",
+            "email": "",
+            "cuit": "",
+            "condicionFiscal": "Consumidor Final",
+            "tipoEnvio": "RETIRO TIENDA",
+            "agenciaEnvio": "RETIRO TIENDA",
+            "cp": "",
+            "localidad": "",
+            "provincia": "Buenos Aires",
+            "direccion": ""
+          },
+          "celularCliente": "",
+          "emailCliente": "",
+          "tiendaId": "Skypia Underwear",
+          "metodoPago": "Efectivo",
+          "cajaId": "214a8e94",
+          "asesor": "CARLOS ANGEL",
+          "fechaCaja": "2026-12-06",
+          "bancoTransferencia": "N/A",
+          "aliasTransferencia": "N/A",
+          "costoEnvio": 0,
+          "recargoTransferencia": 0,
+          "recargoMenor": 8000,
+          "detalles": [
+            {
+              "id": "2f17ee32-2",
+              "descripcion": "BOXE4793-Bordo-M-Skypia Underwear",
+              "cantidad": 2,
+              "precioUnitario": 2500,
+              "subtotal": 5000,
+              "tipoPrecio": "N/A",
+              "productoId": "BOXE4793",
+              "color": "Bordo",
+              "talle": "M",
+              "variedadId": "BOXE4793-Bordo-M-Skypia Underwear"
+            }
+          ],
+          "pagoEfectivo": 0,
+          "montoProductos": 5000,
+          "subtotal": 10000,
+          "tipoVenta": "DIRECTA",
+          "compraMinima": 3,
+          "pagoMixto": false,
+          "desactivarRecargoTransferencia": false,
+          "tipoComprobante": "TICKET_COMUN",
+          "estadoFacturacion": "NO_FISCAL",
+          "puntoVenta": "",
+          "numeroComprobante": "",
+          "cae": "",
+          "caeVencimiento": "",
+          "facturaPdfUrl": "",
+          "netoGravado": 0,
+          "montoIva": 0
         }
       ]
     }
@@ -386,7 +451,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.1.34",
+        "printerIp": "192.168.0.3",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": true,
         "afipUserToken": "",
@@ -502,5 +567,5 @@
     "BUZO9207": "https://drive.google.com/thumbnail?id=1lgMZGPa_H5s1yq6b52Unp6ctSUWN9HYM&sz=s600-rw",
     "CHAL5451": "https://lh3.googleusercontent.com/d/1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332"
   },
-  "timestamp_ms": 1796587659649
+  "timestamp_ms": 1796630869428
 }
