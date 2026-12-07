@@ -475,7 +475,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "265",
+                  "valor": "263",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -651,7 +651,7 @@
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
+                          "stock": "8"
                         },
                         {
                           "talle": "L",
@@ -721,7 +721,7 @@
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
+                          "stock": "8"
                         },
                         {
                           "talle": "L",
@@ -1189,5 +1189,5 @@
     "banco": "Mercado Pago"
   },
   "aplicar_marca_agua": false,
-  "timestamp_ms": 1796587362576
+  "timestamp_ms": 1796634291375
 }
