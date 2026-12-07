@@ -407,6 +407,73 @@
           "netoGravado": 0,
           "montoIva": 0
         }
+      ],
+      "fad006c2": [
+        {
+          "id": "62286ca3",
+          "fecha": "2026-12-07 11:06",
+          "origen": "Pedido Local",
+          "estado": "ENTREGADO",
+          "total": 6500,
+          "clienteId": "CLI001",
+          "nombreCliente": "Publico General",
+          "clienteInfo": {
+            "id": "CLI001",
+            "nombre": "Publico General",
+            "celular": "",
+            "email": "",
+            "cuit": "",
+            "condicionFiscal": "Consumidor Final",
+            "tipoEnvio": "RETIRO TIENDA",
+            "agenciaEnvio": "RETIRO TIENDA",
+            "cp": "",
+            "localidad": "",
+            "provincia": "Buenos Aires",
+            "direccion": ""
+          },
+          "celularCliente": "",
+          "emailCliente": "",
+          "tiendaId": "Skypia Underwear",
+          "metodoPago": "Efectivo",
+          "cajaId": "fad006c2",
+          "asesor": "CARLOS ANGEL",
+          "fechaCaja": "2026-12-07",
+          "bancoTransferencia": "N/A",
+          "aliasTransferencia": "N/A",
+          "costoEnvio": 0,
+          "recargoTransferencia": 0,
+          "recargoMenor": 4000,
+          "detalles": [
+            {
+              "id": "62286ca3-3",
+              "descripcion": "BOXE002-Surtido-Surtido-Skypia Underwear",
+              "cantidad": 1,
+              "precioUnitario": 2500,
+              "subtotal": 2500,
+              "tipoPrecio": "N/A",
+              "productoId": "BOXE002",
+              "color": "Surtido",
+              "talle": "Surtido",
+              "variedadId": "BOXE002-Surtido-Surtido-Skypia Underwear"
+            }
+          ],
+          "pagoEfectivo": 0,
+          "montoProductos": 2500,
+          "subtotal": 6500,
+          "tipoVenta": "DIRECTA",
+          "compraMinima": 3,
+          "pagoMixto": false,
+          "desactivarRecargoTransferencia": false,
+          "tipoComprobante": "TICKET_COMUN",
+          "estadoFacturacion": "NO_FISCAL",
+          "puntoVenta": "",
+          "numeroComprobante": "",
+          "cae": "",
+          "caeVencimiento": "",
+          "facturaPdfUrl": "",
+          "netoGravado": 0,
+          "montoIva": 0
+        }
       ]
     }
   },
@@ -414,6 +481,15 @@
     "214a8e94": {
       "cajaId": "214a8e94",
       "fecha": "2026-12-06",
+      "tienda": "Skypia Underwear",
+      "asesor": "CARLOS ANGEL",
+      "horaIniciada": "Sat D",
+      "horaFinalizada": "Sat D",
+      "estado": "ABIERTA"
+    },
+    "fad006c2": {
+      "cajaId": "fad006c2",
+      "fecha": "2026-12-07",
       "tienda": "Skypia Underwear",
       "asesor": "CARLOS ANGEL",
       "horaIniciada": "Sat D",
@@ -451,7 +527,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.0.3",
+        "printerIp": "192.168.1.34",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": true,
         "afipUserToken": "",
@@ -506,6 +582,15 @@
       {
         "cajaId": "214a8e94",
         "fecha": "2026-12-06",
+        "tienda": "Skypia Underwear",
+        "asesor": "CARLOS ANGEL",
+        "horaIniciada": "Sat D",
+        "horaFinalizada": "Sat D",
+        "estado": "ABIERTA"
+      },
+      {
+        "cajaId": "fad006c2",
+        "fecha": "2026-12-07",
         "tienda": "Skypia Underwear",
         "asesor": "CARLOS ANGEL",
         "horaIniciada": "Sat D",
@@ -567,5 +652,5 @@
     "BUZO9207": "https://drive.google.com/thumbnail?id=1lgMZGPa_H5s1yq6b52Unp6ctSUWN9HYM&sz=s600-rw",
     "CHAL5451": "https://lh3.googleusercontent.com/d/1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332"
   },
-  "timestamp_ms": 1796630869428
+  "timestamp_ms": 1796677661738
 }
