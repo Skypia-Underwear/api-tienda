@@ -475,7 +475,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "263",
+                  "valor": "317",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -618,27 +618,27 @@
                       "talles": [
                         {
                           "talle": "3XL",
-                          "stock": "84"
+                          "stock": "40"
                         },
                         {
                           "talle": "L",
-                          "stock": "17"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "S",
                           "stock": "7"
                         },
                         {
+                          "talle": "M",
+                          "stock": "3"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "4"
+                        },
+                        {
                           "talle": "XL",
-                          "stock": "50"
+                          "stock": "30"
                         },
                         {
                           "talle": "XXL",
-                          "stock": "50"
+                          "stock": "30"
                         }
                       ]
                     },
@@ -651,11 +651,11 @@
                         },
                         {
                           "talle": "M",
-                          "stock": "8"
+                          "stock": "176"
                         },
                         {
                           "talle": "L",
-                          "stock": "10"
+                          "stock": "5"
                         },
                         {
                           "talle": "XL",
@@ -663,11 +663,11 @@
                         },
                         {
                           "talle": "XXL",
-                          "stock": "10"
+                          "stock": "5"
                         },
                         {
                           "talle": "3XL",
-                          "stock": "10"
+                          "stock": "5"
                         },
                         {
                           "talle": "4XL",
@@ -688,27 +688,27 @@
                       "talles": [
                         {
                           "talle": "3XL",
-                          "stock": "84"
+                          "stock": "40"
                         },
                         {
                           "talle": "L",
-                          "stock": "17"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "S",
                           "stock": "7"
                         },
                         {
+                          "talle": "M",
+                          "stock": "3"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "4"
+                        },
+                        {
                           "talle": "XL",
-                          "stock": "50"
+                          "stock": "30"
                         },
                         {
                           "talle": "XXL",
-                          "stock": "50"
+                          "stock": "30"
                         }
                       ]
                     },
@@ -721,11 +721,11 @@
                         },
                         {
                           "talle": "M",
-                          "stock": "8"
+                          "stock": "176"
                         },
                         {
                           "talle": "L",
-                          "stock": "10"
+                          "stock": "5"
                         },
                         {
                           "talle": "XL",
@@ -733,11 +733,11 @@
                         },
                         {
                           "talle": "XXL",
-                          "stock": "10"
+                          "stock": "5"
                         },
                         {
                           "talle": "3XL",
-                          "stock": "10"
+                          "stock": "5"
                         },
                         {
                           "talle": "4XL",
@@ -758,27 +758,27 @@
                       "talles": [
                         {
                           "talle": "3XL",
-                          "stock": "84"
+                          "stock": "40"
                         },
                         {
                           "talle": "L",
-                          "stock": "17"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "S",
                           "stock": "7"
                         },
                         {
+                          "talle": "M",
+                          "stock": "3"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "4"
+                        },
+                        {
                           "talle": "XL",
-                          "stock": "50"
+                          "stock": "30"
                         },
                         {
                           "talle": "XXL",
-                          "stock": "50"
+                          "stock": "30"
                         }
                       ]
                     }
@@ -795,7 +795,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "213"
+                          "stock": "114"
                         }
                       ]
                     }
@@ -812,7 +812,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "213"
+                          "stock": "114"
                         }
                       ]
                     }
@@ -1189,5 +1189,5 @@
     "banco": "Mercado Pago"
   },
   "aplicar_marca_agua": false,
-  "timestamp_ms": 1796678279986
+  "timestamp_ms": 1796766494276
 }
