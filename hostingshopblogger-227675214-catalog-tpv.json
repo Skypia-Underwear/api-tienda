@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T20:16:31.787Z",
-  "timestamp_ms": 1796674697609,
+  "generated_at": "2026-12-08T20:46:13.869Z",
+  "timestamp_ms": 1796762861752,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -33,14 +33,60 @@
         "ticketFormat": "Formato Tabla",
         "printerIp": "192.168.1.34",
         "puntoVentaAfip": 1,
-        "facturacionHabilitada": true,
+        "facturacionHabilitada": false,
         "afipUserToken": "",
         "afipApiKey": "",
         "afipApiToken": "",
         "condicionIva": "MONOTRIBUTO",
         "tiposComprobantePermitidos": [
-          "PRESUPUESTO",
-          "FACTURA_C"
+          "PRESUPUESTO"
+        ],
+        "printSettings": {
+          "copias": 1,
+          "sonido": "1",
+          "marketing": "Guarda este cupon/ticket y obten un 5% de descuento en tu proxima compra",
+          "minCupon": 10000
+        }
+      }
+    },
+    "Skypia Underwear 2": {
+      "name": "Skypia Underwear 2",
+      "businessName": "Skypia Underwear",
+      "address": "Cnel. José María Vilela 2206, B1714JWT Ituzaingó, Provincia de Buenos Aires, Argentina",
+      "cuit": "23949083792",
+      "iibb": "",
+      "condicionIva": "MONOTRIBUTO",
+      "phone": 1123890659,
+      "policies": "Distribuidora mayorista de Indumentaria y Lencería importada al mejor precio y calidad",
+      "logoUrl": "BD_TIENDAS_Images/Skypia Underwear.LOGOTIPO.220950.png",
+      "qrData": "https://skypia-underwear.blogspot.com/",
+      "qrKey": "BLOGGER",
+      "qrOptions": {
+        "BLOGGER": "https://skypia-underwear.blogspot.com/",
+        "CATALOGO": "https://drive.google.com/drive/folders/1cnYl0-OqtQgdROuT8KvyUBtPVmuBY_66?usp=drive_link",
+        "SITIO_WEB": "",
+        "INSTAGRAM": "https://www.instagram.com/hostingsh0p/",
+        "FACEBOOK": "https://www.facebook.com/RicaldiSimo",
+        "TIKTOK": "https://tiktok.com/hostingshop",
+        "MAPS": "https://maps.google.com/?q=ChIJqRVNNA7JvJURQxU7WrDOz4o",
+        "FORMULARIO_CLIENTE": "https://script.google.com/macros/s/AKfycbyNBifMp803od61SuOQx6MtnlzCPyFO-famdi_3QIXYuOeQxkVCmqjWUypoWEkJlHkn/exec?view=client_form",
+        "FORMULARIO_COMPROBANTE": "https://docs.google.com/forms/d/1KKSTE9-6Vl4AXLz-WSX3qCGnN1raKeUhI7WQW8Iq0fE/edit?usp=drivesdk"
+      },
+      "config": {
+        "minorSurcharge": 5000,
+        "minimumPurchase": 3,
+        "saleMode": "MANUAL",
+        "allowNegativeStock": true,
+        "ticketFormat": "Formato Tabla",
+        "printerIp": "192.168.1.34",
+        "puntoVentaAfip": 2,
+        "facturacionHabilitada": false,
+        "afipUserToken": "",
+        "afipApiKey": "",
+        "afipApiToken": "",
+        "condicionIva": "MONOTRIBUTO",
+        "tiposComprobantePermitidos": [
+          "PRESUPUESTO"
         ],
         "printSettings": {
           "copias": 1,
@@ -542,28 +588,28 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "3XL",
-          "stock": 84
+          "stock": 40
         },
         {
           "variation_id": "BOXE4793-Surtido-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "L",
-          "stock": 17
+          "stock": 7
         },
         {
           "variation_id": "BOXE4793-Surtido-M-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "M",
-          "stock": 5
+          "stock": 3
         },
         {
           "variation_id": "BOXE4793-Surtido-S-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "S",
-          "stock": 7
+          "stock": 4
         },
         {
           "variation_id": "BOXE4793-Surtido-Surtido-Skypia Underwear",
@@ -577,14 +623,14 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "XL",
-          "stock": 50
+          "stock": 30
         },
         {
           "variation_id": "BOXE4793-Surtido-XXL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "XXL",
-          "stock": 50
+          "stock": 30
         },
         {
           "variation_id": "BOXE4793-Surtido-4XL-Skypia Underwear",
@@ -612,14 +658,14 @@
           "store_id": "Skypia Underwear",
           "color": "Bordo",
           "size": "M",
-          "stock": 8
+          "stock": 176
         },
         {
           "variation_id": "BOXE4793-Bordo-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Bordo",
           "size": "L",
-          "stock": 10
+          "stock": 5
         },
         {
           "variation_id": "BOXE4793-Bordo-XL-Skypia Underwear",
@@ -633,14 +679,14 @@
           "store_id": "Skypia Underwear",
           "color": "Bordo",
           "size": "XXL",
-          "stock": 10
+          "stock": 5
         },
         {
           "variation_id": "BOXE4793-Bordo-3XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Bordo",
           "size": "3XL",
-          "stock": 10
+          "stock": 5
         },
         {
           "variation_id": "BOXE4793-Bordo-4XL-Skypia Underwear",
@@ -648,6 +694,118 @@
           "color": "Bordo",
           "size": "4XL",
           "stock": 1
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 20
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XXL",
+          "stock": 20
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "3XL",
+          "stock": 44
+        },
+        {
+          "variation_id": "BOXE4793-Surtido-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "4XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bordo",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bordo",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bordo",
+          "size": "M",
+          "stock": 82
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bordo",
+          "size": "L",
+          "stock": 5
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bordo",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bordo",
+          "size": "XXL",
+          "stock": 5
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bordo",
+          "size": "3XL",
+          "stock": 5
+        },
+        {
+          "variation_id": "BOXE4793-Bordo-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bordo",
+          "size": "4XL",
+          "stock": 0
         }
       ],
       "prices": [
