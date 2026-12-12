@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T09:46:15.791Z",
-  "timestamp_ms": 1797068871169,
+  "generated_at": "2026-12-12T21:46:16.071Z",
+  "timestamp_ms": 1797112081339,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -7072,7 +7072,7 @@
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "XL",
-          "stock": 0
+          "stock": -1
         },
         {
           "variation_id": "CAMP7014-Gris-2XL-Skypia Underwear",
@@ -7732,14 +7732,14 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "M",
-          "stock": 0
+          "stock": -1
         },
         {
           "variation_id": "CHOM6216-Surtido-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "L",
-          "stock": 0
+          "stock": -1
         },
         {
           "variation_id": "CHOM6216-Surtido-XL-Skypia Underwear",
@@ -8104,7 +8104,7 @@
           "store_id": "Skypia Underwear",
           "color": "Blanco",
           "size": "3",
-          "stock": 0
+          "stock": -1
         },
         {
           "variation_id": "BOXE7529-Blanco-4-Skypia Underwear",
@@ -9730,7 +9730,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "L",
-          "stock": 0
+          "stock": -12
         },
         {
           "variation_id": "CAMI5175-Surtido-XL-Skypia Underwear",
@@ -10968,7 +10968,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "1",
-          "stock": 0
+          "stock": -1
         },
         {
           "variation_id": "CONJ9305-Surtido-2-Skypia Underwear",
@@ -11143,7 +11143,7 @@
           "store_id": "Skypia Underwear",
           "color": "Lavanda",
           "size": "2",
-          "stock": 0
+          "stock": -12
         },
         {
           "variation_id": "CONJ9305-Lavanda-3-Skypia Underwear",
