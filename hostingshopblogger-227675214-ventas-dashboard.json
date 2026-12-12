@@ -313,7 +313,7 @@
         "FORMULARIO_COMPROBANTE": "https://docs.google.com/forms/d/1KKSTE9-6Vl4AXLz-WSX3qCGnN1raKeUhI7WQW8Iq0fE/edit?usp=drivesdk"
       },
       "config": {
-        "minorSurcharge": 5000,
+        "minorSurcharge": 0,
         "minimumPurchase": 3,
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
@@ -490,5 +490,5 @@
     "CHAL5451": "https://lh3.googleusercontent.com/d/1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332",
     "CONJ9305": "https://drive.google.com/thumbnail?id=1NzyQKXr3aMla55AN5aaERriyLRz1bZI7&sz=s600-rw"
   },
-  "timestamp_ms": 1796958458757
+  "timestamp_ms": 1797048458690
 }
