@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T09:47:00.872Z",
-  "timestamp_ms": 1797155336551,
+  "generated_at": "2026-12-13T22:01:15.768Z",
+  "timestamp_ms": 1797199399905,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -11495,6 +11495,623 @@
       ],
       "lastUpdate": "2026-12-10T03:00:00.000Z",
       "fecha_creacion": ""
+    },
+    {
+      "id": "CONJ9515",
+      "sku": "Conj002",
+      "secondarySku": "Conj002",
+      "model": "Waffle Remera-Short",
+      "name": "Waffle Remera-Short",
+      "price": 9500,
+      "minor_surcharge": 0,
+      "category": "Conjunto 2",
+      "categoryName": "Conjunto 2",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "RAW VOGUE",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "Waffle",
+      "ageGroup": "Adulto , Teens",
+      "sizes": "Surtido,S,M,L,XL,2XL",
+      "colors": "Surtido,Negro,Blanco,Arena,Azul celeste,Bison",
+      "image": "https://drive.google.com/thumbnail?id=1y0UCV9sDN3CVrszh7gRVBpSLnKmVq6Hq&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "CONJ9515-Surtido-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Arena",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Arena",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Arena",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Arena",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Arena",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Arena",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul celeste",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul celeste",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul celeste",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul celeste",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul celeste",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul celeste",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Surtido-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Negro-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Blanco-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Arena",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Arena",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Arena",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Arena",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Arena",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Arena-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Arena",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul celeste",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul celeste",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul celeste",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul celeste",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul celeste",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Azul celeste-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul celeste",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CONJ9515-Bison-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "2XL",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "Menor",
+          "variedad_id": "Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 9500,
+          "precio_unitario": 9500,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "Docena",
+          "variedad_id": "Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 13300,
+          "precio_unitario": 13300,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "Curva",
+          "variedad_id": "Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 14250,
+          "precio_unitario": 14250,
+          "cantidad_minima": 5,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-13T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "BERM5983",
+      "sku": "Berm002",
+      "secondarySku": "Berm002",
+      "model": "BAGGI MID",
+      "name": "BAGGI MID",
+      "price": 18000,
+      "minor_surcharge": 0,
+      "category": "Bermuda",
+      "categoryName": "Bermuda",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "CASTFER",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "Jeans",
+      "ageGroup": "Adulto , Teens",
+      "sizes": "Surtido,40,42,44,46,48",
+      "colors": "Surtido,Azul acero",
+      "image": "https://drive.google.com/thumbnail?id=1YOWtBqzFrRin_yu7mFLyjyNDraGCVylS&sz=s600-rw",
+      "variations": [],
+      "prices": [
+        {
+          "id": "Menor",
+          "variedad_id": "Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "Docena",
+          "variedad_id": "Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 25200,
+          "precio_unitario": 25200,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "Curva",
+          "variedad_id": "Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 27000,
+          "precio_unitario": 27000,
+          "cantidad_minima": 5,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-13T03:00:00.000Z",
+      "fecha_creacion": ""
     }
   ],
   "clients": [
@@ -14275,6 +14892,70 @@
         "precio": 5440,
         "precio_unitario": 5440,
         "cantidad_minima": 3,
+        "visible": true
+      }
+    ],
+    "CONJ9515": [
+      {
+        "id": "Menor",
+        "variedad_id": "Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 9500,
+        "precio_unitario": 9500,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "Docena",
+        "variedad_id": "Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 13300,
+        "precio_unitario": 13300,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "Curva",
+        "variedad_id": "Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 14250,
+        "precio_unitario": 14250,
+        "cantidad_minima": 5,
+        "visible": true
+      }
+    ],
+    "BERM5983": [
+      {
+        "id": "Menor",
+        "variedad_id": "Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "Docena",
+        "variedad_id": "Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 25200,
+        "precio_unitario": 25200,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "Curva",
+        "variedad_id": "Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 27000,
+        "precio_unitario": 27000,
+        "cantidad_minima": 5,
         "visible": true
       }
     ]
