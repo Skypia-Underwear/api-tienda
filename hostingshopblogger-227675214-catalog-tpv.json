@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T21:46:16.071Z",
-  "timestamp_ms": 1797112081339,
+  "generated_at": "2026-12-13T09:47:00.872Z",
+  "timestamp_ms": 1797155336551,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -1500,7 +1500,7 @@
           "store_id": "Skypia Underwear",
           "color": "Negro",
           "size": "M",
-          "stock": 0
+          "stock": -12
         },
         {
           "variation_id": "BOXE7915-Negro-S-Skypia Underwear",
@@ -1619,7 +1619,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "XL",
-          "stock": 0
+          "stock": -1
         },
         {
           "variation_id": "BOXE7915-Surtido-XXL-Skypia Underwear",
@@ -8701,7 +8701,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "XL",
-          "stock": 0
+          "stock": -12
         },
         {
           "variation_id": "REME2161-Surtido-2XL-Skypia Underwear",
@@ -8807,7 +8807,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "M",
-          "stock": 0
+          "stock": -60
         },
         {
           "variation_id": "REME2271-Surtido-L-Skypia Underwear",
@@ -9160,7 +9160,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "L",
-          "stock": 0
+          "stock": -12
         },
         {
           "variation_id": "REME7033-Surtido-XL-Skypia Underwear",
@@ -9174,7 +9174,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "2XL",
-          "stock": 0
+          "stock": -15
         },
         {
           "variation_id": "REME7033-Surtido-3XL-Skypia Underwear",
@@ -9202,7 +9202,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "6XL",
-          "stock": 0
+          "stock": -1
         }
       ],
       "prices": [
@@ -9266,7 +9266,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": -12
         },
         {
           "variation_id": "REME4544-Surtido-3XL-Skypia Underwear",
@@ -9511,7 +9511,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": -1
         },
         {
           "variation_id": "BUZO5374-Surtido-S-Skypia Underwear",
@@ -9603,7 +9603,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "L",
-          "stock": 0
+          "stock": -24
         },
         {
           "variation_id": "REME8602-Surtido-XL-Skypia Underwear",
@@ -9730,7 +9730,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "L",
-          "stock": -12
+          "stock": -24
         },
         {
           "variation_id": "CAMI5175-Surtido-XL-Skypia Underwear",
@@ -10666,14 +10666,14 @@
           "store_id": "Skypia Underwear",
           "color": "Bordo",
           "size": "L",
-          "stock": 10
+          "stock": -2
         },
         {
           "variation_id": "BOXE002-Bordo-XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Bordo",
           "size": "XL",
-          "stock": 10
+          "stock": -2
         },
         {
           "variation_id": "BOXE002-Bordo-XXL-Skypia Underwear",
@@ -10827,28 +10827,28 @@
           "store_id": "Skypia Underwear",
           "color": "Rosa fuerte",
           "size": "S",
-          "stock": 10
+          "stock": 8
         },
         {
           "variation_id": "CHAL5451-Rosa fuerte-M-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rosa fuerte",
           "size": "M",
-          "stock": 10
+          "stock": 9
         },
         {
           "variation_id": "CHAL5451-Rosa fuerte-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rosa fuerte",
           "size": "L",
-          "stock": 10
+          "stock": 9
         },
         {
           "variation_id": "CHAL5451-Rosa fuerte-XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rosa fuerte",
           "size": "XL",
-          "stock": 10
+          "stock": 9
         },
         {
           "variation_id": "CHAL5451-Rosa fuerte-2XL-Skypia Underwear",
@@ -10869,14 +10869,14 @@
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "S",
-          "stock": 10
+          "stock": 9
         },
         {
           "variation_id": "CHAL5451-Gris-M-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "M",
-          "stock": 10
+          "stock": 9
         },
         {
           "variation_id": "CHAL5451-Gris-L-Skypia Underwear",
@@ -11101,7 +11101,7 @@
           "store_id": "Skypia Underwear",
           "color": "Celeste",
           "size": "2",
-          "stock": 0
+          "stock": -12
         },
         {
           "variation_id": "CONJ9305-Celeste-3-Skypia Underwear",
