@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T10:16:31.195Z",
-  "timestamp_ms": 1797243486512,
+  "generated_at": "2026-12-14T22:16:16.718Z",
+  "timestamp_ms": 1797286689694,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -13172,8 +13172,8 @@
     "TIPO_REGISTRO_PRODUCTO": "PRODUCTO VARIABLE",
     "TIPO_REGISTRO_PRECIO": "PRECIO + RECARGO PERSONALIZADO",
     "EXCLUIR_SURTIDOS_VARIANTES": false,
-    "DOLAR_BLUE_VENTA": "1660",
-    "DOLAR_BLUE_COMPRA": "1680",
+    "DOLAR_BLUE_VENTA": "1680",
+    "DOLAR_BLUE_COMPRA": "1700",
     "CLAVE_FILESTACK": "Auk3AeOUQ8GjiLOL1WBvkz",
     "SIN_IMAGEN": "BD_CONFIGURACION_GENERAL_Images/Skypia Underwear.SIN_IMAGEN.031857.png",
     "LIMITE_IMAGENES_PRODUCTO": 10,
