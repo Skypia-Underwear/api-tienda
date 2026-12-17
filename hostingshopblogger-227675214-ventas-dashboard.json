@@ -2528,7 +2528,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.0.37",
+        "printerIp": "192.168.1.40",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": false,
         "afipUserToken": "",
@@ -2697,8 +2697,7 @@
     "BOXE8078": "https://drive.google.com/thumbnail?id=1XOVrd0yQPHNi0geTk832qtPI7zZUy3JO&sz=s600-rw",
     "BERM2366": "https://drive.google.com/thumbnail?id=1dbL0yxC_qCOXzZUL-vwlUJlmvqtPVE4B&sz=s600-rw",
     "SHOR2420": "https://drive.google.com/thumbnail?id=1hD1ekXjawz1wLhOwupIpMNbW7eFlFsAf&sz=s600-rw",
-    "CHOM6216": "https://drive.google.com/thumbnail?id=10iFVAHE4jjx6EBXP9AvNS1RJy2M-lENf&sz=s600-rw",
-    "BOXE7529": "https://lh3.googleusercontent.com/d/12pkIAfFcr6w1bQmz0bn1lklhEJbP15x6",
+    "BOXE7529": "https://drive.google.com/thumbnail?id=12pkIAfFcr6w1bQmz0bn1lklhEJbP15x6&sz=s600-rw",
     "BOXE7915": "https://drive.google.com/thumbnail?id=1t6WiDGO5wiFbdlMz8LHaQwkpLflqxMpO&sz=s600-rw",
     "REME4447": "https://drive.google.com/thumbnail?id=1IMqbrwmMeoPjqrUCRGFc-kBCii7Y5hto&sz=s600-rw",
     "REME2161": "https://drive.google.com/thumbnail?id=1e9pZ-i6VhBkDk9keVGXaS0Q-RhTgJMq7&sz=s600-rw",
@@ -2716,10 +2715,12 @@
     "JOGG3785": "https://drive.google.com/thumbnail?id=1wI8daRRQCk08W0tTukiaqHIe4OP8pVd-&sz=s600-rw",
     "JOGG3424": "https://drive.google.com/thumbnail?id=13A6uFFd-gtRz3c_l9JgQK9E8Lsd4eY9J&sz=s600-rw",
     "BUZO9207": "https://drive.google.com/thumbnail?id=1lgMZGPa_H5s1yq6b52Unp6ctSUWN9HYM&sz=s600-rw",
-    "CHAL5451": "https://lh3.googleusercontent.com/d/1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332",
+    "CHAL5451": "https://drive.google.com/thumbnail?id=1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332&sz=s600-rw",
     "CONJ9305": "https://drive.google.com/thumbnail?id=1NzyQKXr3aMla55AN5aaERriyLRz1bZI7&sz=s600-rw",
     "CONJ9515": "https://drive.google.com/thumbnail?id=1ywubymnkHqP4kMhHyIf0OVyE_bhmFdCI&sz=s600-rw",
-    "BERM5983": "https://drive.google.com/thumbnail?id=1YOWtBqzFrRin_yu7mFLyjyNDraGCVylS&sz=s600-rw"
+    "CHOM1020": "https://drive.google.com/thumbnail?id=1TbQlz1S7NwfhRN8LFJU0O4ldAH7lnczF&sz=s600-rw",
+    "CHOM2790": "https://drive.google.com/thumbnail?id=1apejQF_w1PWAniz65xZT-SRF0Xs1Zrmo&sz=s600-rw",
+    "CHOM4640": "https://drive.google.com/thumbnail?id=1EylpO83vSlx1tKQwGiFA54CWE7cp9r-4&sz=s600-rw"
   },
-  "timestamp_ms": 1797462534004
+  "timestamp_ms": 1797509276905
 }
