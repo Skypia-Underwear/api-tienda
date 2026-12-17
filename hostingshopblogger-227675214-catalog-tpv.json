@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T22:46:25.345Z",
-  "timestamp_ms": 1797461285739,
+  "generated_at": "2026-12-17T11:01:20.877Z",
+  "timestamp_ms": 1797505367896,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -31,7 +31,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.0.37",
+        "printerIp": "192.168.1.40",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": false,
         "afipUserToken": "",
@@ -7693,105 +7693,6 @@
       "fecha_creacion": ""
     },
     {
-      "id": "CHOM6216",
-      "sku": "Chom001",
-      "secondarySku": "Chom001",
-      "model": "Clasic",
-      "name": "Clasic",
-      "price": 13000,
-      "minor_surcharge": 4000,
-      "category": "Chomba",
-      "categoryName": "Chomba",
-      "parentCategory": "INDUMENTARIA",
-      "brand": "I-RUN",
-      "gender": "Hombre",
-      "season": "SIN-TEMPORADA",
-      "style": "Liso",
-      "material": "Algodon",
-      "ageGroup": "Adulto",
-      "sizes": "Surtido,S,M,L,XL,2XL",
-      "colors": "Surtido",
-      "image": "https://drive.google.com/thumbnail?id=10iFVAHE4jjx6EBXP9AvNS1RJy2M-lENf&sz=s600-rw",
-      "variations": [
-        {
-          "variation_id": "CHOM6216-Surtido-Surtido-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "Surtido",
-          "stock": 200
-        },
-        {
-          "variation_id": "CHOM6216-Surtido-S-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "S",
-          "stock": 0
-        },
-        {
-          "variation_id": "CHOM6216-Surtido-M-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "M",
-          "stock": -1
-        },
-        {
-          "variation_id": "CHOM6216-Surtido-L-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "L",
-          "stock": -1
-        },
-        {
-          "variation_id": "CHOM6216-Surtido-XL-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "XL",
-          "stock": 0
-        },
-        {
-          "variation_id": "CHOM6216-Surtido-2XL-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "2XL",
-          "stock": 0
-        }
-      ],
-      "prices": [
-        {
-          "id": "Menor",
-          "variedad_id": "Menor",
-          "nombre": "Menor",
-          "variedad": "Menor",
-          "precio": 23400,
-          "precio_unitario": 23400,
-          "cantidad_minima": 1,
-          "visible": false
-        },
-        {
-          "id": "Docena",
-          "variedad_id": "Docena",
-          "nombre": "Docena",
-          "variedad": "Docena",
-          "precio": 18200,
-          "precio_unitario": 18200,
-          "cantidad_minima": 12,
-          "visible": false
-        },
-        {
-          "id": "Curva",
-          "variedad_id": "Curva",
-          "nombre": "Curva",
-          "variedad": "Curva",
-          "precio": 19500,
-          "precio_unitario": 19500,
-          "cantidad_minima": 5,
-          "visible": false
-        }
-      ],
-      "lastUpdate": "2026-07-24T03:00:00.000Z",
-      "fecha_creacion": ""
-    },
-    {
       "id": "BOXE7529",
       "sku": "BOXE7529",
       "secondarySku": "",
@@ -7810,7 +7711,7 @@
       "ageGroup": "ADULTOS",
       "sizes": "Surtido, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 14, 16, 18, 4 al 14, S, M, L, XL, XXL, 3XL, 4XL",
       "colors": "Negro, Blanco, Verde",
-      "image": "https://lh3.googleusercontent.com/d/12pkIAfFcr6w1bQmz0bn1lklhEJbP15x6",
+      "image": "https://drive.google.com/thumbnail?id=12pkIAfFcr6w1bQmz0bn1lklhEJbP15x6&sz=s600-rw",
       "variations": [
         {
           "variation_id": "BOXE7529-Negro-Surtido-Skypia Underwear",
@@ -9401,7 +9302,7 @@
           "precio": 18200,
           "precio_unitario": 18200,
           "cantidad_minima": 12,
-          "visible": false
+          "visible": true
         },
         {
           "id": "Curva",
@@ -9411,7 +9312,7 @@
           "precio": 19500,
           "precio_unitario": 19500,
           "cantidad_minima": 6,
-          "visible": false
+          "visible": true
         }
       ],
       "lastUpdate": "2026-11-24T03:00:00.000Z",
@@ -10771,7 +10672,7 @@
       "ageGroup": "ADULTOS",
       "sizes": "Surtido, S, M, L, XL, 2XL",
       "colors": "Surtido, Rosa fuerte, Gris",
-      "image": "https://lh3.googleusercontent.com/d/1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332",
+      "image": "https://drive.google.com/thumbnail?id=1OL54NsUEZW4UmLH-YQhzkZ3Q9NiOb332&sz=s600-rw",
       "variations": [
         {
           "variation_id": "CHAL5451-Surtido-Surtido-Skypia Underwear",
@@ -12058,34 +11959,455 @@
       "fecha_creacion": ""
     },
     {
-      "id": "BERM5983",
-      "sku": "Berm002",
-      "secondarySku": "Berm002",
-      "model": "BAGGI MID",
-      "name": "BAGGI MID",
-      "price": 18000,
+      "id": "CHOM1020",
+      "sku": "392",
+      "secondarySku": "392",
+      "model": "Pique",
+      "name": "Pique",
+      "price": 12000,
       "minor_surcharge": 0,
-      "category": "Bermuda",
-      "categoryName": "Bermuda",
+      "category": "Chomba",
+      "categoryName": "Chomba",
       "parentCategory": "INDUMENTARIA",
-      "brand": "CASTFER",
+      "brand": "SSJ",
       "gender": "Hombre",
       "season": "SIN-TEMPORADA",
       "style": "Liso",
-      "material": "Jeans",
-      "ageGroup": "Adulto , Teens",
-      "sizes": "Surtido,40,42,44,46,48",
-      "colors": "Surtido,Azul acero",
-      "image": "https://drive.google.com/thumbnail?id=1YOWtBqzFrRin_yu7mFLyjyNDraGCVylS&sz=s600-rw",
-      "variations": [],
+      "material": "PIQUE",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido,M,L,XL,2XL",
+      "colors": "Surtido,Negro,Blanco,Celeste,Verde,Gris claro",
+      "image": "https://drive.google.com/thumbnail?id=1TbQlz1S7NwfhRN8LFJU0O4ldAH7lnczF&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "CHOM1020-Surtido-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Surtido-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Negro-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Blanco-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Celeste-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Verde-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM1020-Gris claro-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "2XL",
+          "stock": 0
+        }
+      ],
       "prices": [
         {
           "id": "Menor",
           "variedad_id": "Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 18000,
-          "precio_unitario": 18000,
+          "precio": 21600,
+          "precio_unitario": 21600,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -12094,8 +12416,8 @@
           "variedad_id": "Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 25200,
-          "precio_unitario": 25200,
+          "precio": 16800,
+          "precio_unitario": 16800,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -12104,13 +12426,253 @@
           "variedad_id": "Curva",
           "nombre": "Curva",
           "variedad": "Curva",
-          "precio": 27000,
-          "precio_unitario": 27000,
-          "cantidad_minima": 5,
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 4,
           "visible": true
         }
       ],
-      "lastUpdate": "2026-12-13T03:00:00.000Z",
+      "lastUpdate": "2026-12-17T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "CHOM2790",
+      "sku": "401",
+      "secondarySku": "401",
+      "model": "Classic ALG.",
+      "name": "Classic ALG.",
+      "price": 11000,
+      "minor_surcharge": 0,
+      "category": "Chomba",
+      "categoryName": "Chomba",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "SM",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "Algodon",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido,M,L,XL,2XL",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1apejQF_w1PWAniz65xZT-SRF0Xs1Zrmo&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "CHOM2790-Surtido-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM2790-Surtido-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "Menor",
+          "variedad_id": "Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 19800,
+          "precio_unitario": 19800,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "Docena",
+          "variedad_id": "Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 15400,
+          "precio_unitario": 15400,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "Curva",
+          "variedad_id": "Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 16500,
+          "precio_unitario": 16500,
+          "cantidad_minima": 4,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-17T03:00:00.000Z",
+      "fecha_creacion": ""
+    },
+    {
+      "id": "CHOM4640",
+      "sku": "405",
+      "secondarySku": "405",
+      "model": "Classic ALG.TALLE ESPECIAL",
+      "name": "Classic ALG.TALLE ESPECIAL",
+      "price": 13000,
+      "minor_surcharge": 0,
+      "category": "Chomba",
+      "categoryName": "Chomba",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "SM",
+      "gender": "Hombre",
+      "season": "SIN-TEMPORADA",
+      "style": "Liso",
+      "material": "Algodon",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido,2XL,3XL,4XL",
+      "colors": "Surtido",
+      "image": "https://drive.google.com/thumbnail?id=1EylpO83vSlx1tKQwGiFA54CWE7cp9r-4&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "CHOM4640-Surtido-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM4640-Surtido-2XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM4640-Surtido-3XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM4640-Surtido-4XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "4XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM4640-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM4640-Surtido-2XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "2XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM4640-Surtido-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "CHOM4640-Surtido-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "4XL",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "Menor",
+          "variedad_id": "Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 23400,
+          "precio_unitario": 23400,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "Docena",
+          "variedad_id": "Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 18200,
+          "precio_unitario": 18200,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "Curva",
+          "variedad_id": "Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 19500,
+          "precio_unitario": 19500,
+          "cantidad_minima": 3,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-17T03:00:00.000Z",
       "fecha_creacion": ""
     }
   ],
@@ -12636,7 +13198,7 @@
     "INSTAGRAM": "https://www.instagram.com/hostingsh0p/",
     "TIKTOK": "https://tiktok.com/hostingshop",
     "TIPO_REGISTRO_PRODUCTO": "PRODUCTO VARIABLE",
-    "TIPO_REGISTRO_PRECIO": "PRECIO + RECARGO PERSONALIZADO",
+    "TIPO_REGISTRO_PRECIO": "PRECIO VARIABLE",
     "EXCLUIR_SURTIDOS_VARIANTES": false,
     "DOLAR_BLUE_VENTA": "1680",
     "DOLAR_BLUE_COMPRA": "1700",
@@ -12648,9 +13210,9 @@
     "CARRUSELES": ""
   },
   "priceConfig": {
-    "tipoRegistroPrecio": "PRECIO + RECARGO PERSONALIZADO",
+    "tipoRegistroPrecio": "PRECIO VARIABLE",
     "tipoRegistroProducto": "PRODUCTO VARIABLE",
-    "TIPO_REGISTRO_PRECIO": "PRECIO + RECARGO PERSONALIZADO",
+    "TIPO_REGISTRO_PRECIO": "PRECIO VARIABLE",
     "TIPO_REGISTRO_PRODUCTO": "PRODUCTO VARIABLE",
     "moneda": "$",
     "impuestos": 0,
@@ -13627,38 +14189,6 @@
         "visible": false
       }
     ],
-    "CHOM6216": [
-      {
-        "id": "Menor",
-        "variedad_id": "Menor",
-        "nombre": "Menor",
-        "variedad": "Menor",
-        "precio": 23400,
-        "precio_unitario": 23400,
-        "cantidad_minima": 1,
-        "visible": false
-      },
-      {
-        "id": "Docena",
-        "variedad_id": "Docena",
-        "nombre": "Docena",
-        "variedad": "Docena",
-        "precio": 18200,
-        "precio_unitario": 18200,
-        "cantidad_minima": 12,
-        "visible": false
-      },
-      {
-        "id": "Curva",
-        "variedad_id": "Curva",
-        "nombre": "Curva",
-        "variedad": "Curva",
-        "precio": 19500,
-        "precio_unitario": 19500,
-        "cantidad_minima": 5,
-        "visible": false
-      }
-    ],
     "BOXE7529": [
       {
         "id": "Menor",
@@ -13986,7 +14516,7 @@
         "precio": 18200,
         "precio_unitario": 18200,
         "cantidad_minima": 12,
-        "visible": false
+        "visible": true
       },
       {
         "id": "Curva",
@@ -13996,7 +14526,7 @@
         "precio": 19500,
         "precio_unitario": 19500,
         "cantidad_minima": 6,
-        "visible": false
+        "visible": true
       }
     ],
     "CAMP1147": [
@@ -14393,14 +14923,14 @@
         "visible": true
       }
     ],
-    "BERM5983": [
+    "CHOM1020": [
       {
         "id": "Menor",
         "variedad_id": "Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 18000,
-        "precio_unitario": 18000,
+        "precio": 21600,
+        "precio_unitario": 21600,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -14409,8 +14939,8 @@
         "variedad_id": "Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 25200,
-        "precio_unitario": 25200,
+        "precio": 16800,
+        "precio_unitario": 16800,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -14419,9 +14949,73 @@
         "variedad_id": "Curva",
         "nombre": "Curva",
         "variedad": "Curva",
-        "precio": 27000,
-        "precio_unitario": 27000,
-        "cantidad_minima": 5,
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 4,
+        "visible": true
+      }
+    ],
+    "CHOM2790": [
+      {
+        "id": "Menor",
+        "variedad_id": "Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 19800,
+        "precio_unitario": 19800,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "Docena",
+        "variedad_id": "Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 15400,
+        "precio_unitario": 15400,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "Curva",
+        "variedad_id": "Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 16500,
+        "precio_unitario": 16500,
+        "cantidad_minima": 4,
+        "visible": true
+      }
+    ],
+    "CHOM4640": [
+      {
+        "id": "Menor",
+        "variedad_id": "Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 23400,
+        "precio_unitario": 23400,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "Docena",
+        "variedad_id": "Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 18200,
+        "precio_unitario": 18200,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "Curva",
+        "variedad_id": "Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 19500,
+        "precio_unitario": 19500,
+        "cantidad_minima": 3,
         "visible": true
       }
     ]
