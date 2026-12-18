@@ -2528,7 +2528,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.1.40",
+        "printerIp": "192.168.1.33",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": false,
         "afipUserToken": "",
@@ -2722,5 +2722,5 @@
     "CHOM2790": "https://drive.google.com/thumbnail?id=1apejQF_w1PWAniz65xZT-SRF0Xs1Zrmo&sz=s600-rw",
     "CHOM4640": "https://drive.google.com/thumbnail?id=1EylpO83vSlx1tKQwGiFA54CWE7cp9r-4&sz=s600-rw"
   },
-  "timestamp_ms": 1797509276905
+  "timestamp_ms": 1797556102691
 }
