@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T23:16:20.660Z",
-  "timestamp_ms": 1797549479951,
+  "generated_at": "2026-12-18T23:46:23.489Z",
+  "timestamp_ms": 1797637689767,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -10848,13 +10848,13 @@
       "categoryName": "Conjunto",
       "parentCategory": "ROPA INTERIOR",
       "brand": "Skypia",
-      "gender": "Mujer",
+      "gender": "MUJER",
       "season": "SIN-TEMPORADA",
       "style": "Sublimado",
       "material": "Morley Elastizado",
-      "ageGroup": "Teens , Adulto",
-      "sizes": "Surtido,1,2,3,4,5",
-      "colors": "Surtido,Negro,Rosa,Celeste,Lavanda,Esmeralda",
+      "ageGroup": "JUVENIL",
+      "sizes": "Surtido, 1, 2, 3, 4, 5",
+      "colors": "Surtido, Negro, Rosa, Celeste, Lavanda, Esmeralda",
       "image": "https://drive.google.com/thumbnail?id=1NzyQKXr3aMla55AN5aaERriyLRz1bZI7&sz=s600-rw",
       "variations": [
         {
@@ -11368,8 +11368,8 @@
           "variedad_id": "Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 3200,
-          "precio_unitario": 3200,
+          "precio": 7040,
+          "precio_unitario": 7040,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -11378,8 +11378,8 @@
           "variedad_id": "Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 4480,
-          "precio_unitario": 4480,
+          "precio": 5120,
+          "precio_unitario": 5120,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -11388,13 +11388,13 @@
           "variedad_id": "Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
-          "precio": 5440,
-          "precio_unitario": 5440,
+          "precio": 5760,
+          "precio_unitario": 5760,
           "cantidad_minima": 3,
           "visible": true
         }
       ],
-      "lastUpdate": "2026-12-10T03:00:00.000Z",
+      "lastUpdate": "2026-12-18T18:28:46.533Z",
       "fecha_creacion": ""
     },
     {
@@ -11409,13 +11409,13 @@
       "categoryName": "Conjunto 2",
       "parentCategory": "INDUMENTARIA",
       "brand": "RAW VOGUE",
-      "gender": "Hombre",
+      "gender": "HOMBRE",
       "season": "SIN-TEMPORADA",
       "style": "Liso",
       "material": "Waffle",
-      "ageGroup": "Adulto , Teens",
-      "sizes": "Surtido,S,M,L,XL,2XL",
-      "colors": "Surtido,Negro,Blanco,Arena,Azul celeste,Bison",
+      "ageGroup": "JUVENIL",
+      "sizes": "Surtido, S, M, L, XL, 2XL",
+      "colors": "Surtido, Negro, Blanco, Arena, Azul celeste, Bison",
       "image": "https://drive.google.com/thumbnail?id=1ywubymnkHqP4kMhHyIf0OVyE_bhmFdCI&sz=s600-rw",
       "variations": [
         {
@@ -11929,8 +11929,8 @@
           "variedad_id": "Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 9500,
-          "precio_unitario": 9500,
+          "precio": 20900,
+          "precio_unitario": 20900,
           "cantidad_minima": 1,
           "visible": true
         },
@@ -11939,8 +11939,8 @@
           "variedad_id": "Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 13300,
-          "precio_unitario": 13300,
+          "precio": 15200,
+          "precio_unitario": 15200,
           "cantidad_minima": 12,
           "visible": true
         },
@@ -11949,13 +11949,13 @@
           "variedad_id": "Curva",
           "nombre": "Curva",
           "variedad": "Curva",
-          "precio": 14250,
-          "precio_unitario": 14250,
+          "precio": 17575,
+          "precio_unitario": 17575,
           "cantidad_minima": 5,
           "visible": true
         }
       ],
-      "lastUpdate": "2026-12-13T03:00:00.000Z",
+      "lastUpdate": "2026-12-18T17:14:07.016Z",
       "fecha_creacion": ""
     },
     {
@@ -13200,8 +13200,8 @@
     "TIPO_REGISTRO_PRODUCTO": "PRODUCTO VARIABLE",
     "TIPO_REGISTRO_PRECIO": "PRECIO VARIABLE",
     "EXCLUIR_SURTIDOS_VARIANTES": false,
-    "DOLAR_BLUE_VENTA": "1675",
-    "DOLAR_BLUE_COMPRA": "1695",
+    "DOLAR_BLUE_VENTA": "1670",
+    "DOLAR_BLUE_COMPRA": "1690",
     "CLAVE_FILESTACK": "Auk3AeOUQ8GjiLOL1WBvkz",
     "SIN_IMAGEN": "BD_CONFIGURACION_GENERAL_Images/Skypia Underwear.SIN_IMAGEN.031857.png",
     "LIMITE_IMAGENES_PRODUCTO": 10,
@@ -14865,8 +14865,8 @@
         "variedad_id": "Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 3200,
-        "precio_unitario": 3200,
+        "precio": 7040,
+        "precio_unitario": 7040,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -14875,8 +14875,8 @@
         "variedad_id": "Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 4480,
-        "precio_unitario": 4480,
+        "precio": 5120,
+        "precio_unitario": 5120,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -14885,8 +14885,8 @@
         "variedad_id": "Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
-        "precio": 5440,
-        "precio_unitario": 5440,
+        "precio": 5760,
+        "precio_unitario": 5760,
         "cantidad_minima": 3,
         "visible": true
       }
@@ -14897,8 +14897,8 @@
         "variedad_id": "Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 9500,
-        "precio_unitario": 9500,
+        "precio": 20900,
+        "precio_unitario": 20900,
         "cantidad_minima": 1,
         "visible": true
       },
@@ -14907,8 +14907,8 @@
         "variedad_id": "Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 13300,
-        "precio_unitario": 13300,
+        "precio": 15200,
+        "precio_unitario": 15200,
         "cantidad_minima": 12,
         "visible": true
       },
@@ -14917,8 +14917,8 @@
         "variedad_id": "Curva",
         "nombre": "Curva",
         "variedad": "Curva",
-        "precio": 14250,
-        "precio_unitario": 14250,
+        "precio": 17575,
+        "precio_unitario": 17575,
         "cantidad_minima": 5,
         "visible": true
       }
