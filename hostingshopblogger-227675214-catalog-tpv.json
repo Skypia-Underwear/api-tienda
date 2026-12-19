@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:46:23.489Z",
-  "timestamp_ms": 1797637689767,
+  "generated_at": "2026-12-19T12:01:17.256Z",
+  "timestamp_ms": 1797681804784,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -13054,7 +13054,7 @@
   },
   "transferAccounts": [
     {
-      "CUENTA_ID": "0535c0a7",
+      "CUENTA_ID": "MercadoPago-01",
       "COLOR": "Azul",
       "TIPO_CUENTA": "PERSONAL",
       "BANCO": "Mercado Pago",
@@ -13062,7 +13062,7 @@
       "ALIAS": "Ricaldisimo",
       "CBU": "93242292312",
       "ESTADO": true,
-      "id": "0535c0a7",
+      "id": "MercadoPago-01",
       "banco": "Mercado Pago",
       "name": "Juan Diego Ricaldi SImon",
       "alias": "Ricaldisimo",
@@ -13070,7 +13070,7 @@
       "isInactive": false
     },
     {
-      "CUENTA_ID": "MercadoPago - 02",
+      "CUENTA_ID": "MercadoPago-02",
       "COLOR": "Celeste",
       "TIPO_CUENTA": "PERSONAL",
       "BANCO": "MercadoPago",
@@ -13078,7 +13078,7 @@
       "ALIAS": "D.MIRYAN.2946",
       "CBU": "3100002211800271",
       "ESTADO": true,
-      "id": "MercadoPago - 02",
+      "id": "MercadoPago-02",
       "banco": "MercadoPago",
       "name": "Julia Miryan Fernandez",
       "alias": "D.MIRYAN.2946",
@@ -13086,7 +13086,7 @@
       "isInactive": false
     },
     {
-      "CUENTA_ID": "MercadoPago - 07",
+      "CUENTA_ID": "MercadoPago-03",
       "COLOR": "Beige",
       "TIPO_CUENTA": "PERSONAL",
       "BANCO": "MercadoPago",
@@ -13094,7 +13094,7 @@
       "ALIAS": "huir.pozo.bueno.mp",
       "CBU": "3100076494873820",
       "ESTADO": true,
-      "id": "MercadoPago - 07",
+      "id": "MercadoPago-03",
       "banco": "MercadoPago",
       "name": "Yamil Colque Fernández",
       "alias": "huir.pozo.bueno.mp",
@@ -13102,7 +13102,7 @@
       "isInactive": false
     },
     {
-      "CUENTA_ID": "MercadoPago - 08",
+      "CUENTA_ID": "MercadoPago-04",
       "COLOR": "Violeta",
       "TIPO_CUENTA": "PERSONAL",
       "BANCO": "MercadoPago",
@@ -13110,7 +13110,7 @@
       "ALIAS": "CAST.FER.29",
       "CBU": "3100054757247427",
       "ESTADO": true,
-      "id": "MercadoPago - 08",
+      "id": "MercadoPago-04",
       "banco": "MercadoPago",
       "name": "Montaño Rodriguez",
       "alias": "CAST.FER.29",
@@ -13118,7 +13118,7 @@
       "isInactive": false
     },
     {
-      "CUENTA_ID": "MercadoPago - 09",
+      "CUENTA_ID": "MercadoPago-05",
       "COLOR": "Coral",
       "TIPO_CUENTA": "PERSONAL",
       "BANCO": "MercadoPago",
@@ -13126,7 +13126,7 @@
       "ALIAS": "br.3295",
       "CBU": "3100054928135814",
       "ESTADO": true,
-      "id": "MercadoPago - 09",
+      "id": "MercadoPago-05",
       "banco": "MercadoPago",
       "name": "Bryan Colque Fernandez",
       "alias": "br.3295",
