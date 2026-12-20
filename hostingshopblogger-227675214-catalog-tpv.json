@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T00:14:11.740Z",
-  "timestamp_ms": 1797725745834,
+  "generated_at": "2026-12-20T12:16:41.573Z",
+  "timestamp_ms": 1797769092767,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -592,7 +592,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "3XL",
-          "stock": 39
+          "stock": 38
         },
         {
           "variation_id": "BOXE4793-Surtido-L-Skypia Underwear",
@@ -834,26 +834,6 @@
           "visible": true
         },
         {
-          "id": "BOXE4793-Combo",
-          "variedad_id": "BOXE4793-Combo",
-          "nombre": "Combo",
-          "variedad": "Combo",
-          "precio": 4375,
-          "precio_unitario": 4375,
-          "cantidad_minima": 1,
-          "visible": true
-        },
-        {
-          "id": "BOXE4793-Fardo",
-          "variedad_id": "BOXE4793-Fardo",
-          "nombre": "Fardo",
-          "variedad": "Fardo",
-          "precio": 4375,
-          "precio_unitario": 4375,
-          "cantidad_minima": 1,
-          "visible": true
-        },
-        {
           "id": "BOXE4793-Pack x3",
           "variedad_id": "BOXE4793-Pack x3",
           "nombre": "Pack x3",
@@ -864,7 +844,7 @@
           "visible": true
         }
       ],
-      "lastUpdate": "2026-11-28T20:00:25.562Z",
+      "lastUpdate": "2026-12-20T02:58:11.676Z",
       "fecha_creacion": ""
     },
     {
@@ -879,12 +859,12 @@
       "categoryName": "Boxer",
       "parentCategory": "ROPA INTERIOR",
       "brand": "UOMO",
-      "gender": "Hombre",
+      "gender": "HOMBRE",
       "season": "SIN-TEMPORADA",
       "style": "Estampado",
       "material": "Algodon",
-      "ageGroup": "",
-      "sizes": "Surtido,S,M,L,XL,XXL,3XL,4XL",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, S, M, L, XL, XXL, 3XL, 4XL",
       "colors": "Surtido",
       "image": "https://drive.google.com/thumbnail?id=1hieeSpNQmyaJrc3ZsRB0HqKykVZqduPN&sz=s600-rw",
       "variations": [
@@ -943,6 +923,62 @@
           "color": "Surtido",
           "size": "XXL",
           "stock": 50
+        },
+        {
+          "variation_id": "BOXE4797-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4797-Surtido-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4797-Surtido-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4797-Surtido-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4797-Surtido-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4797-Surtido-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4797-Surtido-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE4797-Surtido-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "4XL",
+          "stock": 0
         }
       ],
       "prices": [
@@ -951,10 +987,10 @@
           "variedad_id": "BOXE4797-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 4500,
-          "precio_unitario": 4500,
+          "precio": 5000,
+          "precio_unitario": 5000,
           "cantidad_minima": 1,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BOXE4797-Docena",
@@ -964,20 +1000,20 @@
           "precio": 3500,
           "precio_unitario": 3500,
           "cantidad_minima": 12,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BOXE4797-Pack x3",
           "variedad_id": "BOXE4797-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
-          "precio": 4250,
-          "precio_unitario": 4250,
+          "precio": 4500,
+          "precio_unitario": 4500,
           "cantidad_minima": 3,
-          "visible": false
+          "visible": true
         }
       ],
-      "lastUpdate": "2026-04-09T03:00:00.000Z",
+      "lastUpdate": "2026-12-20T02:48:52.729Z",
       "fecha_creacion": ""
     },
     {
@@ -992,13 +1028,13 @@
       "categoryName": "Boxer",
       "parentCategory": "ROPA INTERIOR",
       "brand": "UOMO",
-      "gender": "Hombre",
+      "gender": "HOMBRE",
       "season": "SIN-TEMPORADA",
       "style": "Estampado",
       "material": "Algodon",
-      "ageGroup": "",
-      "sizes": "Surtido,S,M,L,XL,XXL,3XL,4XL",
-      "colors": "Surtido,Rojo,Azul,Gris,Azul marino",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, S, M, L, XL, XXL, 3XL, 4XL",
+      "colors": "Surtido, Rojo, Azul, Gris, Azul marino",
       "image": "https://drive.google.com/thumbnail?id=1HaoxkVucMEL737YAygIPNuDQ8dzHRrMY&sz=s600-rw",
       "variations": [
         {
@@ -1280,6 +1316,286 @@
           "color": "Surtido",
           "size": "XXL",
           "stock": 5
+        },
+        {
+          "variation_id": "BOXE5151-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Surtido-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Surtido-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Surtido-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Surtido-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Surtido-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Surtido-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Surtido-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "4XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Rojo-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Rojo-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Rojo-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Rojo-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Rojo-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Rojo-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Rojo-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Rojo-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "4XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "4XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Gris-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Gris-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Gris-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Gris-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Gris-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Gris-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Gris-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Gris-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "4XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul marino-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul marino-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul marino-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul marino-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul marino-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul marino-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul marino-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE5151-Azul marino-4XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "4XL",
+          "stock": 0
         }
       ],
       "prices": [
@@ -1288,33 +1604,33 @@
           "variedad_id": "BOXE5151-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 4680,
-          "precio_unitario": 4680,
+          "precio": 5000,
+          "precio_unitario": 5000,
           "cantidad_minima": 1,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BOXE5151-Docena",
           "variedad_id": "BOXE5151-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 3640,
-          "precio_unitario": 3640,
+          "precio": 3500,
+          "precio_unitario": 3500,
           "cantidad_minima": 12,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BOXE5151-Pack x3",
           "variedad_id": "BOXE5151-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
-          "precio": 4420,
-          "precio_unitario": 4420,
+          "precio": 4500,
+          "precio_unitario": 4500,
           "cantidad_minima": 3,
-          "visible": false
+          "visible": true
         }
       ],
-      "lastUpdate": "2026-04-21T03:00:00.000Z",
+      "lastUpdate": "2026-12-20T02:49:47.789Z",
       "fecha_creacion": ""
     },
     {
@@ -1329,13 +1645,13 @@
       "categoryName": "Boxer",
       "parentCategory": "ROPA INTERIOR",
       "brand": "UOMO",
-      "gender": "Hombre",
+      "gender": "HOMBRE",
       "season": "SIN-TEMPORADA",
       "style": "Estampado",
       "material": "Algodon Premium",
-      "ageGroup": "",
-      "sizes": "Surtido,S,M,L,XL,XXL,3XL",
-      "colors": "Surtido,Negro,Rojo,Morado,Azul marino,Azul acero",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, S, M, L, XL, XXL, 3XL",
+      "colors": "Surtido, Negro, Rojo, Morado, Azul marino, Azul acero",
       "image": "https://drive.google.com/thumbnail?id=1t6WiDGO5wiFbdlMz8LHaQwkpLflqxMpO&sz=s600-rw",
       "variations": [
         {
@@ -1616,7 +1932,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -13
+          "stock": 6
         },
         {
           "variation_id": "BOXE7915-Surtido-XL-Skypia Underwear",
@@ -1631,6 +1947,300 @@
           "color": "Surtido",
           "size": "XXL",
           "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Surtido-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Surtido-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Surtido-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Surtido-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Surtido-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Surtido-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Negro-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Negro-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Negro-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Negro-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Negro-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Negro-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Negro-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Rojo-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Rojo-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Rojo-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Rojo-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Rojo-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Rojo-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Rojo-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Morado-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Morado",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Morado-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Morado",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Morado-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Morado",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Morado-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Morado",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Morado-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Morado",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Morado-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Morado",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Morado-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Morado",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul marino-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul marino-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul marino-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul marino-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul marino-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul marino-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul marino-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "3XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul acero-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul acero",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul acero-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul acero",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul acero-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul acero",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul acero-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul acero",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul acero-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul acero",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul acero-XXL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul acero",
+          "size": "XXL",
+          "stock": 0
+        },
+        {
+          "variation_id": "BOXE7915-Azul acero-3XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul acero",
+          "size": "3XL",
+          "stock": 0
         }
       ],
       "prices": [
@@ -1642,7 +2252,7 @@
           "precio": 4500,
           "precio_unitario": 4500,
           "cantidad_minima": 1,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BOXE7915-Docena",
@@ -1652,7 +2262,7 @@
           "precio": 3500,
           "precio_unitario": 3500,
           "cantidad_minima": 12,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BOXE7915-Pack x3",
@@ -1662,10 +2272,10 @@
           "precio": 4250,
           "precio_unitario": 4250,
           "cantidad_minima": 3,
-          "visible": false
+          "visible": true
         }
       ],
-      "lastUpdate": "2026-09-18T03:00:00.000Z",
+      "lastUpdate": "2026-12-20T02:50:44.793Z",
       "fecha_creacion": ""
     },
     {
@@ -7496,12 +8106,12 @@
       "categoryName": "Bermuda",
       "parentCategory": "INDUMENTARIA",
       "brand": "YD",
-      "gender": "Hombre",
+      "gender": "HOMBRE",
       "season": "SIN-TEMPORADA",
       "style": "Liso",
       "material": "Gabardina",
-      "ageGroup": "Teens , Adulto",
-      "sizes": "Surtido,40,42,43,44,46,48",
+      "ageGroup": "JUVENIL",
+      "sizes": "Surtido, 40, 42, 43, 44, 46, 48",
       "colors": "Surtido",
       "image": "https://drive.google.com/thumbnail?id=1dbL0yxC_qCOXzZUL-vwlUJlmvqtPVE4B&sz=s600-rw",
       "variations": [
@@ -7553,6 +8163,55 @@
           "color": "Surtido",
           "size": "48",
           "stock": 0
+        },
+        {
+          "variation_id": "BERM2366-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM2366-Surtido-40-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM2366-Surtido-42-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM2366-Surtido-43-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "43",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM2366-Surtido-44-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM2366-Surtido-46-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM2366-Surtido-48-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "48",
+          "stock": 0
         }
       ],
       "prices": [
@@ -7561,33 +8220,33 @@
           "variedad_id": "BERM2366-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 37800,
-          "precio_unitario": 37800,
+          "precio": 33000,
+          "precio_unitario": 33000,
           "cantidad_minima": 1,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BERM2366-Docena",
           "variedad_id": "BERM2366-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
-          "precio": 29400,
-          "precio_unitario": 29400,
+          "precio": 27000,
+          "precio_unitario": 27000,
           "cantidad_minima": 12,
-          "visible": false
+          "visible": true
         },
         {
           "id": "BERM2366-Curva",
           "variedad_id": "BERM2366-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
-          "precio": 31500,
-          "precio_unitario": 31500,
+          "precio": 29000,
+          "precio_unitario": 29000,
           "cantidad_minima": 6,
-          "visible": false
+          "visible": true
         }
       ],
-      "lastUpdate": "2026-07-22T03:00:00.000Z",
+      "lastUpdate": "2026-12-20T02:59:47.175Z",
       "fecha_creacion": ""
     },
     {
@@ -12291,7 +12950,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -2
+          "stock": -8
         },
         {
           "variation_id": "CONJ9515-Surtido-S-Skypia Underwear",
@@ -12811,9 +13470,19 @@
           "precio_unitario": 15000,
           "cantidad_minima": 5,
           "visible": true
+        },
+        {
+          "id": "CONJ9515-Pack x3",
+          "variedad_id": "CONJ9515-Pack x3",
+          "nombre": "Pack x3",
+          "variedad": "Pack x3",
+          "precio": 18000,
+          "precio_unitario": 18000,
+          "cantidad_minima": 3,
+          "visible": true
         }
       ],
-      "lastUpdate": "2026-12-20T00:14:01.584Z",
+      "lastUpdate": "2026-12-20T03:11:47.085Z",
       "fecha_creacion": ""
     },
     {
@@ -14177,26 +14846,6 @@
         "visible": true
       },
       {
-        "id": "BOXE4793-Combo",
-        "variedad_id": "BOXE4793-Combo",
-        "nombre": "Combo",
-        "variedad": "Combo",
-        "precio": 4375,
-        "precio_unitario": 4375,
-        "cantidad_minima": 1,
-        "visible": true
-      },
-      {
-        "id": "BOXE4793-Fardo",
-        "variedad_id": "BOXE4793-Fardo",
-        "nombre": "Fardo",
-        "variedad": "Fardo",
-        "precio": 4375,
-        "precio_unitario": 4375,
-        "cantidad_minima": 1,
-        "visible": true
-      },
-      {
         "id": "BOXE4793-Pack x3",
         "variedad_id": "BOXE4793-Pack x3",
         "nombre": "Pack x3",
@@ -14213,10 +14862,10 @@
         "variedad_id": "BOXE4797-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 4500,
-        "precio_unitario": 4500,
+        "precio": 5000,
+        "precio_unitario": 5000,
         "cantidad_minima": 1,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BOXE4797-Docena",
@@ -14226,17 +14875,17 @@
         "precio": 3500,
         "precio_unitario": 3500,
         "cantidad_minima": 12,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BOXE4797-Pack x3",
         "variedad_id": "BOXE4797-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
-        "precio": 4250,
-        "precio_unitario": 4250,
+        "precio": 4500,
+        "precio_unitario": 4500,
         "cantidad_minima": 3,
-        "visible": false
+        "visible": true
       }
     ],
     "BOXE5151": [
@@ -14245,30 +14894,30 @@
         "variedad_id": "BOXE5151-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 4680,
-        "precio_unitario": 4680,
+        "precio": 5000,
+        "precio_unitario": 5000,
         "cantidad_minima": 1,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BOXE5151-Docena",
         "variedad_id": "BOXE5151-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 3640,
-        "precio_unitario": 3640,
+        "precio": 3500,
+        "precio_unitario": 3500,
         "cantidad_minima": 12,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BOXE5151-Pack x3",
         "variedad_id": "BOXE5151-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
-        "precio": 4420,
-        "precio_unitario": 4420,
+        "precio": 4500,
+        "precio_unitario": 4500,
         "cantidad_minima": 3,
-        "visible": false
+        "visible": true
       }
     ],
     "BOXE7915": [
@@ -14280,7 +14929,7 @@
         "precio": 4500,
         "precio_unitario": 4500,
         "cantidad_minima": 1,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BOXE7915-Docena",
@@ -14290,7 +14939,7 @@
         "precio": 3500,
         "precio_unitario": 3500,
         "cantidad_minima": 12,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BOXE7915-Pack x3",
@@ -14300,7 +14949,7 @@
         "precio": 4250,
         "precio_unitario": 4250,
         "cantidad_minima": 3,
-        "visible": false
+        "visible": true
       }
     ],
     "CALZ3504": [
@@ -15029,30 +15678,30 @@
         "variedad_id": "BERM2366-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 37800,
-        "precio_unitario": 37800,
+        "precio": 33000,
+        "precio_unitario": 33000,
         "cantidad_minima": 1,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BERM2366-Docena",
         "variedad_id": "BERM2366-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
-        "precio": 29400,
-        "precio_unitario": 29400,
+        "precio": 27000,
+        "precio_unitario": 27000,
         "cantidad_minima": 12,
-        "visible": false
+        "visible": true
       },
       {
         "id": "BERM2366-Curva",
         "variedad_id": "BERM2366-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
-        "precio": 31500,
-        "precio_unitario": 31500,
+        "precio": 29000,
+        "precio_unitario": 29000,
         "cantidad_minima": 6,
-        "visible": false
+        "visible": true
       }
     ],
     "SHOR2420": [
@@ -15818,6 +16467,16 @@
         "precio": 15000,
         "precio_unitario": 15000,
         "cantidad_minima": 5,
+        "visible": true
+      },
+      {
+        "id": "CONJ9515-Pack x3",
+        "variedad_id": "CONJ9515-Pack x3",
+        "nombre": "Pack x3",
+        "variedad": "Pack x3",
+        "precio": 18000,
+        "precio_unitario": 18000,
+        "cantidad_minima": 3,
         "visible": true
       }
     ],
