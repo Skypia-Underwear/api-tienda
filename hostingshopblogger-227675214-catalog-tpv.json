@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T12:01:17.256Z",
-  "timestamp_ms": 1797681804784,
+  "generated_at": "2026-12-20T00:14:11.740Z",
+  "timestamp_ms": 1797725745834,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -260,6 +260,10 @@
     },
     "DEMIN": {
       "hex": "124A6D",
+      "textEdge": "White"
+    },
+    "FUCSIA": {
+      "hex": "E41576",
       "textEdge": "White"
     }
   },
@@ -810,8 +814,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BOXE4793-Menor",
+          "variedad_id": "BOXE4793-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 5500,
@@ -820,8 +824,8 @@
           "visible": true
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BOXE4793-Docena",
+          "variedad_id": "BOXE4793-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 4000,
@@ -830,8 +834,8 @@
           "visible": true
         },
         {
-          "id": "Combo",
-          "variedad_id": "Combo",
+          "id": "BOXE4793-Combo",
+          "variedad_id": "BOXE4793-Combo",
           "nombre": "Combo",
           "variedad": "Combo",
           "precio": 4375,
@@ -840,8 +844,8 @@
           "visible": true
         },
         {
-          "id": "Fardo",
-          "variedad_id": "Fardo",
+          "id": "BOXE4793-Fardo",
+          "variedad_id": "BOXE4793-Fardo",
           "nombre": "Fardo",
           "variedad": "Fardo",
           "precio": 4375,
@@ -850,8 +854,8 @@
           "visible": true
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "BOXE4793-Pack x3",
+          "variedad_id": "BOXE4793-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 4500,
@@ -943,8 +947,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BOXE4797-Menor",
+          "variedad_id": "BOXE4797-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 4500,
@@ -953,8 +957,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BOXE4797-Docena",
+          "variedad_id": "BOXE4797-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 3500,
@@ -963,8 +967,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "BOXE4797-Pack x3",
+          "variedad_id": "BOXE4797-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 4250,
@@ -1280,8 +1284,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BOXE5151-Menor",
+          "variedad_id": "BOXE5151-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 4680,
@@ -1290,8 +1294,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BOXE5151-Docena",
+          "variedad_id": "BOXE5151-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 3640,
@@ -1300,8 +1304,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "BOXE5151-Pack x3",
+          "variedad_id": "BOXE5151-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 4420,
@@ -1631,8 +1635,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BOXE7915-Menor",
+          "variedad_id": "BOXE7915-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 4500,
@@ -1641,8 +1645,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BOXE7915-Docena",
+          "variedad_id": "BOXE7915-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 3500,
@@ -1651,8 +1655,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "BOXE7915-Pack x3",
+          "variedad_id": "BOXE7915-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 4250,
@@ -1863,8 +1867,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMP8564-Menor",
+          "variedad_id": "CAMP8564-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 27000,
@@ -1873,8 +1877,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMP8564-Docena",
+          "variedad_id": "CAMP8564-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 21000,
@@ -1980,8 +1984,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CONJ6330-Menor",
+          "variedad_id": "CONJ6330-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 70000,
@@ -1990,8 +1994,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CONJ6330-Docena",
+          "variedad_id": "CONJ6330-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 63000,
@@ -2000,8 +2004,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "CONJ6330-Curva",
+          "variedad_id": "CONJ6330-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 67500,
@@ -2121,8 +2125,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "JOGG2883-Menor",
+          "variedad_id": "JOGG2883-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 18000,
@@ -2131,8 +2135,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "JOGG2883-Docena",
+          "variedad_id": "JOGG2883-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 14000,
@@ -2141,8 +2145,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "JOGG2883-Curva",
+          "variedad_id": "JOGG2883-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 15000,
@@ -2262,8 +2266,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "JOGG9403-Menor",
+          "variedad_id": "JOGG9403-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 23400,
@@ -2272,8 +2276,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "JOGG9403-Docena",
+          "variedad_id": "JOGG9403-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 18200,
@@ -2282,8 +2286,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "JOGG9403-Curva",
+          "variedad_id": "JOGG9403-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 19500,
@@ -2333,8 +2337,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "MEDI4227-Menor",
+          "variedad_id": "MEDI4227-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 3600,
@@ -2343,8 +2347,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "MEDI4227-Docena",
+          "variedad_id": "MEDI4227-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 2800,
@@ -2353,8 +2357,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "MEDI4227-Pack x3",
+          "variedad_id": "MEDI4227-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 3400,
@@ -2990,8 +2994,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "PANT7095-Menor",
+          "variedad_id": "PANT7095-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 14400,
@@ -3000,8 +3004,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "PANT7095-Docena",
+          "variedad_id": "PANT7095-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 11200,
@@ -3010,8 +3014,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "PANT7095-Curva",
+          "variedad_id": "PANT7095-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 12000,
@@ -3257,8 +3261,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMP2546-Menor",
+          "variedad_id": "CAMP2546-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 64800,
@@ -3267,8 +3271,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMP2546-Docena",
+          "variedad_id": "CAMP2546-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 50400,
@@ -3479,8 +3483,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "SUET1224-Menor",
+          "variedad_id": "SUET1224-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 39600,
@@ -3489,8 +3493,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "SUET1224-Docena",
+          "variedad_id": "SUET1224-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 30800,
@@ -3499,8 +3503,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "SUET1224-Curva",
+          "variedad_id": "SUET1224-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 33000,
@@ -3711,8 +3715,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "SUET9180-Menor",
+          "variedad_id": "SUET9180-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 45000,
@@ -3721,8 +3725,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "SUET9180-Docena",
+          "variedad_id": "SUET9180-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 35000,
@@ -3731,8 +3735,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "SUET9180-Curva",
+          "variedad_id": "SUET9180-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 37500,
@@ -4062,8 +4066,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMP9305-Menor",
+          "variedad_id": "CAMP9305-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 68400,
@@ -4072,8 +4076,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMP9305-Docena",
+          "variedad_id": "CAMP9305-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 53200,
@@ -4151,8 +4155,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMP5784-Menor",
+          "variedad_id": "CAMP5784-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 90000,
@@ -4161,8 +4165,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMP5784-Docena",
+          "variedad_id": "CAMP5784-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 70000,
@@ -4282,8 +4286,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CALZ3504-Menor",
+          "variedad_id": "CALZ3504-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 14400,
@@ -4292,8 +4296,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CALZ3504-Docena",
+          "variedad_id": "CALZ3504-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 11200,
@@ -4574,8 +4578,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "PANT4725-Menor",
+          "variedad_id": "PANT4725-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 14400,
@@ -4584,8 +4588,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "PANT4725-Docena",
+          "variedad_id": "PANT4725-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 11200,
@@ -4594,8 +4598,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "PANT4725-Curva",
+          "variedad_id": "PANT4725-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 12000,
@@ -4799,8 +4803,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "JOGG7126-Menor",
+          "variedad_id": "JOGG7126-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 27000,
@@ -4809,8 +4813,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "JOGG7126-Docena",
+          "variedad_id": "JOGG7126-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 21000,
@@ -4819,8 +4823,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "JOGG7126-Curva",
+          "variedad_id": "JOGG7126-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 22500,
@@ -4968,8 +4972,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMI9176-Menor",
+          "variedad_id": "CAMI9176-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 16200,
@@ -4978,8 +4982,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMI9176-Docena",
+          "variedad_id": "CAMI9176-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 12600,
@@ -4988,8 +4992,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "CAMI9176-Pack x3",
+          "variedad_id": "CAMI9176-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 15300,
@@ -5123,8 +5127,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CHAL1354-Menor",
+          "variedad_id": "CHAL1354-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 14400,
@@ -5133,8 +5137,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "CHAL1354-Curva",
+          "variedad_id": "CHAL1354-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 12000,
@@ -5310,8 +5314,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMI1911-Menor",
+          "variedad_id": "CAMI1911-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 16200,
@@ -5320,8 +5324,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMI1911-Docena",
+          "variedad_id": "CAMI1911-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 12600,
@@ -5330,8 +5334,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "CAMI1911-Pack x3",
+          "variedad_id": "CAMI1911-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 15300,
@@ -5479,8 +5483,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "PANT5738-Menor",
+          "variedad_id": "PANT5738-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 46800,
@@ -5489,8 +5493,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "PANT5738-Docena",
+          "variedad_id": "PANT5738-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 36400,
@@ -5499,8 +5503,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "PANT5738-Curva",
+          "variedad_id": "PANT5738-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 39000,
@@ -5872,8 +5876,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME4798-Menor",
+          "variedad_id": "REME4798-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 25200,
@@ -5882,8 +5886,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME4798-Docena",
+          "variedad_id": "REME4798-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 19600,
@@ -5892,8 +5896,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME4798-Curva",
+          "variedad_id": "REME4798-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 21000,
@@ -6139,8 +6143,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMP5671-Menor",
+          "variedad_id": "CAMP5671-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 68400,
@@ -6149,8 +6153,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMP5671-Docena",
+          "variedad_id": "CAMP5671-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 53200,
@@ -6480,8 +6484,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "JOGG2618-Menor",
+          "variedad_id": "JOGG2618-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 39600,
@@ -6490,8 +6494,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "JOGG2618-Docena",
+          "variedad_id": "JOGG2618-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 30800,
@@ -6500,8 +6504,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "JOGG2618-Curva",
+          "variedad_id": "JOGG2618-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 33000,
@@ -6782,8 +6786,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "PANT3853-Menor",
+          "variedad_id": "PANT3853-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 54000,
@@ -6792,8 +6796,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "PANT3853-Docena",
+          "variedad_id": "PANT3853-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 42000,
@@ -6802,8 +6806,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "PANT3853-Curva",
+          "variedad_id": "PANT3853-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 45000,
@@ -7091,8 +7095,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMP7014-Menor",
+          "variedad_id": "CAMP7014-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 77400,
@@ -7101,8 +7105,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMP7014-Docena",
+          "variedad_id": "CAMP7014-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 60200,
@@ -7334,8 +7338,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "JOGG1309-Menor",
+          "variedad_id": "JOGG1309-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 19800,
@@ -7344,8 +7348,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "JOGG1309-Docena",
+          "variedad_id": "JOGG1309-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 15400,
@@ -7354,8 +7358,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "JOGG1309-Curva",
+          "variedad_id": "JOGG1309-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 16500,
@@ -7447,8 +7451,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BOXE8078-Menor",
+          "variedad_id": "BOXE8078-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 3960,
@@ -7457,8 +7461,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BOXE8078-Docena",
+          "variedad_id": "BOXE8078-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 3080,
@@ -7467,8 +7471,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "BOXE8078-Pack x3",
+          "variedad_id": "BOXE8078-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 3740,
@@ -7553,8 +7557,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BERM2366-Menor",
+          "variedad_id": "BERM2366-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 37800,
@@ -7563,8 +7567,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BERM2366-Docena",
+          "variedad_id": "BERM2366-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 29400,
@@ -7573,8 +7577,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "BERM2366-Curva",
+          "variedad_id": "BERM2366-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 31500,
@@ -7659,8 +7663,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "SHOR2420-Menor",
+          "variedad_id": "SHOR2420-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 34200,
@@ -7669,8 +7673,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "SHOR2420-Docena",
+          "variedad_id": "SHOR2420-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 26600,
@@ -7679,8 +7683,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "SHOR2420-Curva",
+          "variedad_id": "SHOR2420-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 28500,
@@ -8199,8 +8203,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BOXE7529-Menor",
+          "variedad_id": "BOXE7529-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 5500,
@@ -8209,8 +8213,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BOXE7529-Docena",
+          "variedad_id": "BOXE7529-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 4000,
@@ -8219,8 +8223,8 @@
           "visible": false
         },
         {
-          "id": "Combo",
-          "variedad_id": "Combo",
+          "id": "BOXE7529-Combo",
+          "variedad_id": "BOXE7529-Combo",
           "nombre": "Combo",
           "variedad": "Combo",
           "precio": 4375,
@@ -8229,8 +8233,8 @@
           "visible": false
         },
         {
-          "id": "Fardo",
-          "variedad_id": "Fardo",
+          "id": "BOXE7529-Fardo",
+          "variedad_id": "BOXE7529-Fardo",
           "nombre": "Fardo",
           "variedad": "Fardo",
           "precio": 4375,
@@ -8239,8 +8243,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "BOXE7529-Pack x3",
+          "variedad_id": "BOXE7529-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 4500,
@@ -8444,8 +8448,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BOXE8950-Menor",
+          "variedad_id": "BOXE8950-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 5500,
@@ -8454,8 +8458,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BOXE8950-Docena",
+          "variedad_id": "BOXE8950-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 4000,
@@ -8464,8 +8468,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "BOXE8950-Pack x3",
+          "variedad_id": "BOXE8950-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 4500,
@@ -8515,8 +8519,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME4447-Menor",
+          "variedad_id": "REME4447-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 10800,
@@ -8525,8 +8529,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME4447-Docena",
+          "variedad_id": "REME4447-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 8400,
@@ -8535,8 +8539,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME4447-Curva",
+          "variedad_id": "REME4447-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 9000,
@@ -8642,8 +8646,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME2161-Menor",
+          "variedad_id": "REME2161-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 13500,
@@ -8652,8 +8656,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME2161-Docena",
+          "variedad_id": "REME2161-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 10500,
@@ -8662,8 +8666,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME2161-Curva",
+          "variedad_id": "REME2161-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 11250,
@@ -8727,8 +8731,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME2271-Menor",
+          "variedad_id": "REME2271-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 9900,
@@ -8737,8 +8741,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME2271-Docena",
+          "variedad_id": "REME2271-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 7700,
@@ -8747,8 +8751,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME2271-Curva",
+          "variedad_id": "REME2271-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 8250,
@@ -8854,8 +8858,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME9224-Menor",
+          "variedad_id": "REME9224-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 9000,
@@ -8864,8 +8868,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME9224-Docena",
+          "variedad_id": "REME9224-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 7000,
@@ -8874,8 +8878,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME9224-Curva",
+          "variedad_id": "REME9224-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 7500,
@@ -8981,8 +8985,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME7312-Menor",
+          "variedad_id": "REME7312-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 8100,
@@ -8991,8 +8995,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME7312-Docena",
+          "variedad_id": "REME7312-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 6300,
@@ -9001,8 +9005,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME7312-Curva",
+          "variedad_id": "REME7312-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 6750,
@@ -9020,19 +9024,19 @@
       "secondarySku": "WS-1794015915767-6",
       "model": "Básica Cuello Redondo Lisa Infantil",
       "name": "Básica Cuello Redondo Lisa Infantil",
-      "price": 5000,
+      "price": 4500,
       "minor_surcharge": 4000,
       "category": "Remera",
       "categoryName": "Remera",
       "parentCategory": "INDUMENTARIA",
       "brand": "QP",
-      "gender": "Unisex",
+      "gender": "UNISEX",
       "season": "VERANO",
       "style": "Urbano / Casual",
       "material": "Algodón Jersey Peinado",
-      "ageGroup": "",
-      "sizes": "Surtido,S,M,L,XL,2XL,3XL,4XL,5XL,6XL",
-      "colors": "Surtido",
+      "ageGroup": "INFANTIL",
+      "sizes": "Surtido, 4, 6, 8, 10, 12",
+      "colors": "Surtido, Negro, Blanco, Rosa, Celeste, Gris, Verde, Rojo, Azul, Lavanda, FUCSIA",
       "image": "https://drive.google.com/thumbnail?id=1NEJ-q7dQ9eVgfbYYQM16OEi_-rqqqe1n&sz=s600-rw",
       "variations": [
         {
@@ -9040,105 +9044,959 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Surtido-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Surtido-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Surtido-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Surtido-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Surtido-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Negro-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Negro-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Negro-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Negro-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Negro-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Negro-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Blanco-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Blanco-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Blanco-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Blanco-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Blanco-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Blanco-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rosa-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rosa-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rosa-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rosa-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rosa-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rosa-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rosa",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Celeste-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Celeste-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Celeste-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Celeste-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Celeste-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Celeste-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Celeste",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Gris-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Gris-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Gris-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Gris-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Gris-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Gris-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Verde-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Verde-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Verde-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Verde-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Verde-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Verde-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rojo-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rojo",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rojo-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rojo",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rojo-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rojo",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rojo-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rojo",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rojo-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rojo",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Rojo-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Rojo",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Azul-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Azul-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Azul-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Azul-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Azul-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Azul-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Lavanda-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Lavanda",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Lavanda-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Lavanda",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Lavanda-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Lavanda",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Lavanda-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Lavanda",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Lavanda-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Lavanda",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Lavanda-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Lavanda",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "FUCSIA",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-4-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "FUCSIA",
+          "size": "4",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-6-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "FUCSIA",
+          "size": "6",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-8-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "FUCSIA",
+          "size": "8",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-10-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "FUCSIA",
+          "size": "10",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-12-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "FUCSIA",
+          "size": "12",
+          "stock": 10
+        },
+        {
+          "variation_id": "REME7033-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
           "stock": 0
         },
         {
-          "variation_id": "REME7033-Surtido-S-Skypia Underwear",
-          "store_id": "Skypia Underwear",
+          "variation_id": "REME7033-Surtido-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
           "color": "Surtido",
-          "size": "S",
+          "size": "4",
           "stock": 0
         },
         {
-          "variation_id": "REME7033-Surtido-M-Skypia Underwear",
-          "store_id": "Skypia Underwear",
+          "variation_id": "REME7033-Surtido-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
           "color": "Surtido",
-          "size": "M",
+          "size": "6",
           "stock": 0
         },
         {
-          "variation_id": "REME7033-Surtido-L-Skypia Underwear",
-          "store_id": "Skypia Underwear",
+          "variation_id": "REME7033-Surtido-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
           "color": "Surtido",
-          "size": "L",
-          "stock": -12
-        },
-        {
-          "variation_id": "REME7033-Surtido-XL-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "XL",
+          "size": "8",
           "stock": 0
         },
         {
-          "variation_id": "REME7033-Surtido-2XL-Skypia Underwear",
-          "store_id": "Skypia Underwear",
+          "variation_id": "REME7033-Surtido-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
           "color": "Surtido",
-          "size": "2XL",
-          "stock": -15
-        },
-        {
-          "variation_id": "REME7033-Surtido-3XL-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "3XL",
+          "size": "10",
           "stock": 0
         },
         {
-          "variation_id": "REME7033-Surtido-4XL-Skypia Underwear",
-          "store_id": "Skypia Underwear",
+          "variation_id": "REME7033-Surtido-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
           "color": "Surtido",
-          "size": "4XL",
+          "size": "12",
           "stock": 0
         },
         {
-          "variation_id": "REME7033-Surtido-5XL-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "5XL",
+          "variation_id": "REME7033-Negro-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "Surtido",
           "stock": 0
         },
         {
-          "variation_id": "REME7033-Surtido-6XL-Skypia Underwear",
-          "store_id": "Skypia Underwear",
-          "color": "Surtido",
-          "size": "6XL",
-          "stock": -1
+          "variation_id": "REME7033-Negro-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Negro-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Negro-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Negro-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Negro-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Blanco-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Blanco-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Blanco-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Blanco-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Blanco-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Blanco-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rosa-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rosa",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rosa-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rosa",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rosa-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rosa",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rosa-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rosa",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rosa-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rosa",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rosa-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rosa",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Celeste-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Celeste-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Celeste-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Celeste-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Celeste-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Celeste-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Celeste",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Gris-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Gris-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Gris-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Gris-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Gris-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Gris-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Verde-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Verde-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Verde-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Verde-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Verde-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Verde-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rojo-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rojo-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rojo-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rojo-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rojo-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Rojo-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Rojo",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Azul-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Azul-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Azul-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Azul-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Azul-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Azul-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Lavanda-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Lavanda",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Lavanda-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Lavanda",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Lavanda-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Lavanda",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Lavanda-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Lavanda",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Lavanda-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Lavanda",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-Lavanda-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Lavanda",
+          "size": "12",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "FUCSIA",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-4-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "FUCSIA",
+          "size": "4",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-6-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "FUCSIA",
+          "size": "6",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-8-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "FUCSIA",
+          "size": "8",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-10-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "FUCSIA",
+          "size": "10",
+          "stock": 0
+        },
+        {
+          "variation_id": "REME7033-FUCSIA-12-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "FUCSIA",
+          "size": "12",
+          "stock": 0
         }
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME7033-Menor",
+          "variedad_id": "REME7033-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 9000,
-          "precio_unitario": 9000,
+          "precio": 8500,
+          "precio_unitario": 8500,
           "cantidad_minima": 1,
-          "visible": false
+          "visible": true
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME7033-Docena",
+          "variedad_id": "REME7033-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 7000,
           "precio_unitario": 7000,
           "cantidad_minima": 12,
-          "visible": false
+          "visible": true
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME7033-Curva",
+          "variedad_id": "REME7033-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 7500,
           "precio_unitario": 7500,
           "cantidad_minima": 9,
-          "visible": false
+          "visible": true
         }
       ],
-      "lastUpdate": "2026-11-24T03:00:00.000Z",
+      "lastUpdate": "2026-12-19T23:54:10.410Z",
       "fecha_creacion": ""
     },
     {
@@ -9167,7 +10025,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": -12
+          "stock": -24
         },
         {
           "variation_id": "REME4544-Surtido-3XL-Skypia Underwear",
@@ -9179,8 +10037,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME4544-Menor",
+          "variedad_id": "REME4544-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 15300,
@@ -9189,8 +10047,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME4544-Docena",
+          "variedad_id": "REME4544-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 11900,
@@ -9199,8 +10057,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME4544-Curva",
+          "variedad_id": "REME4544-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 12750,
@@ -9285,8 +10143,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BUZO3000-Menor",
+          "variedad_id": "BUZO3000-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 23400,
@@ -9295,8 +10153,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BUZO3000-Docena",
+          "variedad_id": "BUZO3000-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 18200,
@@ -9305,8 +10163,8 @@
           "visible": true
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "BUZO3000-Curva",
+          "variedad_id": "BUZO3000-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 19500,
@@ -9363,8 +10221,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMP1147-Menor",
+          "variedad_id": "CAMP1147-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 32400,
@@ -9373,8 +10231,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMP1147-Docena",
+          "variedad_id": "CAMP1147-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 25200,
@@ -9424,8 +10282,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BUZO5374-Menor",
+          "variedad_id": "BUZO5374-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 25200,
@@ -9434,8 +10292,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BUZO5374-Docena",
+          "variedad_id": "BUZO5374-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 19600,
@@ -9444,8 +10302,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "BUZO5374-Curva",
+          "variedad_id": "BUZO5374-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 21000,
@@ -9551,8 +10409,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "REME8602-Menor",
+          "variedad_id": "REME8602-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 12600,
@@ -9561,8 +10419,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "REME8602-Docena",
+          "variedad_id": "REME8602-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 9800,
@@ -9571,8 +10429,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "REME8602-Curva",
+          "variedad_id": "REME8602-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 10500,
@@ -9678,8 +10536,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMI5175-Menor",
+          "variedad_id": "CAMI5175-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 8100,
@@ -9688,8 +10546,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMI5175-Docena",
+          "variedad_id": "CAMI5175-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 6300,
@@ -9698,8 +10556,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "CAMI5175-Pack x3",
+          "variedad_id": "CAMI5175-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 7650,
@@ -9805,8 +10663,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CAMI7351-Menor",
+          "variedad_id": "CAMI7351-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 8100,
@@ -9815,8 +10673,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CAMI7351-Docena",
+          "variedad_id": "CAMI7351-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 6300,
@@ -9825,8 +10683,8 @@
           "visible": false
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "CAMI7351-Pack x3",
+          "variedad_id": "CAMI7351-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 7650,
@@ -9960,8 +10818,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "JOGG3785-Menor",
+          "variedad_id": "JOGG3785-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 16200,
@@ -9970,8 +10828,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "JOGG3785-Docena",
+          "variedad_id": "JOGG3785-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 12600,
@@ -9980,8 +10838,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "JOGG3785-Curva",
+          "variedad_id": "JOGG3785-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 13500,
@@ -10115,8 +10973,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "JOGG3424-Menor",
+          "variedad_id": "JOGG3424-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 25200,
@@ -10125,8 +10983,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "JOGG3424-Docena",
+          "variedad_id": "JOGG3424-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 19600,
@@ -10135,8 +10993,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "JOGG3424-Curva",
+          "variedad_id": "JOGG3424-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 21000,
@@ -10221,8 +11079,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BUZO9207-Menor",
+          "variedad_id": "BUZO9207-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 32400,
@@ -10231,8 +11089,8 @@
           "visible": false
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BUZO9207-Docena",
+          "variedad_id": "BUZO9207-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 25200,
@@ -10241,8 +11099,8 @@
           "visible": false
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "BUZO9207-Curva",
+          "variedad_id": "BUZO9207-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 27000,
@@ -10600,8 +11458,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "BOXE002-Menor",
+          "variedad_id": "BOXE002-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 5500,
@@ -10610,8 +11468,8 @@
           "visible": true
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "BOXE002-Docena",
+          "variedad_id": "BOXE002-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 4000,
@@ -10620,8 +11478,8 @@
           "visible": true
         },
         {
-          "id": "Combo",
-          "variedad_id": "Combo",
+          "id": "BOXE002-Combo",
+          "variedad_id": "BOXE002-Combo",
           "nombre": "Combo",
           "variedad": "Combo",
           "precio": 4375,
@@ -10630,8 +11488,8 @@
           "visible": true
         },
         {
-          "id": "Fardo",
-          "variedad_id": "Fardo",
+          "id": "BOXE002-Fardo",
+          "variedad_id": "BOXE002-Fardo",
           "nombre": "Fardo",
           "variedad": "Fardo",
           "precio": 4375,
@@ -10640,8 +11498,8 @@
           "visible": true
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "BOXE002-Pack x3",
+          "variedad_id": "BOXE002-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 4500,
@@ -10803,8 +11661,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CHAL5451-Menor",
+          "variedad_id": "CHAL5451-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 46200,
@@ -10813,8 +11671,8 @@
           "visible": true
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "CHAL5451-Curva",
+          "variedad_id": "CHAL5451-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 38850,
@@ -10823,8 +11681,8 @@
           "visible": true
         },
         {
-          "id": "Media-Docena",
-          "variedad_id": "Media-Docena",
+          "id": "CHAL5451-Media-Docena",
+          "variedad_id": "CHAL5451-Media-Docena",
           "nombre": "Media-Docena",
           "variedad": "Media-Docena",
           "precio": 35700,
@@ -10862,7 +11720,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": -9
         },
         {
           "variation_id": "CONJ9305-Surtido-1-Skypia Underwear",
@@ -11364,37 +12222,47 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CONJ9305-Menor",
+          "variedad_id": "CONJ9305-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 7040,
-          "precio_unitario": 7040,
+          "precio": 7000,
+          "precio_unitario": 7000,
           "cantidad_minima": 1,
           "visible": true
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
-          "nombre": "Docena",
-          "variedad": "Docena",
-          "precio": 5120,
-          "precio_unitario": 5120,
-          "cantidad_minima": 12,
+          "id": "CONJ9305-Curva",
+          "variedad_id": "CONJ9305-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 5500,
+          "precio_unitario": 5500,
+          "cantidad_minima": 5,
           "visible": true
         },
         {
-          "id": "Pack x3",
-          "variedad_id": "Pack x3",
+          "id": "CONJ9305-Pack x3",
+          "variedad_id": "CONJ9305-Pack x3",
           "nombre": "Pack x3",
           "variedad": "Pack x3",
           "precio": 5760,
           "precio_unitario": 5760,
           "cantidad_minima": 3,
           "visible": true
+        },
+        {
+          "id": "CONJ9305-Pack x3",
+          "variedad_id": "CONJ9305-Pack x3",
+          "nombre": "Pack x3",
+          "variedad": "Pack x3",
+          "precio": 6000,
+          "precio_unitario": 6000,
+          "cantidad_minima": 3,
+          "visible": true
         }
       ],
-      "lastUpdate": "2026-12-18T18:28:46.533Z",
+      "lastUpdate": "2026-12-19T20:13:35.240Z",
       "fecha_creacion": ""
     },
     {
@@ -11423,7 +12291,7 @@
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": -2
         },
         {
           "variation_id": "CONJ9515-Surtido-S-Skypia Underwear",
@@ -11465,7 +12333,7 @@
           "store_id": "Skypia Underwear",
           "color": "Negro",
           "size": "Surtido",
-          "stock": 0
+          "stock": -1
         },
         {
           "variation_id": "CONJ9515-Negro-S-Skypia Underwear",
@@ -11925,37 +12793,27 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CONJ9515-Menor",
+          "variedad_id": "CONJ9515-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
-          "precio": 20900,
-          "precio_unitario": 20900,
+          "precio": 20000,
+          "precio_unitario": 20000,
           "cantidad_minima": 1,
           "visible": true
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
-          "nombre": "Docena",
-          "variedad": "Docena",
-          "precio": 15200,
-          "precio_unitario": 15200,
-          "cantidad_minima": 12,
-          "visible": true
-        },
-        {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "CONJ9515-Curva",
+          "variedad_id": "CONJ9515-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
-          "precio": 17575,
-          "precio_unitario": 17575,
+          "precio": 15000,
+          "precio_unitario": 15000,
           "cantidad_minima": 5,
           "visible": true
         }
       ],
-      "lastUpdate": "2026-12-18T17:14:07.016Z",
+      "lastUpdate": "2026-12-20T00:14:01.584Z",
       "fecha_creacion": ""
     },
     {
@@ -12402,8 +13260,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CHOM1020-Menor",
+          "variedad_id": "CHOM1020-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 21600,
@@ -12412,8 +13270,8 @@
           "visible": true
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CHOM1020-Docena",
+          "variedad_id": "CHOM1020-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 16800,
@@ -12422,8 +13280,8 @@
           "visible": true
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "CHOM1020-Curva",
+          "variedad_id": "CHOM1020-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 18000,
@@ -12529,8 +13387,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CHOM2790-Menor",
+          "variedad_id": "CHOM2790-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 19800,
@@ -12539,8 +13397,8 @@
           "visible": true
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CHOM2790-Docena",
+          "variedad_id": "CHOM2790-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 15400,
@@ -12549,8 +13407,8 @@
           "visible": true
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "CHOM2790-Curva",
+          "variedad_id": "CHOM2790-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 16500,
@@ -12642,8 +13500,8 @@
       ],
       "prices": [
         {
-          "id": "Menor",
-          "variedad_id": "Menor",
+          "id": "CHOM4640-Menor",
+          "variedad_id": "CHOM4640-Menor",
           "nombre": "Menor",
           "variedad": "Menor",
           "precio": 23400,
@@ -12652,8 +13510,8 @@
           "visible": true
         },
         {
-          "id": "Docena",
-          "variedad_id": "Docena",
+          "id": "CHOM4640-Docena",
+          "variedad_id": "CHOM4640-Docena",
           "nombre": "Docena",
           "variedad": "Docena",
           "precio": 18200,
@@ -12662,8 +13520,8 @@
           "visible": true
         },
         {
-          "id": "Curva",
-          "variedad_id": "Curva",
+          "id": "CHOM4640-Curva",
+          "variedad_id": "CHOM4640-Curva",
           "nombre": "Curva",
           "variedad": "Curva",
           "precio": 19500,
@@ -13062,6 +13920,11 @@
       "ALIAS": "Ricaldisimo",
       "CBU": "93242292312",
       "ESTADO": true,
+      "NOTIFICAR_TPV": true,
+      "PROVEEDOR_API": "MERCADOPAGO",
+      "VOZ_TPV": true,
+      "MP_TOKEN_KEY": "MP_TOKEN_MercadoPago-01",
+      "MP_WEBHOOK_SLUG": "MercadoPago-01",
       "id": "MercadoPago-01",
       "banco": "Mercado Pago",
       "name": "Juan Diego Ricaldi SImon",
@@ -13078,6 +13941,11 @@
       "ALIAS": "D.MIRYAN.2946",
       "CBU": "3100002211800271",
       "ESTADO": true,
+      "NOTIFICAR_TPV": false,
+      "PROVEEDOR_API": "",
+      "VOZ_TPV": false,
+      "MP_TOKEN_KEY": "",
+      "MP_WEBHOOK_SLUG": "",
       "id": "MercadoPago-02",
       "banco": "MercadoPago",
       "name": "Julia Miryan Fernandez",
@@ -13094,6 +13962,11 @@
       "ALIAS": "huir.pozo.bueno.mp",
       "CBU": "3100076494873820",
       "ESTADO": true,
+      "NOTIFICAR_TPV": false,
+      "PROVEEDOR_API": "",
+      "VOZ_TPV": false,
+      "MP_TOKEN_KEY": "",
+      "MP_WEBHOOK_SLUG": "",
       "id": "MercadoPago-03",
       "banco": "MercadoPago",
       "name": "Yamil Colque Fernández",
@@ -13110,6 +13983,11 @@
       "ALIAS": "CAST.FER.29",
       "CBU": "3100054757247427",
       "ESTADO": true,
+      "NOTIFICAR_TPV": false,
+      "PROVEEDOR_API": "",
+      "VOZ_TPV": false,
+      "MP_TOKEN_KEY": "",
+      "MP_WEBHOOK_SLUG": "",
       "id": "MercadoPago-04",
       "banco": "MercadoPago",
       "name": "Montaño Rodriguez",
@@ -13126,6 +14004,11 @@
       "ALIAS": "br.3295",
       "CBU": "3100054928135814",
       "ESTADO": true,
+      "NOTIFICAR_TPV": false,
+      "PROVEEDOR_API": "",
+      "VOZ_TPV": false,
+      "MP_TOKEN_KEY": "",
+      "MP_WEBHOOK_SLUG": "",
       "id": "MercadoPago-05",
       "banco": "MercadoPago",
       "name": "Bryan Colque Fernandez",
@@ -13142,6 +14025,11 @@
       "ALIAS": "PISADA.MISION.NOVIO",
       "CBU": "290013110000001919939",
       "ESTADO": true,
+      "NOTIFICAR_TPV": false,
+      "PROVEEDOR_API": "",
+      "VOZ_TPV": false,
+      "MP_TOKEN_KEY": "",
+      "MP_WEBHOOK_SLUG": "",
       "id": "Banco Ciudad - 10",
       "banco": "Banco Ciudad",
       "name": "Colque Fernandez Bryan",
@@ -13158,6 +14046,11 @@
       "ALIAS": "SUIZA.BANCO.MALTA",
       "CBU": "170025140000003403231",
       "ESTADO": true,
+      "NOTIFICAR_TPV": false,
+      "PROVEEDOR_API": "",
+      "VOZ_TPV": false,
+      "MP_TOKEN_KEY": "",
+      "MP_WEBHOOK_SLUG": "",
       "id": "Banco Frances - 11",
       "banco": "Banco Frances",
       "name": "Bryan Colque Fernandez  (BANCO  FRANCES)",
@@ -13174,6 +14067,11 @@
       "ALIAS": "BOLSA.FOCO.PAMPA",
       "CBU": "140005203400551895196",
       "ESTADO": true,
+      "NOTIFICAR_TPV": false,
+      "PROVEEDOR_API": "",
+      "VOZ_TPV": false,
+      "MP_TOKEN_KEY": "",
+      "MP_WEBHOOK_SLUG": "",
       "id": "Banco Provincia - 12",
       "banco": "Banco Provincia",
       "name": "Bryan Colque Fernandez",
@@ -13259,8 +14157,8 @@
   "allVarieties": {
     "BOXE4793": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BOXE4793-Menor",
+        "variedad_id": "BOXE4793-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 5500,
@@ -13269,8 +14167,8 @@
         "visible": true
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BOXE4793-Docena",
+        "variedad_id": "BOXE4793-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 4000,
@@ -13279,8 +14177,8 @@
         "visible": true
       },
       {
-        "id": "Combo",
-        "variedad_id": "Combo",
+        "id": "BOXE4793-Combo",
+        "variedad_id": "BOXE4793-Combo",
         "nombre": "Combo",
         "variedad": "Combo",
         "precio": 4375,
@@ -13289,8 +14187,8 @@
         "visible": true
       },
       {
-        "id": "Fardo",
-        "variedad_id": "Fardo",
+        "id": "BOXE4793-Fardo",
+        "variedad_id": "BOXE4793-Fardo",
         "nombre": "Fardo",
         "variedad": "Fardo",
         "precio": 4375,
@@ -13299,8 +14197,8 @@
         "visible": true
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "BOXE4793-Pack x3",
+        "variedad_id": "BOXE4793-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 4500,
@@ -13311,8 +14209,8 @@
     ],
     "BOXE4797": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BOXE4797-Menor",
+        "variedad_id": "BOXE4797-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 4500,
@@ -13321,8 +14219,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BOXE4797-Docena",
+        "variedad_id": "BOXE4797-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 3500,
@@ -13331,8 +14229,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "BOXE4797-Pack x3",
+        "variedad_id": "BOXE4797-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 4250,
@@ -13343,8 +14241,8 @@
     ],
     "BOXE5151": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BOXE5151-Menor",
+        "variedad_id": "BOXE5151-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 4680,
@@ -13353,8 +14251,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BOXE5151-Docena",
+        "variedad_id": "BOXE5151-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 3640,
@@ -13363,8 +14261,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "BOXE5151-Pack x3",
+        "variedad_id": "BOXE5151-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 4420,
@@ -13375,8 +14273,8 @@
     ],
     "BOXE7915": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BOXE7915-Menor",
+        "variedad_id": "BOXE7915-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 4500,
@@ -13385,8 +14283,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BOXE7915-Docena",
+        "variedad_id": "BOXE7915-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 3500,
@@ -13395,8 +14293,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "BOXE7915-Pack x3",
+        "variedad_id": "BOXE7915-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 4250,
@@ -13407,8 +14305,8 @@
     ],
     "CALZ3504": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CALZ3504-Menor",
+        "variedad_id": "CALZ3504-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 14400,
@@ -13417,8 +14315,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CALZ3504-Docena",
+        "variedad_id": "CALZ3504-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 11200,
@@ -13429,8 +14327,8 @@
     ],
     "CAMP2546": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMP2546-Menor",
+        "variedad_id": "CAMP2546-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 64800,
@@ -13439,8 +14337,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMP2546-Docena",
+        "variedad_id": "CAMP2546-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 50400,
@@ -13451,8 +14349,8 @@
     ],
     "CAMP5784": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMP5784-Menor",
+        "variedad_id": "CAMP5784-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 90000,
@@ -13461,8 +14359,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMP5784-Docena",
+        "variedad_id": "CAMP5784-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 70000,
@@ -13473,8 +14371,8 @@
     ],
     "CAMP8564": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMP8564-Menor",
+        "variedad_id": "CAMP8564-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 27000,
@@ -13483,8 +14381,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMP8564-Docena",
+        "variedad_id": "CAMP8564-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 21000,
@@ -13495,8 +14393,8 @@
     ],
     "CAMP9305": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMP9305-Menor",
+        "variedad_id": "CAMP9305-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 68400,
@@ -13505,8 +14403,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMP9305-Docena",
+        "variedad_id": "CAMP9305-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 53200,
@@ -13517,8 +14415,8 @@
     ],
     "CONJ6330": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CONJ6330-Menor",
+        "variedad_id": "CONJ6330-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 70000,
@@ -13527,8 +14425,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CONJ6330-Docena",
+        "variedad_id": "CONJ6330-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 63000,
@@ -13537,8 +14435,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "CONJ6330-Curva",
+        "variedad_id": "CONJ6330-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 67500,
@@ -13549,8 +14447,8 @@
     ],
     "JOGG2883": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "JOGG2883-Menor",
+        "variedad_id": "JOGG2883-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 18000,
@@ -13559,8 +14457,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "JOGG2883-Docena",
+        "variedad_id": "JOGG2883-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 14000,
@@ -13569,8 +14467,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "JOGG2883-Curva",
+        "variedad_id": "JOGG2883-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 15000,
@@ -13581,8 +14479,8 @@
     ],
     "JOGG7126": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "JOGG7126-Menor",
+        "variedad_id": "JOGG7126-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 27000,
@@ -13591,8 +14489,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "JOGG7126-Docena",
+        "variedad_id": "JOGG7126-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 21000,
@@ -13601,8 +14499,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "JOGG7126-Curva",
+        "variedad_id": "JOGG7126-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 22500,
@@ -13613,8 +14511,8 @@
     ],
     "MEDI4227": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "MEDI4227-Menor",
+        "variedad_id": "MEDI4227-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 3600,
@@ -13623,8 +14521,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "MEDI4227-Docena",
+        "variedad_id": "MEDI4227-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 2800,
@@ -13633,8 +14531,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "MEDI4227-Pack x3",
+        "variedad_id": "MEDI4227-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 3400,
@@ -13645,8 +14543,8 @@
     ],
     "PANT4725": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "PANT4725-Menor",
+        "variedad_id": "PANT4725-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 14400,
@@ -13655,8 +14553,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "PANT4725-Docena",
+        "variedad_id": "PANT4725-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 11200,
@@ -13665,8 +14563,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "PANT4725-Curva",
+        "variedad_id": "PANT4725-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 12000,
@@ -13677,8 +14575,8 @@
     ],
     "PANT7095": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "PANT7095-Menor",
+        "variedad_id": "PANT7095-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 14400,
@@ -13687,8 +14585,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "PANT7095-Docena",
+        "variedad_id": "PANT7095-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 11200,
@@ -13697,8 +14595,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "PANT7095-Curva",
+        "variedad_id": "PANT7095-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 12000,
@@ -13709,8 +14607,8 @@
     ],
     "SUET1224": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "SUET1224-Menor",
+        "variedad_id": "SUET1224-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 39600,
@@ -13719,8 +14617,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "SUET1224-Docena",
+        "variedad_id": "SUET1224-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 30800,
@@ -13729,8 +14627,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "SUET1224-Curva",
+        "variedad_id": "SUET1224-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 33000,
@@ -13741,8 +14639,8 @@
     ],
     "SUET9180": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "SUET9180-Menor",
+        "variedad_id": "SUET9180-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 45000,
@@ -13751,8 +14649,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "SUET9180-Docena",
+        "variedad_id": "SUET9180-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 35000,
@@ -13761,8 +14659,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "SUET9180-Curva",
+        "variedad_id": "SUET9180-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 37500,
@@ -13773,8 +14671,8 @@
     ],
     "CAMI9176": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMI9176-Menor",
+        "variedad_id": "CAMI9176-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 16200,
@@ -13783,8 +14681,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMI9176-Docena",
+        "variedad_id": "CAMI9176-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 12600,
@@ -13793,8 +14691,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "CAMI9176-Pack x3",
+        "variedad_id": "CAMI9176-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 15300,
@@ -13805,8 +14703,8 @@
     ],
     "CHAL1354": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CHAL1354-Menor",
+        "variedad_id": "CHAL1354-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 14400,
@@ -13815,8 +14713,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "CHAL1354-Curva",
+        "variedad_id": "CHAL1354-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 12000,
@@ -13827,8 +14725,8 @@
     ],
     "CAMI1911": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMI1911-Menor",
+        "variedad_id": "CAMI1911-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 16200,
@@ -13837,8 +14735,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMI1911-Docena",
+        "variedad_id": "CAMI1911-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 12600,
@@ -13847,8 +14745,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "CAMI1911-Pack x3",
+        "variedad_id": "CAMI1911-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 15300,
@@ -13859,8 +14757,8 @@
     ],
     "PANT5738": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "PANT5738-Menor",
+        "variedad_id": "PANT5738-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 46800,
@@ -13869,8 +14767,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "PANT5738-Docena",
+        "variedad_id": "PANT5738-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 36400,
@@ -13879,8 +14777,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "PANT5738-Curva",
+        "variedad_id": "PANT5738-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 39000,
@@ -13891,8 +14789,8 @@
     ],
     "REME4798": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME4798-Menor",
+        "variedad_id": "REME4798-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 25200,
@@ -13901,8 +14799,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME4798-Docena",
+        "variedad_id": "REME4798-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 19600,
@@ -13911,8 +14809,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME4798-Curva",
+        "variedad_id": "REME4798-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 21000,
@@ -13923,8 +14821,8 @@
     ],
     "CAMP5671": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMP5671-Menor",
+        "variedad_id": "CAMP5671-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 68400,
@@ -13933,8 +14831,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMP5671-Docena",
+        "variedad_id": "CAMP5671-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 53200,
@@ -13945,8 +14843,8 @@
     ],
     "JOGG2618": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "JOGG2618-Menor",
+        "variedad_id": "JOGG2618-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 39600,
@@ -13955,8 +14853,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "JOGG2618-Docena",
+        "variedad_id": "JOGG2618-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 30800,
@@ -13965,8 +14863,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "JOGG2618-Curva",
+        "variedad_id": "JOGG2618-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 33000,
@@ -13977,8 +14875,8 @@
     ],
     "JOGG9403": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "JOGG9403-Menor",
+        "variedad_id": "JOGG9403-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 23400,
@@ -13987,8 +14885,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "JOGG9403-Docena",
+        "variedad_id": "JOGG9403-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 18200,
@@ -13997,8 +14895,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "JOGG9403-Curva",
+        "variedad_id": "JOGG9403-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 19500,
@@ -14009,8 +14907,8 @@
     ],
     "PANT3853": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "PANT3853-Menor",
+        "variedad_id": "PANT3853-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 54000,
@@ -14019,8 +14917,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "PANT3853-Docena",
+        "variedad_id": "PANT3853-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 42000,
@@ -14029,8 +14927,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "PANT3853-Curva",
+        "variedad_id": "PANT3853-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 45000,
@@ -14041,8 +14939,8 @@
     ],
     "CAMP7014": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMP7014-Menor",
+        "variedad_id": "CAMP7014-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 77400,
@@ -14051,8 +14949,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMP7014-Docena",
+        "variedad_id": "CAMP7014-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 60200,
@@ -14063,8 +14961,8 @@
     ],
     "JOGG1309": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "JOGG1309-Menor",
+        "variedad_id": "JOGG1309-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 19800,
@@ -14073,8 +14971,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "JOGG1309-Docena",
+        "variedad_id": "JOGG1309-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 15400,
@@ -14083,8 +14981,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "JOGG1309-Curva",
+        "variedad_id": "JOGG1309-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 16500,
@@ -14095,8 +14993,8 @@
     ],
     "BOXE8078": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BOXE8078-Menor",
+        "variedad_id": "BOXE8078-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 3960,
@@ -14105,8 +15003,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BOXE8078-Docena",
+        "variedad_id": "BOXE8078-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 3080,
@@ -14115,8 +15013,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "BOXE8078-Pack x3",
+        "variedad_id": "BOXE8078-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 3740,
@@ -14127,8 +15025,8 @@
     ],
     "BERM2366": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BERM2366-Menor",
+        "variedad_id": "BERM2366-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 37800,
@@ -14137,8 +15035,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BERM2366-Docena",
+        "variedad_id": "BERM2366-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 29400,
@@ -14147,8 +15045,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "BERM2366-Curva",
+        "variedad_id": "BERM2366-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 31500,
@@ -14159,8 +15057,8 @@
     ],
     "SHOR2420": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "SHOR2420-Menor",
+        "variedad_id": "SHOR2420-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 34200,
@@ -14169,8 +15067,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "SHOR2420-Docena",
+        "variedad_id": "SHOR2420-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 26600,
@@ -14179,8 +15077,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "SHOR2420-Curva",
+        "variedad_id": "SHOR2420-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 28500,
@@ -14191,8 +15089,8 @@
     ],
     "BOXE7529": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BOXE7529-Menor",
+        "variedad_id": "BOXE7529-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 5500,
@@ -14201,8 +15099,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BOXE7529-Docena",
+        "variedad_id": "BOXE7529-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 4000,
@@ -14211,8 +15109,8 @@
         "visible": false
       },
       {
-        "id": "Combo",
-        "variedad_id": "Combo",
+        "id": "BOXE7529-Combo",
+        "variedad_id": "BOXE7529-Combo",
         "nombre": "Combo",
         "variedad": "Combo",
         "precio": 4375,
@@ -14221,8 +15119,8 @@
         "visible": false
       },
       {
-        "id": "Fardo",
-        "variedad_id": "Fardo",
+        "id": "BOXE7529-Fardo",
+        "variedad_id": "BOXE7529-Fardo",
         "nombre": "Fardo",
         "variedad": "Fardo",
         "precio": 4375,
@@ -14231,8 +15129,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "BOXE7529-Pack x3",
+        "variedad_id": "BOXE7529-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 4500,
@@ -14243,8 +15141,8 @@
     ],
     "BOXE8950": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BOXE8950-Menor",
+        "variedad_id": "BOXE8950-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 5500,
@@ -14253,8 +15151,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BOXE8950-Docena",
+        "variedad_id": "BOXE8950-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 4000,
@@ -14263,8 +15161,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "BOXE8950-Pack x3",
+        "variedad_id": "BOXE8950-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 4500,
@@ -14275,8 +15173,8 @@
     ],
     "REME4447": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME4447-Menor",
+        "variedad_id": "REME4447-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 10800,
@@ -14285,8 +15183,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME4447-Docena",
+        "variedad_id": "REME4447-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 8400,
@@ -14295,8 +15193,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME4447-Curva",
+        "variedad_id": "REME4447-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 9000,
@@ -14307,8 +15205,8 @@
     ],
     "REME2161": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME2161-Menor",
+        "variedad_id": "REME2161-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 13500,
@@ -14317,8 +15215,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME2161-Docena",
+        "variedad_id": "REME2161-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 10500,
@@ -14327,8 +15225,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME2161-Curva",
+        "variedad_id": "REME2161-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 11250,
@@ -14339,8 +15237,8 @@
     ],
     "REME2271": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME2271-Menor",
+        "variedad_id": "REME2271-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 9900,
@@ -14349,8 +15247,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME2271-Docena",
+        "variedad_id": "REME2271-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 7700,
@@ -14359,8 +15257,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME2271-Curva",
+        "variedad_id": "REME2271-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 8250,
@@ -14371,8 +15269,8 @@
     ],
     "REME9224": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME9224-Menor",
+        "variedad_id": "REME9224-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 9000,
@@ -14381,8 +15279,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME9224-Docena",
+        "variedad_id": "REME9224-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 7000,
@@ -14391,8 +15289,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME9224-Curva",
+        "variedad_id": "REME9224-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 7500,
@@ -14403,8 +15301,8 @@
     ],
     "REME7312": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME7312-Menor",
+        "variedad_id": "REME7312-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 8100,
@@ -14413,8 +15311,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME7312-Docena",
+        "variedad_id": "REME7312-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 6300,
@@ -14423,8 +15321,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME7312-Curva",
+        "variedad_id": "REME7312-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 6750,
@@ -14435,40 +15333,40 @@
     ],
     "REME7033": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME7033-Menor",
+        "variedad_id": "REME7033-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 9000,
-        "precio_unitario": 9000,
+        "precio": 8500,
+        "precio_unitario": 8500,
         "cantidad_minima": 1,
-        "visible": false
+        "visible": true
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME7033-Docena",
+        "variedad_id": "REME7033-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 7000,
         "precio_unitario": 7000,
         "cantidad_minima": 12,
-        "visible": false
+        "visible": true
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME7033-Curva",
+        "variedad_id": "REME7033-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 7500,
         "precio_unitario": 7500,
         "cantidad_minima": 9,
-        "visible": false
+        "visible": true
       }
     ],
     "REME4544": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME4544-Menor",
+        "variedad_id": "REME4544-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 15300,
@@ -14477,8 +15375,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME4544-Docena",
+        "variedad_id": "REME4544-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 11900,
@@ -14487,8 +15385,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME4544-Curva",
+        "variedad_id": "REME4544-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 12750,
@@ -14499,8 +15397,8 @@
     ],
     "BUZO3000": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BUZO3000-Menor",
+        "variedad_id": "BUZO3000-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 23400,
@@ -14509,8 +15407,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BUZO3000-Docena",
+        "variedad_id": "BUZO3000-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 18200,
@@ -14519,8 +15417,8 @@
         "visible": true
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "BUZO3000-Curva",
+        "variedad_id": "BUZO3000-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 19500,
@@ -14531,8 +15429,8 @@
     ],
     "CAMP1147": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMP1147-Menor",
+        "variedad_id": "CAMP1147-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 32400,
@@ -14541,8 +15439,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMP1147-Docena",
+        "variedad_id": "CAMP1147-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 25200,
@@ -14553,8 +15451,8 @@
     ],
     "BUZO5374": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BUZO5374-Menor",
+        "variedad_id": "BUZO5374-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 25200,
@@ -14563,8 +15461,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BUZO5374-Docena",
+        "variedad_id": "BUZO5374-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 19600,
@@ -14573,8 +15471,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "BUZO5374-Curva",
+        "variedad_id": "BUZO5374-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 21000,
@@ -14585,8 +15483,8 @@
     ],
     "REME8602": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "REME8602-Menor",
+        "variedad_id": "REME8602-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 12600,
@@ -14595,8 +15493,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "REME8602-Docena",
+        "variedad_id": "REME8602-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 9800,
@@ -14605,8 +15503,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "REME8602-Curva",
+        "variedad_id": "REME8602-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 10500,
@@ -14617,8 +15515,8 @@
     ],
     "CAMI5175": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMI5175-Menor",
+        "variedad_id": "CAMI5175-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 8100,
@@ -14627,8 +15525,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMI5175-Docena",
+        "variedad_id": "CAMI5175-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 6300,
@@ -14637,8 +15535,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "CAMI5175-Pack x3",
+        "variedad_id": "CAMI5175-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 7650,
@@ -14649,8 +15547,8 @@
     ],
     "CAMI7351": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CAMI7351-Menor",
+        "variedad_id": "CAMI7351-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 8100,
@@ -14659,8 +15557,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CAMI7351-Docena",
+        "variedad_id": "CAMI7351-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 6300,
@@ -14669,8 +15567,8 @@
         "visible": false
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "CAMI7351-Pack x3",
+        "variedad_id": "CAMI7351-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 7650,
@@ -14681,8 +15579,8 @@
     ],
     "JOGG3785": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "JOGG3785-Menor",
+        "variedad_id": "JOGG3785-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 16200,
@@ -14691,8 +15589,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "JOGG3785-Docena",
+        "variedad_id": "JOGG3785-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 12600,
@@ -14701,8 +15599,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "JOGG3785-Curva",
+        "variedad_id": "JOGG3785-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 13500,
@@ -14713,8 +15611,8 @@
     ],
     "JOGG3424": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "JOGG3424-Menor",
+        "variedad_id": "JOGG3424-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 25200,
@@ -14723,8 +15621,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "JOGG3424-Docena",
+        "variedad_id": "JOGG3424-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 19600,
@@ -14733,8 +15631,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "JOGG3424-Curva",
+        "variedad_id": "JOGG3424-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 21000,
@@ -14745,8 +15643,8 @@
     ],
     "BUZO9207": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BUZO9207-Menor",
+        "variedad_id": "BUZO9207-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 32400,
@@ -14755,8 +15653,8 @@
         "visible": false
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BUZO9207-Docena",
+        "variedad_id": "BUZO9207-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 25200,
@@ -14765,8 +15663,8 @@
         "visible": false
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "BUZO9207-Curva",
+        "variedad_id": "BUZO9207-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 27000,
@@ -14777,8 +15675,8 @@
     ],
     "BOXE002": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "BOXE002-Menor",
+        "variedad_id": "BOXE002-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 5500,
@@ -14787,8 +15685,8 @@
         "visible": true
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "BOXE002-Docena",
+        "variedad_id": "BOXE002-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 4000,
@@ -14797,8 +15695,8 @@
         "visible": true
       },
       {
-        "id": "Combo",
-        "variedad_id": "Combo",
+        "id": "BOXE002-Combo",
+        "variedad_id": "BOXE002-Combo",
         "nombre": "Combo",
         "variedad": "Combo",
         "precio": 4375,
@@ -14807,8 +15705,8 @@
         "visible": true
       },
       {
-        "id": "Fardo",
-        "variedad_id": "Fardo",
+        "id": "BOXE002-Fardo",
+        "variedad_id": "BOXE002-Fardo",
         "nombre": "Fardo",
         "variedad": "Fardo",
         "precio": 4375,
@@ -14817,8 +15715,8 @@
         "visible": true
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "BOXE002-Pack x3",
+        "variedad_id": "BOXE002-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 4500,
@@ -14829,8 +15727,8 @@
     ],
     "CHAL5451": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CHAL5451-Menor",
+        "variedad_id": "CHAL5451-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 46200,
@@ -14839,8 +15737,8 @@
         "visible": true
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "CHAL5451-Curva",
+        "variedad_id": "CHAL5451-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 38850,
@@ -14849,8 +15747,8 @@
         "visible": true
       },
       {
-        "id": "Media-Docena",
-        "variedad_id": "Media-Docena",
+        "id": "CHAL5451-Media-Docena",
+        "variedad_id": "CHAL5451-Media-Docena",
         "nombre": "Media-Docena",
         "variedad": "Media-Docena",
         "precio": 35700,
@@ -14861,72 +15759,72 @@
     ],
     "CONJ9305": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CONJ9305-Menor",
+        "variedad_id": "CONJ9305-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 7040,
-        "precio_unitario": 7040,
+        "precio": 7000,
+        "precio_unitario": 7000,
         "cantidad_minima": 1,
         "visible": true
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
-        "nombre": "Docena",
-        "variedad": "Docena",
-        "precio": 5120,
-        "precio_unitario": 5120,
-        "cantidad_minima": 12,
+        "id": "CONJ9305-Curva",
+        "variedad_id": "CONJ9305-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 5500,
+        "precio_unitario": 5500,
+        "cantidad_minima": 5,
         "visible": true
       },
       {
-        "id": "Pack x3",
-        "variedad_id": "Pack x3",
+        "id": "CONJ9305-Pack x3",
+        "variedad_id": "CONJ9305-Pack x3",
         "nombre": "Pack x3",
         "variedad": "Pack x3",
         "precio": 5760,
         "precio_unitario": 5760,
         "cantidad_minima": 3,
         "visible": true
+      },
+      {
+        "id": "CONJ9305-Pack x3",
+        "variedad_id": "CONJ9305-Pack x3",
+        "nombre": "Pack x3",
+        "variedad": "Pack x3",
+        "precio": 6000,
+        "precio_unitario": 6000,
+        "cantidad_minima": 3,
+        "visible": true
       }
     ],
     "CONJ9515": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CONJ9515-Menor",
+        "variedad_id": "CONJ9515-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
-        "precio": 20900,
-        "precio_unitario": 20900,
+        "precio": 20000,
+        "precio_unitario": 20000,
         "cantidad_minima": 1,
         "visible": true
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
-        "nombre": "Docena",
-        "variedad": "Docena",
-        "precio": 15200,
-        "precio_unitario": 15200,
-        "cantidad_minima": 12,
-        "visible": true
-      },
-      {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "CONJ9515-Curva",
+        "variedad_id": "CONJ9515-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
-        "precio": 17575,
-        "precio_unitario": 17575,
+        "precio": 15000,
+        "precio_unitario": 15000,
         "cantidad_minima": 5,
         "visible": true
       }
     ],
     "CHOM1020": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CHOM1020-Menor",
+        "variedad_id": "CHOM1020-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 21600,
@@ -14935,8 +15833,8 @@
         "visible": true
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CHOM1020-Docena",
+        "variedad_id": "CHOM1020-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 16800,
@@ -14945,8 +15843,8 @@
         "visible": true
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "CHOM1020-Curva",
+        "variedad_id": "CHOM1020-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 18000,
@@ -14957,8 +15855,8 @@
     ],
     "CHOM2790": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CHOM2790-Menor",
+        "variedad_id": "CHOM2790-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 19800,
@@ -14967,8 +15865,8 @@
         "visible": true
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CHOM2790-Docena",
+        "variedad_id": "CHOM2790-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 15400,
@@ -14977,8 +15875,8 @@
         "visible": true
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "CHOM2790-Curva",
+        "variedad_id": "CHOM2790-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 16500,
@@ -14989,8 +15887,8 @@
     ],
     "CHOM4640": [
       {
-        "id": "Menor",
-        "variedad_id": "Menor",
+        "id": "CHOM4640-Menor",
+        "variedad_id": "CHOM4640-Menor",
         "nombre": "Menor",
         "variedad": "Menor",
         "precio": 23400,
@@ -14999,8 +15897,8 @@
         "visible": true
       },
       {
-        "id": "Docena",
-        "variedad_id": "Docena",
+        "id": "CHOM4640-Docena",
+        "variedad_id": "CHOM4640-Docena",
         "nombre": "Docena",
         "variedad": "Docena",
         "precio": 18200,
@@ -15009,8 +15907,8 @@
         "visible": true
       },
       {
-        "id": "Curva",
-        "variedad_id": "Curva",
+        "id": "CHOM4640-Curva",
+        "variedad_id": "CHOM4640-Curva",
         "nombre": "Curva",
         "variedad": "Curva",
         "precio": 19500,
