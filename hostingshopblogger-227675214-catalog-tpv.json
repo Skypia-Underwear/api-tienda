@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T12:16:41.573Z",
-  "timestamp_ms": 1797769092767,
+  "generated_at": "2026-12-21T12:31:40.453Z",
+  "timestamp_ms": 1797857882691,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -14201,6 +14201,343 @@
       ],
       "lastUpdate": "2026-12-17T03:00:00.000Z",
       "fecha_creacion": ""
+    },
+    {
+      "id": "MUSC1570",
+      "sku": "MUSC1570",
+      "secondarySku": "",
+      "model": "Sudadera Clasic",
+      "name": "Sudadera Clasic",
+      "price": 5800,
+      "minor_surcharge": 0,
+      "category": "Musculosa",
+      "categoryName": "Musculosa",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "SM",
+      "gender": "UNISEX",
+      "season": "VERANO",
+      "style": "Liso",
+      "material": "Algodón Jersey Peinado",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, S, M, L, XL",
+      "colors": "Negro, Beige, Marron, Blanco",
+      "image": "https://drive.google.com/thumbnail?id=19IcNDuRa9MtbZRj8Lao4iOH7YIwUYMBW&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "MUSC1570-Negro-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Negro-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Negro-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Negro-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Negro-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "variation_id": "MUSC1570-Beige-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Beige-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Beige-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Beige-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Beige-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "variation_id": "MUSC1570-Marron-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Marron",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Marron-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Marron",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Marron-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Marron",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Marron-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Marron",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Marron-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Marron",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-S-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "S",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-M-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "M",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-L-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "L",
+          "stock": 10
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-XL-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Blanco",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "variation_id": "MUSC1570-Negro-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Negro-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Negro-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Negro-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Negro-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Beige-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Beige-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Beige-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Beige-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Beige-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Marron-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Marron",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Marron-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Marron",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Marron-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Marron",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Marron-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Marron",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Marron-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Marron",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-S-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-M-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-L-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "variation_id": "MUSC1570-Blanco-XL-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Blanco",
+          "size": "XL",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "MUSC1570-Menor",
+          "variedad_id": "MUSC1570-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 11800,
+          "precio_unitario": 11800,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "MUSC1570-Docena",
+          "variedad_id": "MUSC1570-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 8300,
+          "precio_unitario": 8300,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "MUSC1570-Curva",
+          "variedad_id": "MUSC1570-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 9300,
+          "precio_unitario": 9300,
+          "cantidad_minima": 4,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-21T03:41:52.226Z",
+      "fecha_creacion": ""
     }
   ],
   "clients": [
@@ -16573,6 +16910,38 @@
         "precio": 19500,
         "precio_unitario": 19500,
         "cantidad_minima": 3,
+        "visible": true
+      }
+    ],
+    "MUSC1570": [
+      {
+        "id": "MUSC1570-Menor",
+        "variedad_id": "MUSC1570-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 11800,
+        "precio_unitario": 11800,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "MUSC1570-Docena",
+        "variedad_id": "MUSC1570-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 8300,
+        "precio_unitario": 8300,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "MUSC1570-Curva",
+        "variedad_id": "MUSC1570-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 9300,
+        "precio_unitario": 9300,
+        "cantidad_minima": 4,
         "visible": true
       }
     ]
