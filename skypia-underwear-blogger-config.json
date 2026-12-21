@@ -95,12 +95,12 @@
       "nombre_padre": "GENERAL",
       "categorias": [
         {
-          "codigo": 1,
+          "codigo": 3,
           "nombre": "BOXER",
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/boxer.svg",
           "producto": [
             {
-              "codigo": 1,
+              "codigo": 16,
               "categoria": "BOXER",
               "nombre": "BOXE002",
               "carpeta_id": "1LtLQvp6922vjxdMdRKtbiuIeReVIdmAi",
@@ -163,7 +163,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "139",
+                  "valor": "119",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -240,14 +240,6 @@
                           "stock": "10"
                         },
                         {
-                          "talle": "L",
-                          "stock": "10"
-                        },
-                        {
-                          "talle": "XL",
-                          "stock": "10"
-                        },
-                        {
                           "talle": "XXL",
                           "stock": "10"
                         },
@@ -311,14 +303,6 @@
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
-                        },
-                        {
-                          "talle": "L",
-                          "stock": "10"
-                        },
-                        {
-                          "talle": "XL",
                           "stock": "10"
                         },
                         {
@@ -410,416 +394,6 @@
                 }
               ],
               "upd": "2026-11-28T19:55:54.383Z"
-            },
-            {
-              "codigo": 6,
-              "categoria": "BOXER",
-              "nombre": "BOXE4793",
-              "carpeta_id": "1a_nfAL8Le_zMewlkgf9onMo23M-DMeP3",
-              "descripcion": {
-                "modelo": {
-                  "label": "Modelo",
-                  "valor": "Dragónball"
-                },
-                "marca": {
-                  "label": "Marca",
-                  "valor": "UOMO"
-                },
-                "genero": {
-                  "label": "Género",
-                  "valor": "HOMBRE",
-                  "icono": ""
-                },
-                "grupo_edad": {
-                  "label": "Edad",
-                  "valor": "ADULTOS",
-                  "icono": "👶"
-                },
-                "estilo": {
-                  "label": "Estilo",
-                  "valor": "Estampado"
-                },
-                "material": {
-                  "label": "Material",
-                  "valor": "Algodon y poliester"
-                },
-                "temporada": {
-                  "label": "Temporada",
-                  "valor": "SIN-TEMPORADA",
-                  "icono": "🚫"
-                },
-                "talles": {
-                  "label": "Talles",
-                  "valores": [
-                    "3XL",
-                    "L",
-                    "M",
-                    "S",
-                    "XL",
-                    "XXL",
-                    "4XL"
-                  ]
-                },
-                "colores": {
-                  "label": "Colores",
-                  "valores": [
-                    {
-                      "nombre": "Surtido",
-                      "hex": "#FF69B4-800080"
-                    },
-                    {
-                      "nombre": "Bordo",
-                      "hex": "#8B0000"
-                    }
-                  ]
-                },
-                "stock": {
-                  "label": "Stock",
-                  "valor": "317",
-                  "estado": "Alta"
-                },
-                "ultima_actualizacion": {
-                  "label": "UPD",
-                  "valor": "28-11-2026"
-                },
-                "video": {
-                  "label": "Video",
-                  "url": "https://drive.google.com/file/d/12ZCHDSJ0ArnLWh5P9bk6IORQfBG97IPp/preview",
-                  "thumbnail": "https://drive.google.com/thumbnail?id=1ARo2iKJKbaL0tdG1TIkBfkV0HiDRSlfD&sz=s600-rw"
-                },
-                "whatsapp": {
-                  "label": "Más Info",
-                  "telefono": 1123890659,
-                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20BOXE4793%0A%F0%9F%94%B9%20Modelo%3A%20Drag%C3%B3nball%0A%F0%9F%94%B9%20Marca%3A%20UOMO%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20HOMBRE%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%203XL%2C%20L%2C%20M%2C%20S%2C%20XL%2C%20XXL%2C%204XL"
-                }
-              },
-              "guia_talles_img": "",
-              "imagen": [
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1UnN25mJQXFJw4QqmVmQpssJrMbg0r2WL&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1UnN25mJQXFJw4QqmVmQpssJrMbg0r2WL&sz=s600-rw",
-                  "archivo_id": "1UnN25mJQXFJw4QqmVmQpssJrMbg0r2WL",
-                  "portada": true,
-                  "tipo": "imagen",
-                  "fuente": "IA_Gemini",
-                  "rol": "PORTADA",
-                  "orden": 22,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1A_I3I_7Vuvu_mII3s6vyutqMU5Do30ZF&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1A_I3I_7Vuvu_mII3s6vyutqMU5Do30ZF&sz=s600-rw",
-                  "archivo_id": "1A_I3I_7Vuvu_mII3s6vyutqMU5Do30ZF",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "IA_Gemini",
-                  "rol": "GALERIA",
-                  "orden": 1,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1LUp35AkBK00ViftCXyM48ZJeVoQVa4PV&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1LUp35AkBK00ViftCXyM48ZJeVoQVa4PV&sz=s600-rw",
-                  "archivo_id": "1LUp35AkBK00ViftCXyM48ZJeVoQVa4PV",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "Sistema Web",
-                  "rol": "GALERIA",
-                  "orden": 2,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1qXG-nMCwbb0UG640sO9MmZER33CsGFxM&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1qXG-nMCwbb0UG640sO9MmZER33CsGFxM&sz=s600-rw",
-                  "archivo_id": "1qXG-nMCwbb0UG640sO9MmZER33CsGFxM",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "Sistema Web",
-                  "rol": "GALERIA",
-                  "orden": 3,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1_g_-RuUakd5pmhW1esq0mb02DrgQRCMq&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1_g_-RuUakd5pmhW1esq0mb02DrgQRCMq&sz=s600-rw",
-                  "archivo_id": "1_g_-RuUakd5pmhW1esq0mb02DrgQRCMq",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "Sistema Web",
-                  "rol": "GALERIA",
-                  "orden": 4,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1NUOCFb0fkFqaI8G6azpeibstvh8ZQhpM&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1NUOCFb0fkFqaI8G6azpeibstvh8ZQhpM&sz=s600-rw",
-                  "archivo_id": "1NUOCFb0fkFqaI8G6azpeibstvh8ZQhpM",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "Sistema Web",
-                  "rol": "GALERIA",
-                  "orden": 5,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1GdNHC0adMo5mlML8AUZw6hdWO5w4XWwe&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1GdNHC0adMo5mlML8AUZw6hdWO5w4XWwe&sz=s600-rw",
-                  "archivo_id": "1GdNHC0adMo5mlML8AUZw6hdWO5w4XWwe",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "Sistema Web",
-                  "rol": "GALERIA",
-                  "orden": 6,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1PKgFTlF0-bJ1hyyGh7AshMkeyx1H5GNb&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1PKgFTlF0-bJ1hyyGh7AshMkeyx1H5GNb&sz=s600-rw",
-                  "archivo_id": "1PKgFTlF0-bJ1hyyGh7AshMkeyx1H5GNb",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "IA_Gemini",
-                  "rol": "GALERIA",
-                  "orden": 14,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1vTFz1QwrFYm8aJ30ol8rdBAbBOCEWETt&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1vTFz1QwrFYm8aJ30ol8rdBAbBOCEWETt&sz=s600-rw",
-                  "archivo_id": "1vTFz1QwrFYm8aJ30ol8rdBAbBOCEWETt",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "IA_Gemini",
-                  "rol": "GALERIA",
-                  "orden": 18,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                },
-                {
-                  "url": "https://drive.google.com/thumbnail?id=1Vrgj8AE1B_8oU4Rwc5S8_7zgeQ6qT7pQ&sz=s1600-rw",
-                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1Vrgj8AE1B_8oU4Rwc5S8_7zgeQ6qT7pQ&sz=s600-rw",
-                  "archivo_id": "1Vrgj8AE1B_8oU4Rwc5S8_7zgeQ6qT7pQ",
-                  "portada": false,
-                  "tipo": "imagen",
-                  "fuente": "IA_Gemini",
-                  "rol": "GALERIA",
-                  "orden": 20,
-                  "fecha_carga": "2026-07-03T01:53:25.021Z"
-                }
-              ],
-              "variedad": [
-                {
-                  "moneda": "$",
-                  "precio": 4375,
-                  "variedad": "Combo",
-                  "minima": 1,
-                  "sub_variedad": {
-                    "Surtido": {
-                      "color": "#FF69B4-800080",
-                      "talles": [
-                        {
-                          "talle": "3XL",
-                          "stock": "40"
-                        },
-                        {
-                          "talle": "L",
-                          "stock": "7"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "3"
-                        },
-                        {
-                          "talle": "S",
-                          "stock": "4"
-                        },
-                        {
-                          "talle": "XL",
-                          "stock": "30"
-                        },
-                        {
-                          "talle": "XXL",
-                          "stock": "30"
-                        }
-                      ]
-                    },
-                    "Bordo": {
-                      "color": "#8B0000",
-                      "talles": [
-                        {
-                          "talle": "S",
-                          "stock": "10"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "176"
-                        },
-                        {
-                          "talle": "L",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "XL",
-                          "stock": "1"
-                        },
-                        {
-                          "talle": "XXL",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "3XL",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "4XL",
-                          "stock": "1"
-                        }
-                      ]
-                    }
-                  }
-                },
-                {
-                  "moneda": "$",
-                  "precio": 5500,
-                  "variedad": "Menor",
-                  "minima": 1,
-                  "sub_variedad": {
-                    "Surtido": {
-                      "color": "#FF69B4-800080",
-                      "talles": [
-                        {
-                          "talle": "3XL",
-                          "stock": "40"
-                        },
-                        {
-                          "talle": "L",
-                          "stock": "7"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "3"
-                        },
-                        {
-                          "talle": "S",
-                          "stock": "4"
-                        },
-                        {
-                          "talle": "XL",
-                          "stock": "30"
-                        },
-                        {
-                          "talle": "XXL",
-                          "stock": "30"
-                        }
-                      ]
-                    },
-                    "Bordo": {
-                      "color": "#8B0000",
-                      "talles": [
-                        {
-                          "talle": "S",
-                          "stock": "10"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "176"
-                        },
-                        {
-                          "talle": "L",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "XL",
-                          "stock": "1"
-                        },
-                        {
-                          "talle": "XXL",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "3XL",
-                          "stock": "5"
-                        },
-                        {
-                          "talle": "4XL",
-                          "stock": "1"
-                        }
-                      ]
-                    }
-                  }
-                },
-                {
-                  "moneda": "$",
-                  "precio": 4500,
-                  "variedad": "Pack x3",
-                  "minima": 3,
-                  "sub_variedad": {
-                    "Surtido": {
-                      "color": "#FF69B4-800080",
-                      "talles": [
-                        {
-                          "talle": "3XL",
-                          "stock": "40"
-                        },
-                        {
-                          "talle": "L",
-                          "stock": "7"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "3"
-                        },
-                        {
-                          "talle": "S",
-                          "stock": "4"
-                        },
-                        {
-                          "talle": "XL",
-                          "stock": "30"
-                        },
-                        {
-                          "talle": "XXL",
-                          "stock": "30"
-                        }
-                      ]
-                    }
-                  }
-                },
-                {
-                  "moneda": "$",
-                  "precio": 4000,
-                  "variedad": "Docena",
-                  "minima": 12,
-                  "sub_variedad": {
-                    "Surtido": {
-                      "color": "#FF69B4-800080",
-                      "talles": [
-                        {
-                          "talle": "Surtido",
-                          "stock": "114"
-                        }
-                      ]
-                    }
-                  }
-                },
-                {
-                  "moneda": "$",
-                  "precio": 4375,
-                  "variedad": "Fardo",
-                  "minima": 1,
-                  "sub_variedad": {
-                    "Surtido": {
-                      "color": "#FF69B4-800080",
-                      "talles": [
-                        {
-                          "talle": "Surtido",
-                          "stock": "114"
-                        }
-                      ]
-                    }
-                  }
-                }
-              ],
-              "upd": "2026-11-28T20:00:27.115Z"
             }
           ]
         }
@@ -829,12 +403,369 @@
       "nombre_padre": "INDUMENTARIA",
       "categorias": [
         {
-          "codigo": 2,
+          "codigo": 1,
+          "nombre": "Bermuda",
+          "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/bermuda.svg",
+          "producto": [
+            {
+              "codigo": 1,
+              "categoria": "Bermuda",
+              "nombre": "BERM2366",
+              "carpeta_id": "15Kim0ITMtzjIoI66wI8MNidcKaFIYngT",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Cargo"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "YD"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "HOMBRE",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "JUVENIL",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Liso"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Gabardina"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "Surtido"
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Surtido",
+                      "hex": "#FF69B4-800080"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "98",
+                  "estado": "Alta"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "19-12-2026"
+                },
+                "video": {
+                  "label": "Video",
+                  "url": "https://drive.google.com/file/d/1auHb1kQ_iki5iXhWl2mz-F0PWvgsPfeg/preview",
+                  "thumbnail": "https://drive.google.com/thumbnail?id=16poQlFQvjDkD8CEscbaeZHXplJtqKc_f&sz=s600-rw"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20BERM2366%0A%F0%9F%94%B9%20Modelo%3A%20Cargo%0A%F0%9F%94%B9%20Marca%3A%20YD%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20HOMBRE%0A%F0%9F%94%B9%20Edad%3A%20JUVENIL%0A%F0%9F%94%B9%20Talles%3A%20Surtido"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1dbL0yxC_qCOXzZUL-vwlUJlmvqtPVE4B&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1dbL0yxC_qCOXzZUL-vwlUJlmvqtPVE4B&sz=s600-rw",
+                  "archivo_id": "1dbL0yxC_qCOXzZUL-vwlUJlmvqtPVE4B",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1ZY0fkRvcC_0ldW3uP30de5g1GkNrUTN2&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1ZY0fkRvcC_0ldW3uP30de5g1GkNrUTN2&sz=s600-rw",
+                  "archivo_id": "1ZY0fkRvcC_0ldW3uP30de5g1GkNrUTN2",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1vhDQGDiNg88YpBwkceJLxFo7JXmpN73i&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1vhDQGDiNg88YpBwkceJLxFo7JXmpN73i&sz=s600-rw",
+                  "archivo_id": "1vhDQGDiNg88YpBwkceJLxFo7JXmpN73i",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1XAE2CrdKCSnkbdfLqLk8uTW9ygViJja7&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1XAE2CrdKCSnkbdfLqLk8uTW9ygViJja7&sz=s600-rw",
+                  "archivo_id": "1XAE2CrdKCSnkbdfLqLk8uTW9ygViJja7",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1fFkb3SyeFAHPbK54U41RgcPUbIvOWLSc&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1fFkb3SyeFAHPbK54U41RgcPUbIvOWLSc&sz=s600-rw",
+                  "archivo_id": "1fFkb3SyeFAHPbK54U41RgcPUbIvOWLSc",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1gNqutPniLXeZk81Yo_If1j5d_YdCJsRD&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1gNqutPniLXeZk81Yo_If1j5d_YdCJsRD&sz=s600-rw",
+                  "archivo_id": "1gNqutPniLXeZk81Yo_If1j5d_YdCJsRD",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1GE-xG5nevELArxtgx9nsfFdGiRS0H2kU&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1GE-xG5nevELArxtgx9nsfFdGiRS0H2kU&sz=s600-rw",
+                  "archivo_id": "1GE-xG5nevELArxtgx9nsfFdGiRS0H2kU",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1azw5xfa1auN0tO6jdHvmjH3u-ZS-1suz&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1azw5xfa1auN0tO6jdHvmjH3u-ZS-1suz&sz=s600-rw",
+                  "archivo_id": "1azw5xfa1auN0tO6jdHvmjH3u-ZS-1suz",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 8,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1ZIpNfSTxlWgocnnogB7lYQpitSUTlUHS&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1ZIpNfSTxlWgocnnogB7lYQpitSUTlUHS&sz=s600-rw",
+                  "archivo_id": "1ZIpNfSTxlWgocnnogB7lYQpitSUTlUHS",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 10,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=18s2Xr7gg3jJ7lwe-2uirgPrBLnFZXvx3&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=18s2Xr7gg3jJ7lwe-2uirgPrBLnFZXvx3&sz=s600-rw",
+                  "archivo_id": "18s2Xr7gg3jJ7lwe-2uirgPrBLnFZXvx3",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 11,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 33000,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "98"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 29000,
+                  "variedad": "Curva",
+                  "minima": 6,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "98"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 27000,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "98"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "upd": "2026-12-20T02:59:47.680Z"
+            }
+          ]
+        },
+        {
+          "codigo": 4,
+          "nombre": "Buzo",
+          "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/buzo.svg",
+          "producto": [
+            {
+              "codigo": 21,
+              "categoria": "Buzo",
+              "nombre": "BUZO3000",
+              "carpeta_id": "1DS9Dw2KLuiTuEpRzX1AZC-2EebeeitDH",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Canguro Clásico con Capucha y Bolsillo Frontal"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "QP"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "Unisex",
+                  "icono": "⚧"
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "-",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Urbano / Casual"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Friza de Algodón"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "INVIERNO",
+                  "icono": "❄️"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": []
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": []
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "0",
+                  "estado": "Baja"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "24-11-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20BUZO3000%0A%F0%9F%94%B9%20Modelo%3A%20Canguro%20Cl%C3%A1sico%20con%20Capucha%20y%20Bolsillo%20Frontal%0A%F0%9F%94%B9%20Marca%3A%20QP%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20Unisex%0A%F0%9F%94%B9%20Talles%3A%20"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1nGmP04TUv9XtZWqEFQNjbk5XZcI61tve&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1nGmP04TUv9XtZWqEFQNjbk5XZcI61tve&sz=s600-rw",
+                  "archivo_id": "1nGmP04TUv9XtZWqEFQNjbk5XZcI61tve",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 18200,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 19500,
+                  "variedad": "Curva",
+                  "minima": 6,
+                  "sub_variedad": {}
+                }
+              ],
+              "upd": "2026-11-24T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "codigo": 5,
           "nombre": "Chaleco",
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/chaleco.svg",
           "producto": [
             {
-              "codigo": 11,
+              "codigo": 23,
               "categoria": "Chaleco",
               "nombre": "CHAL5451",
               "carpeta_id": "1d5aVomMpu7qA81nSUmZJvSxZFWYfyKv7",
@@ -900,7 +831,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "180",
+                  "valor": "172",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -941,7 +872,7 @@
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "L",
@@ -966,19 +897,19 @@
                         },
                         {
                           "talle": "S",
-                          "stock": "10"
+                          "stock": "8"
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "L",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "XL",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "2XL",
@@ -995,11 +926,11 @@
                         },
                         {
                           "talle": "S",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "L",
@@ -1036,7 +967,7 @@
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "L",
@@ -1061,19 +992,19 @@
                         },
                         {
                           "talle": "S",
-                          "stock": "10"
+                          "stock": "8"
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "L",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "XL",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "2XL",
@@ -1090,11 +1021,11 @@
                         },
                         {
                           "talle": "S",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "M",
-                          "stock": "10"
+                          "stock": "9"
                         },
                         {
                           "talle": "L",
@@ -1151,6 +1082,3178 @@
               "upd": "2026-11-28T21:36:02.480Z"
             }
           ]
+        },
+        {
+          "codigo": 6,
+          "nombre": "Chomba",
+          "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/chomba.svg",
+          "producto": [
+            {
+              "codigo": 26,
+              "categoria": "Chomba",
+              "nombre": "CHOM1020",
+              "carpeta_id": "1hviQhTUZeH7OVkq0Piq48YdsNV7FQGmo",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Pique"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "SSJ"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "Hombre",
+                  "icono": "♂️"
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Liso"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "PIQUE"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": []
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": []
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "0",
+                  "estado": "Baja"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "17-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20CHOM1020%0A%F0%9F%94%B9%20Modelo%3A%20Pique%0A%F0%9F%94%B9%20Marca%3A%20SSJ%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20Hombre%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%20"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1TbQlz1S7NwfhRN8LFJU0O4ldAH7lnczF&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1TbQlz1S7NwfhRN8LFJU0O4ldAH7lnczF&sz=s600-rw",
+                  "archivo_id": "1TbQlz1S7NwfhRN8LFJU0O4ldAH7lnczF",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=19ZTFbm1pUuxI5WZFeFkFvryLZSqVaQSN&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=19ZTFbm1pUuxI5WZFeFkFvryLZSqVaQSN&sz=s600-rw",
+                  "archivo_id": "19ZTFbm1pUuxI5WZFeFkFvryLZSqVaQSN",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=12HcvD_bawKdf63v_J1XeRfkg9sg_H5KA&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=12HcvD_bawKdf63v_J1XeRfkg9sg_H5KA&sz=s600-rw",
+                  "archivo_id": "12HcvD_bawKdf63v_J1XeRfkg9sg_H5KA",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1h-UesN6UBSZdr-Ssr4ww9mRHBo712JjG&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1h-UesN6UBSZdr-Ssr4ww9mRHBo712JjG&sz=s600-rw",
+                  "archivo_id": "1h-UesN6UBSZdr-Ssr4ww9mRHBo712JjG",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1oYNr8bwWGcWqk1LjEfQIi9n3JNFc3T_i&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1oYNr8bwWGcWqk1LjEfQIi9n3JNFc3T_i&sz=s600-rw",
+                  "archivo_id": "1oYNr8bwWGcWqk1LjEfQIi9n3JNFc3T_i",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1a4SDos-Y8xpCq9nsQWY-ZsBbuJVn3as4&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1a4SDos-Y8xpCq9nsQWY-ZsBbuJVn3as4&sz=s600-rw",
+                  "archivo_id": "1a4SDos-Y8xpCq9nsQWY-ZsBbuJVn3as4",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1AsY5GgfROOCooFxoWWlpl6doCEMpsPXW&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1AsY5GgfROOCooFxoWWlpl6doCEMpsPXW&sz=s600-rw",
+                  "archivo_id": "1AsY5GgfROOCooFxoWWlpl6doCEMpsPXW",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1x073ZaG1_sYtx4yZD783CrFOGrgSY9ay&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1x073ZaG1_sYtx4yZD783CrFOGrgSY9ay&sz=s600-rw",
+                  "archivo_id": "1x073ZaG1_sYtx4yZD783CrFOGrgSY9ay",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 8,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=16fv9XSa2LwRxYUo0-7VwMsXizTVdKqzm&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=16fv9XSa2LwRxYUo0-7VwMsXizTVdKqzm&sz=s600-rw",
+                  "archivo_id": "16fv9XSa2LwRxYUo0-7VwMsXizTVdKqzm",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 9,
+                  "fecha_carga": "2026-12-17T05:24:02.181Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 16800,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 18000,
+                  "variedad": "Curva",
+                  "minima": 4,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 21600,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {}
+                }
+              ],
+              "upd": "2026-12-17T03:00:00.000Z"
+            },
+            {
+              "codigo": 29,
+              "categoria": "Chomba",
+              "nombre": "CHOM2790",
+              "carpeta_id": "1nWUbel0p6naIRjxCvpImo9DC72ZU5_OL",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Classic ALG."
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "SM"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "Hombre",
+                  "icono": "♂️"
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Liso"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodon"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": []
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": []
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "0",
+                  "estado": "Baja"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "17-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20CHOM2790%0A%F0%9F%94%B9%20Modelo%3A%20Classic%20ALG.%0A%F0%9F%94%B9%20Marca%3A%20SM%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20Hombre%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%20"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1apejQF_w1PWAniz65xZT-SRF0Xs1Zrmo&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1apejQF_w1PWAniz65xZT-SRF0Xs1Zrmo&sz=s600-rw",
+                  "archivo_id": "1apejQF_w1PWAniz65xZT-SRF0Xs1Zrmo",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1h193mTwxQhpQfZUXaf13WnbYr-2GCN4s&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1h193mTwxQhpQfZUXaf13WnbYr-2GCN4s&sz=s600-rw",
+                  "archivo_id": "1h193mTwxQhpQfZUXaf13WnbYr-2GCN4s",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1zzSaI4IBbsuhTLww3lr_UbkHHoKifk2P&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1zzSaI4IBbsuhTLww3lr_UbkHHoKifk2P&sz=s600-rw",
+                  "archivo_id": "1zzSaI4IBbsuhTLww3lr_UbkHHoKifk2P",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1sEp3VReKj57FFhg11QXJ6NgkiN5FTYtZ&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1sEp3VReKj57FFhg11QXJ6NgkiN5FTYtZ&sz=s600-rw",
+                  "archivo_id": "1sEp3VReKj57FFhg11QXJ6NgkiN5FTYtZ",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1aB41ZPRWiFbSIWt1tBrzIR8PW6ORukJp&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1aB41ZPRWiFbSIWt1tBrzIR8PW6ORukJp&sz=s600-rw",
+                  "archivo_id": "1aB41ZPRWiFbSIWt1tBrzIR8PW6ORukJp",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1S8eqfUeQN65uRO2wt3hDXsz6ImjiMKr8&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1S8eqfUeQN65uRO2wt3hDXsz6ImjiMKr8&sz=s600-rw",
+                  "archivo_id": "1S8eqfUeQN65uRO2wt3hDXsz6ImjiMKr8",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1LAiYqusC28q6sa1F5L8R-fbt6Vnslbeq&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1LAiYqusC28q6sa1F5L8R-fbt6Vnslbeq&sz=s600-rw",
+                  "archivo_id": "1LAiYqusC28q6sa1F5L8R-fbt6Vnslbeq",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1Nsky7iM-1Gg7RyWLnpABGqVvpiQv9abJ&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1Nsky7iM-1Gg7RyWLnpABGqVvpiQv9abJ&sz=s600-rw",
+                  "archivo_id": "1Nsky7iM-1Gg7RyWLnpABGqVvpiQv9abJ",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 8,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1vzrljlOVNvWG1UWyd87UeXJzWoAJ8CKw&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1vzrljlOVNvWG1UWyd87UeXJzWoAJ8CKw&sz=s600-rw",
+                  "archivo_id": "1vzrljlOVNvWG1UWyd87UeXJzWoAJ8CKw",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 9,
+                  "fecha_carga": "2026-12-17T05:26:33.500Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 15400,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 16500,
+                  "variedad": "Curva",
+                  "minima": 4,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 19800,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {}
+                }
+              ],
+              "upd": "2026-12-17T03:00:00.000Z"
+            },
+            {
+              "codigo": 32,
+              "categoria": "Chomba",
+              "nombre": "CHOM4640",
+              "carpeta_id": "1z7AVHcVBop9gIKhRjhuL8bTTL9kQPl24",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Classic ALG.TALLE ESPECIAL"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "SM"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "Hombre",
+                  "icono": "♂️"
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Liso"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodon"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": []
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": []
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "0",
+                  "estado": "Baja"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "17-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20CHOM4640%0A%F0%9F%94%B9%20Modelo%3A%20Classic%20ALG.TALLE%20ESPECIAL%0A%F0%9F%94%B9%20Marca%3A%20SM%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20Hombre%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%20"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1EylpO83vSlx1tKQwGiFA54CWE7cp9r-4&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1EylpO83vSlx1tKQwGiFA54CWE7cp9r-4&sz=s600-rw",
+                  "archivo_id": "1EylpO83vSlx1tKQwGiFA54CWE7cp9r-4",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-17T05:28:54.191Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1lKuTy9BQIYSj34Pr2pitamVrIWlxIMPV&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1lKuTy9BQIYSj34Pr2pitamVrIWlxIMPV&sz=s600-rw",
+                  "archivo_id": "1lKuTy9BQIYSj34Pr2pitamVrIWlxIMPV",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-17T05:28:54.191Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1JSKyYEW1khS3T_4CkRA4bbCPeDBnLc67&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1JSKyYEW1khS3T_4CkRA4bbCPeDBnLc67&sz=s600-rw",
+                  "archivo_id": "1JSKyYEW1khS3T_4CkRA4bbCPeDBnLc67",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-17T05:28:54.191Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1AATpLYNOBBX0qkTiIlW7SWnmKEiXvl9G&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1AATpLYNOBBX0qkTiIlW7SWnmKEiXvl9G&sz=s600-rw",
+                  "archivo_id": "1AATpLYNOBBX0qkTiIlW7SWnmKEiXvl9G",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-17T05:28:54.191Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1rLiBgtSks_W84Z2CR_oqWcFDxRAGgC7a&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1rLiBgtSks_W84Z2CR_oqWcFDxRAGgC7a&sz=s600-rw",
+                  "archivo_id": "1rLiBgtSks_W84Z2CR_oqWcFDxRAGgC7a",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-17T05:28:54.191Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1tcEWQ55MEnyrJdUl09JGnnxxEwGvlJnq&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1tcEWQ55MEnyrJdUl09JGnnxxEwGvlJnq&sz=s600-rw",
+                  "archivo_id": "1tcEWQ55MEnyrJdUl09JGnnxxEwGvlJnq",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-17T05:28:54.191Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1zdwNzy19uRgP5JAOXJP5c4PY9c_H6t44&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1zdwNzy19uRgP5JAOXJP5c4PY9c_H6t44&sz=s600-rw",
+                  "archivo_id": "1zdwNzy19uRgP5JAOXJP5c4PY9c_H6t44",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-17T05:28:54.191Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 18200,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 19500,
+                  "variedad": "Curva",
+                  "minima": 3,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 23400,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {}
+                }
+              ],
+              "upd": "2026-12-17T03:00:00.000Z"
+            }
+          ]
+        },
+        {
+          "codigo": 8,
+          "nombre": "Conjunto 2",
+          "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/conjunto_2.svg",
+          "producto": [
+            {
+              "codigo": 39,
+              "categoria": "Conjunto 2",
+              "nombre": "CONJ9515",
+              "carpeta_id": "1qNpfbQGPkFz-G6yyr9EFwiqaY9ATgBQk",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Waffle Remera-Short"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "RAW VOGUE"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "HOMBRE",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "JUVENIL",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Liso"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Waffle"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": []
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": []
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "0",
+                  "estado": "Baja"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "20-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20CONJ9515%0A%F0%9F%94%B9%20Modelo%3A%20Waffle%20Remera-Short%0A%F0%9F%94%B9%20Marca%3A%20RAW%20VOGUE%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20HOMBRE%0A%F0%9F%94%B9%20Edad%3A%20JUVENIL%0A%F0%9F%94%B9%20Talles%3A%20"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1y0UCV9sDN3CVrszh7gRVBpSLnKmVq6Hq&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1y0UCV9sDN3CVrszh7gRVBpSLnKmVq6Hq&sz=s600-rw",
+                  "archivo_id": "1y0UCV9sDN3CVrszh7gRVBpSLnKmVq6Hq",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1wJU8nxDOSQeoSEoeax3k6pttosfNFGfz&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1wJU8nxDOSQeoSEoeax3k6pttosfNFGfz&sz=s600-rw",
+                  "archivo_id": "1wJU8nxDOSQeoSEoeax3k6pttosfNFGfz",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1S07h31NsBqZVCcUgEdDks_fEBqGlrr8a&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1S07h31NsBqZVCcUgEdDks_fEBqGlrr8a&sz=s600-rw",
+                  "archivo_id": "1S07h31NsBqZVCcUgEdDks_fEBqGlrr8a",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1ywubymnkHqP4kMhHyIf0OVyE_bhmFdCI&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1ywubymnkHqP4kMhHyIf0OVyE_bhmFdCI&sz=s600-rw",
+                  "archivo_id": "1ywubymnkHqP4kMhHyIf0OVyE_bhmFdCI",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "PORTADA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 18000,
+                  "variedad": "Pack x3",
+                  "minima": 3,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 20000,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 15000,
+                  "variedad": "Curva",
+                  "minima": 5,
+                  "sub_variedad": {}
+                }
+              ],
+              "upd": "2026-12-20T03:11:47.860Z"
+            }
+          ]
+        },
+        {
+          "codigo": 9,
+          "nombre": "Musculosa",
+          "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/musculosa.svg",
+          "producto": [
+            {
+              "codigo": 42,
+              "categoria": "Musculosa",
+              "nombre": "MUSC1570",
+              "carpeta_id": "1j4bDBUo5Ewt-a6g8GDrTmM89hXXh6LtG",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Sudadera Clasic"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "SM"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "UNISEX",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Liso"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodón Jersey Peinado"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "VERANO",
+                  "icono": "☀️"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "Surtido",
+                    "S",
+                    "M",
+                    "L",
+                    "XL"
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Negro",
+                      "hex": "#000000"
+                    },
+                    {
+                      "nombre": "Beige",
+                      "hex": "#F5F5DC"
+                    },
+                    {
+                      "nombre": "Marron",
+                      "hex": "#8B4513"
+                    },
+                    {
+                      "nombre": "Blanco",
+                      "hex": "#FFFFFF"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "168",
+                  "estado": "Alta"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "21-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20MUSC1570%0A%F0%9F%94%B9%20Modelo%3A%20Sudadera%20Clasic%0A%F0%9F%94%B9%20Marca%3A%20SM%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20UNISEX%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%20Surtido%2C%20S%2C%20M%2C%20L%2C%20XL"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=19IcNDuRa9MtbZRj8Lao4iOH7YIwUYMBW&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=19IcNDuRa9MtbZRj8Lao4iOH7YIwUYMBW&sz=s600-rw",
+                  "archivo_id": "19IcNDuRa9MtbZRj8Lao4iOH7YIwUYMBW",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "image",
+                  "fuente": "IA_Gemini",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-21T03:57:28.812Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=11kZpYxna5w3MGpWjv3G_vMfygzfP28J2&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=11kZpYxna5w3MGpWjv3G_vMfygzfP28J2&sz=s600-rw",
+                  "archivo_id": "11kZpYxna5w3MGpWjv3G_vMfygzfP28J2",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-21T03:57:28.812Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1SAR68ZhDmdSrIeFicDdYnh1j3zoonSk5&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1SAR68ZhDmdSrIeFicDdYnh1j3zoonSk5&sz=s600-rw",
+                  "archivo_id": "1SAR68ZhDmdSrIeFicDdYnh1j3zoonSk5",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-21T03:57:28.812Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1TZaBaXw6pgBcGNIrPZ2c9gfNgEJ-wVDA&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1TZaBaXw6pgBcGNIrPZ2c9gfNgEJ-wVDA&sz=s600-rw",
+                  "archivo_id": "1TZaBaXw6pgBcGNIrPZ2c9gfNgEJ-wVDA",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-21T03:57:28.812Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1DKzAWt_QEGxCZTyaVsvZYoP9bb9ViBRd&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1DKzAWt_QEGxCZTyaVsvZYoP9bb9ViBRd&sz=s600-rw",
+                  "archivo_id": "1DKzAWt_QEGxCZTyaVsvZYoP9bb9ViBRd",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-21T03:57:28.812Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1IcQRlMtY8OgrOHeRybrnV86vLqPQzIHv&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1IcQRlMtY8OgrOHeRybrnV86vLqPQzIHv&sz=s600-rw",
+                  "archivo_id": "1IcQRlMtY8OgrOHeRybrnV86vLqPQzIHv",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-21T03:57:28.812Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1MpXiUAxVELpzZMt9pGtLMWirvosQXkHM&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1MpXiUAxVELpzZMt9pGtLMWirvosQXkHM&sz=s600-rw",
+                  "archivo_id": "1MpXiUAxVELpzZMt9pGtLMWirvosQXkHM",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-21T03:57:28.812Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 11800,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {
+                    "Negro": {
+                      "color": "#000000",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "2"
+                        }
+                      ]
+                    },
+                    "Beige": {
+                      "color": "#F5F5DC",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "2"
+                        }
+                      ]
+                    },
+                    "Marron": {
+                      "color": "#8B4513",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "2"
+                        }
+                      ]
+                    },
+                    "Blanco": {
+                      "color": "#FFFFFF",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "2"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 9300,
+                  "variedad": "Curva",
+                  "minima": 4,
+                  "sub_variedad": {
+                    "Negro": {
+                      "color": "#000000",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Beige": {
+                      "color": "#F5F5DC",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Marron": {
+                      "color": "#8B4513",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Blanco": {
+                      "color": "#FFFFFF",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 8300,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {}
+                }
+              ],
+              "upd": "2026-12-21T03:41:54.072Z"
+            }
+          ]
+        },
+        {
+          "codigo": 10,
+          "nombre": "Remera",
+          "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/remera.svg",
+          "producto": [
+            {
+              "codigo": 45,
+              "categoria": "Remera",
+              "nombre": "REME7033",
+              "carpeta_id": "19tpTpI0gSbidsV_sI71W5FemItLeTgHP",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Básica Cuello Redondo Lisa Infantil"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "QP"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "UNISEX",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "INFANTIL",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Urbano / Casual"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodón Jersey Peinado"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "VERANO",
+                  "icono": "☀️"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "Surtido",
+                    4,
+                    6,
+                    8,
+                    10,
+                    12
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Surtido",
+                      "hex": "#FF69B4-800080"
+                    },
+                    {
+                      "nombre": "Negro",
+                      "hex": "#000000"
+                    },
+                    {
+                      "nombre": "Blanco",
+                      "hex": "#FFFFFF"
+                    },
+                    {
+                      "nombre": "Rosa",
+                      "hex": "#FFC0CB"
+                    },
+                    {
+                      "nombre": "Celeste",
+                      "hex": "#ADD8E6"
+                    },
+                    {
+                      "nombre": "Gris",
+                      "hex": "#808080"
+                    },
+                    {
+                      "nombre": "Verde",
+                      "hex": "#00FF00"
+                    },
+                    {
+                      "nombre": "Rojo",
+                      "hex": "#FF0000"
+                    },
+                    {
+                      "nombre": "Azul",
+                      "hex": "#0000FF"
+                    },
+                    {
+                      "nombre": "Lavanda",
+                      "hex": "#C080FF"
+                    },
+                    {
+                      "nombre": "FUCSIA",
+                      "hex": "#E41576"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "660",
+                  "estado": "Alta"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "19-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20REME7033%0A%F0%9F%94%B9%20Modelo%3A%20B%C3%A1sica%20Cuello%20Redondo%20Lisa%20Infantil%0A%F0%9F%94%B9%20Marca%3A%20QP%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20UNISEX%0A%F0%9F%94%B9%20Edad%3A%20INFANTIL%0A%F0%9F%94%B9%20Talles%3A%20Surtido%2C%204%2C%206%2C%208%2C%2010%2C%2012"
+                }
+              },
+              "guia_talles_img": "https://drive.google.com/thumbnail?id=1OzfLldGrXjJPZ9LdLv3Q9Hlg31fAfOdY&sz=s1600-rw",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1NEJ-q7dQ9eVgfbYYQM16OEi_-rqqqe1n&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1NEJ-q7dQ9eVgfbYYQM16OEi_-rqqqe1n&sz=s600-rw",
+                  "archivo_id": "1NEJ-q7dQ9eVgfbYYQM16OEi_-rqqqe1n",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-20T01:43:03.959Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1tujJ4XFRdYlrBOO2jYOQBirpSOu59hmM&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1tujJ4XFRdYlrBOO2jYOQBirpSOu59hmM&sz=s600-rw",
+                  "archivo_id": "1tujJ4XFRdYlrBOO2jYOQBirpSOu59hmM",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-20T01:43:03.959Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1PiJ4-3_vcszPtmJerRzRW7zXTTTWaqTp&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1PiJ4-3_vcszPtmJerRzRW7zXTTTWaqTp&sz=s600-rw",
+                  "archivo_id": "1PiJ4-3_vcszPtmJerRzRW7zXTTTWaqTp",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-20T01:43:03.959Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1AGF_3FIlsw-0xUB9b057_A89m6ry0WnJ&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1AGF_3FIlsw-0xUB9b057_A89m6ry0WnJ&sz=s600-rw",
+                  "archivo_id": "1AGF_3FIlsw-0xUB9b057_A89m6ry0WnJ",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-20T01:43:03.959Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=12MLx6Ysc4VGi7KiF2fgjTXgQrOgv_w_Q&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=12MLx6Ysc4VGi7KiF2fgjTXgQrOgv_w_Q&sz=s600-rw",
+                  "archivo_id": "12MLx6Ysc4VGi7KiF2fgjTXgQrOgv_w_Q",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-20T01:43:03.959Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1vksVihZ-aelevHNyegOu-317VSzryY_Z&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1vksVihZ-aelevHNyegOu-317VSzryY_Z&sz=s600-rw",
+                  "archivo_id": "1vksVihZ-aelevHNyegOu-317VSzryY_Z",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-20T01:43:03.959Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1OzfLldGrXjJPZ9LdLv3Q9Hlg31fAfOdY&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1OzfLldGrXjJPZ9LdLv3Q9Hlg31fAfOdY&sz=s600-rw",
+                  "archivo_id": "1OzfLldGrXjJPZ9LdLv3Q9Hlg31fAfOdY",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA - Guía de Talles",
+                  "rol": "GUIA_TALLES",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-20T01:43:03.959Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 8500,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Negro": {
+                      "color": "#000000",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Blanco": {
+                      "color": "#FFFFFF",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Rosa": {
+                      "color": "#FFC0CB",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Celeste": {
+                      "color": "#ADD8E6",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Gris": {
+                      "color": "#808080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Verde": {
+                      "color": "#00FF00",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Rojo": {
+                      "color": "#FF0000",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Azul": {
+                      "color": "#0000FF",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Lavanda": {
+                      "color": "#C080FF",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "FUCSIA": {
+                      "color": "#E41576",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 4,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 6,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 8,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 10,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 12,
+                          "stock": "10"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 7500,
+                  "variedad": "Curva",
+                  "minima": 9,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Negro": {
+                      "color": "#000000",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Blanco": {
+                      "color": "#FFFFFF",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Rosa": {
+                      "color": "#FFC0CB",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Celeste": {
+                      "color": "#ADD8E6",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Gris": {
+                      "color": "#808080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Verde": {
+                      "color": "#00FF00",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Rojo": {
+                      "color": "#FF0000",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Azul": {
+                      "color": "#0000FF",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Lavanda": {
+                      "color": "#C080FF",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "FUCSIA": {
+                      "color": "#E41576",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 7000,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "60"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "upd": "2026-12-19T23:54:11.265Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nombre_padre": "ROPA INTERIOR",
+      "categorias": [
+        {
+          "codigo": 2,
+          "nombre": "Boxer",
+          "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/boxer.svg",
+          "producto": [
+            {
+              "codigo": 4,
+              "categoria": "Boxer",
+              "nombre": "BOXE4793",
+              "carpeta_id": "1a_nfAL8Le_zMewlkgf9onMo23M-DMeP3",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Dragónball"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "UOMO"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "HOMBRE",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Estampado"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodon y poliester"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "3XL",
+                    "L",
+                    "M",
+                    "S",
+                    "XL",
+                    "XXL",
+                    "4XL"
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Surtido",
+                      "hex": "#FF69B4-800080"
+                    },
+                    {
+                      "nombre": "Bordo",
+                      "hex": "#8B0000"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "315",
+                  "estado": "Alta"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "19-12-2026"
+                },
+                "video": {
+                  "label": "Video",
+                  "url": "https://drive.google.com/file/d/12ZCHDSJ0ArnLWh5P9bk6IORQfBG97IPp/preview",
+                  "thumbnail": "https://drive.google.com/thumbnail?id=1ARo2iKJKbaL0tdG1TIkBfkV0HiDRSlfD&sz=s600-rw"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20BOXE4793%0A%F0%9F%94%B9%20Modelo%3A%20Drag%C3%B3nball%0A%F0%9F%94%B9%20Marca%3A%20UOMO%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20HOMBRE%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%203XL%2C%20L%2C%20M%2C%20S%2C%20XL%2C%20XXL%2C%204XL"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1UnN25mJQXFJw4QqmVmQpssJrMbg0r2WL&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1UnN25mJQXFJw4QqmVmQpssJrMbg0r2WL&sz=s600-rw",
+                  "archivo_id": "1UnN25mJQXFJw4QqmVmQpssJrMbg0r2WL",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "PORTADA",
+                  "orden": 22,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1A_I3I_7Vuvu_mII3s6vyutqMU5Do30ZF&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1A_I3I_7Vuvu_mII3s6vyutqMU5Do30ZF&sz=s600-rw",
+                  "archivo_id": "1A_I3I_7Vuvu_mII3s6vyutqMU5Do30ZF",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 1,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1LUp35AkBK00ViftCXyM48ZJeVoQVa4PV&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1LUp35AkBK00ViftCXyM48ZJeVoQVa4PV&sz=s600-rw",
+                  "archivo_id": "1LUp35AkBK00ViftCXyM48ZJeVoQVa4PV",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1qXG-nMCwbb0UG640sO9MmZER33CsGFxM&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1qXG-nMCwbb0UG640sO9MmZER33CsGFxM&sz=s600-rw",
+                  "archivo_id": "1qXG-nMCwbb0UG640sO9MmZER33CsGFxM",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1_g_-RuUakd5pmhW1esq0mb02DrgQRCMq&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1_g_-RuUakd5pmhW1esq0mb02DrgQRCMq&sz=s600-rw",
+                  "archivo_id": "1_g_-RuUakd5pmhW1esq0mb02DrgQRCMq",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1NUOCFb0fkFqaI8G6azpeibstvh8ZQhpM&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1NUOCFb0fkFqaI8G6azpeibstvh8ZQhpM&sz=s600-rw",
+                  "archivo_id": "1NUOCFb0fkFqaI8G6azpeibstvh8ZQhpM",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1GdNHC0adMo5mlML8AUZw6hdWO5w4XWwe&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1GdNHC0adMo5mlML8AUZw6hdWO5w4XWwe&sz=s600-rw",
+                  "archivo_id": "1GdNHC0adMo5mlML8AUZw6hdWO5w4XWwe",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1PKgFTlF0-bJ1hyyGh7AshMkeyx1H5GNb&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1PKgFTlF0-bJ1hyyGh7AshMkeyx1H5GNb&sz=s600-rw",
+                  "archivo_id": "1PKgFTlF0-bJ1hyyGh7AshMkeyx1H5GNb",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 14,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1vTFz1QwrFYm8aJ30ol8rdBAbBOCEWETt&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1vTFz1QwrFYm8aJ30ol8rdBAbBOCEWETt&sz=s600-rw",
+                  "archivo_id": "1vTFz1QwrFYm8aJ30ol8rdBAbBOCEWETt",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 18,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1Vrgj8AE1B_8oU4Rwc5S8_7zgeQ6qT7pQ&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1Vrgj8AE1B_8oU4Rwc5S8_7zgeQ6qT7pQ&sz=s600-rw",
+                  "archivo_id": "1Vrgj8AE1B_8oU4Rwc5S8_7zgeQ6qT7pQ",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 20,
+                  "fecha_carga": "2026-07-03T01:53:25.021Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 4500,
+                  "variedad": "Pack x3",
+                  "minima": 3,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "38"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "7"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "3"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "4"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "30"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "30"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 5500,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "38"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "7"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "3"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "4"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "30"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "30"
+                        }
+                      ]
+                    },
+                    "Bordo": {
+                      "color": "#8B0000",
+                      "talles": [
+                        {
+                          "talle": "S",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "176"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "5"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "1"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "5"
+                        },
+                        {
+                          "talle": "3XL",
+                          "stock": "5"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "1"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 4000,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "112"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "upd": "2026-12-20T02:58:12.285Z"
+            },
+            {
+              "codigo": 7,
+              "categoria": "Boxer",
+              "nombre": "BOXE4797",
+              "carpeta_id": "1BM2SS2bnUQgsUsnlx8QEruw_C8fcCZ7H",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Batman"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "UOMO"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "HOMBRE",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Estampado"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodon"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "3XL",
+                    "4XL",
+                    "L",
+                    "M",
+                    "XXL"
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Surtido",
+                      "hex": "#FF69B4-800080"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "135",
+                  "estado": "Alta"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "19-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20BOXE4797%0A%F0%9F%94%B9%20Modelo%3A%20Batman%0A%F0%9F%94%B9%20Marca%3A%20UOMO%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20HOMBRE%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%203XL%2C%204XL%2C%20L%2C%20M%2C%20XXL"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1hieeSpNQmyaJrc3ZsRB0HqKykVZqduPN&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1hieeSpNQmyaJrc3ZsRB0HqKykVZqduPN&sz=s600-rw",
+                  "archivo_id": "1hieeSpNQmyaJrc3ZsRB0HqKykVZqduPN",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "PORTADA",
+                  "orden": 20,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1aFaNXilm9W1BneXeQ2Wy90MqAeZ_KpSY&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1aFaNXilm9W1BneXeQ2Wy90MqAeZ_KpSY&sz=s600-rw",
+                  "archivo_id": "1aFaNXilm9W1BneXeQ2Wy90MqAeZ_KpSY",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1u1F7Pzz7aNhYYb17taNHZ6ttfeXrde2i&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1u1F7Pzz7aNhYYb17taNHZ6ttfeXrde2i&sz=s600-rw",
+                  "archivo_id": "1u1F7Pzz7aNhYYb17taNHZ6ttfeXrde2i",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1a1PEjWR0vtJMV8aMCYc65yydpKT2GoMt&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1a1PEjWR0vtJMV8aMCYc65yydpKT2GoMt&sz=s600-rw",
+                  "archivo_id": "1a1PEjWR0vtJMV8aMCYc65yydpKT2GoMt",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1kwv3fozXyShjb-HdHPkCW_AXrQNbtWBP&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1kwv3fozXyShjb-HdHPkCW_AXrQNbtWBP&sz=s600-rw",
+                  "archivo_id": "1kwv3fozXyShjb-HdHPkCW_AXrQNbtWBP",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 8,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=18fO58oxWTaFO6KUZBAkCVRYdkFR0k0oj&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=18fO58oxWTaFO6KUZBAkCVRYdkFR0k0oj&sz=s600-rw",
+                  "archivo_id": "18fO58oxWTaFO6KUZBAkCVRYdkFR0k0oj",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 10,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1-yMNE6Kj-KWNJ6B7D5AYClz_XldHnRGC&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1-yMNE6Kj-KWNJ6B7D5AYClz_XldHnRGC&sz=s600-rw",
+                  "archivo_id": "1-yMNE6Kj-KWNJ6B7D5AYClz_XldHnRGC",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 12,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=110FHpqHNLYxxdhkS6Saps4dvZP2M7zuU&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=110FHpqHNLYxxdhkS6Saps4dvZP2M7zuU&sz=s600-rw",
+                  "archivo_id": "110FHpqHNLYxxdhkS6Saps4dvZP2M7zuU",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 14,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1iHM6v8WNMtSa7LfYfNvynVcQWH6r2qJw&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1iHM6v8WNMtSa7LfYfNvynVcQWH6r2qJw&sz=s600-rw",
+                  "archivo_id": "1iHM6v8WNMtSa7LfYfNvynVcQWH6r2qJw",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 16,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1AapVUHg0kMcYyJlT3B_SfEc3hL8cAAin&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1AapVUHg0kMcYyJlT3B_SfEc3hL8cAAin&sz=s600-rw",
+                  "archivo_id": "1AapVUHg0kMcYyJlT3B_SfEc3hL8cAAin",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 18,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 4500,
+                  "variedad": "Pack x3",
+                  "minima": 3,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "35"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "38"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "9"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "3"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "50"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 5000,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "35"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "38"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "9"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "3"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "50"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 3500,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "135"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "upd": "2026-12-20T02:48:53.720Z"
+            },
+            {
+              "codigo": 10,
+              "categoria": "Boxer",
+              "nombre": "BOXE5151",
+              "carpeta_id": "1f1Eq6eVXpjmh7_FsoXqWmV13Ymaqiai3",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Sodapop"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "UOMO"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "HOMBRE",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Estampado"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodon"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "3XL",
+                    "4XL",
+                    "L",
+                    "M",
+                    "S",
+                    "Surtido",
+                    "XL",
+                    "XXL"
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Azul marino",
+                      "hex": "#00008A"
+                    },
+                    {
+                      "nombre": "Azul",
+                      "hex": "#0000FF"
+                    },
+                    {
+                      "nombre": "Gris",
+                      "hex": "#808080"
+                    },
+                    {
+                      "nombre": "Rojo",
+                      "hex": "#FF0000"
+                    },
+                    {
+                      "nombre": "Surtido",
+                      "hex": "#FF69B4-800080"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "1785",
+                  "estado": "Alta"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "19-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20BOXE5151%0A%F0%9F%94%B9%20Modelo%3A%20Sodapop%0A%F0%9F%94%B9%20Marca%3A%20UOMO%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20HOMBRE%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%203XL%2C%204XL%2C%20L%2C%20M%2C%20S%2C%20Surtido%2C%20XL%2C%20XXL"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1HaoxkVucMEL737YAygIPNuDQ8dzHRrMY&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1HaoxkVucMEL737YAygIPNuDQ8dzHRrMY&sz=s600-rw",
+                  "archivo_id": "1HaoxkVucMEL737YAygIPNuDQ8dzHRrMY",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "PORTADA",
+                  "orden": 18,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1ar60Mzaq2m2BTGmjM7E2ln_pUxCh0LZq&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1ar60Mzaq2m2BTGmjM7E2ln_pUxCh0LZq&sz=s600-rw",
+                  "archivo_id": "1ar60Mzaq2m2BTGmjM7E2ln_pUxCh0LZq",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=10RDOmRheZsw9LeZQdOVL3uF1IwQrjk3z&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=10RDOmRheZsw9LeZQdOVL3uF1IwQrjk3z&sz=s600-rw",
+                  "archivo_id": "10RDOmRheZsw9LeZQdOVL3uF1IwQrjk3z",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1h2-VoJjAFC6MyVLfhkAHUo1svAxr9BDF&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1h2-VoJjAFC6MyVLfhkAHUo1svAxr9BDF&sz=s600-rw",
+                  "archivo_id": "1h2-VoJjAFC6MyVLfhkAHUo1svAxr9BDF",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 8,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=12pvU6jAGd7Daw_JhC4zQJeuq0e2QyClE&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=12pvU6jAGd7Daw_JhC4zQJeuq0e2QyClE&sz=s600-rw",
+                  "archivo_id": "12pvU6jAGd7Daw_JhC4zQJeuq0e2QyClE",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 10,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1g9IV2hlXtDm7ZfaaCuD-ohPDReGFTlnK&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1g9IV2hlXtDm7ZfaaCuD-ohPDReGFTlnK&sz=s600-rw",
+                  "archivo_id": "1g9IV2hlXtDm7ZfaaCuD-ohPDReGFTlnK",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 12,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1LRsFe6dWi1O832A2nks860n2StsuMe5H&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1LRsFe6dWi1O832A2nks860n2StsuMe5H&sz=s600-rw",
+                  "archivo_id": "1LRsFe6dWi1O832A2nks860n2StsuMe5H",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 14,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1kHVhdJm3xu7UglDW-WHW7s2687t2LOc6&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1kHVhdJm3xu7UglDW-WHW7s2687t2LOc6&sz=s600-rw",
+                  "archivo_id": "1kHVhdJm3xu7UglDW-WHW7s2687t2LOc6",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 16,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1k1gMMehhbWJ2bInyghQkXYy-rqz0g54M&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1k1gMMehhbWJ2bInyghQkXYy-rqz0g54M&sz=s600-rw",
+                  "archivo_id": "1k1gMMehhbWJ2bInyghQkXYy-rqz0g54M",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 18,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1NMt6poA2CE5yXiVbHNMcTbjD_OhbOUP_&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1NMt6poA2CE5yXiVbHNMcTbjD_OhbOUP_&sz=s600-rw",
+                  "archivo_id": "1NMt6poA2CE5yXiVbHNMcTbjD_OhbOUP_",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 20,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 4500,
+                  "variedad": "Pack x3",
+                  "minima": 3,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "5"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "29"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "39"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "47"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "36"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "20"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "5"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 5000,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {
+                    "Azul marino": {
+                      "color": "#00008A",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "30"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "20"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "50"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "60"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "70"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "80"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "40"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Azul": {
+                      "color": "#0000FF",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "20"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "9"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "40"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "50"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "50"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "70"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "30"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "5"
+                        }
+                      ]
+                    },
+                    "Gris": {
+                      "color": "#808080",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "40"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "30"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "60"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "70"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "80"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "90"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "50"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "20"
+                        }
+                      ]
+                    },
+                    "Rojo": {
+                      "color": "#FF0000",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "50"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "40"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "70"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "80"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "90"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "100"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "60"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "30"
+                        }
+                      ]
+                    },
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "3XL",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": "4XL",
+                          "stock": "5"
+                        },
+                        {
+                          "talle": "L",
+                          "stock": "29"
+                        },
+                        {
+                          "talle": "M",
+                          "stock": "39"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "47"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "36"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "20"
+                        },
+                        {
+                          "talle": "XXL",
+                          "stock": "5"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 3500,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "191"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "upd": "2026-12-20T02:49:48.690Z"
+            },
+            {
+              "codigo": 13,
+              "categoria": "Boxer",
+              "nombre": "BOXE7915",
+              "carpeta_id": "1zGudRnzM_JCz9ji9LhL121A9OtH7AcLU",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Avengers"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "UOMO"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "HOMBRE",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Estampado"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Algodon Premium"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "Surtido"
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Surtido",
+                      "hex": "#FF69B4-800080"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "6",
+                  "estado": "Media"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "19-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20BOXE7915%0A%F0%9F%94%B9%20Modelo%3A%20Avengers%0A%F0%9F%94%B9%20Marca%3A%20UOMO%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20HOMBRE%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%20Surtido"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1t6WiDGO5wiFbdlMz8LHaQwkpLflqxMpO&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1t6WiDGO5wiFbdlMz8LHaQwkpLflqxMpO&sz=s600-rw",
+                  "archivo_id": "1t6WiDGO5wiFbdlMz8LHaQwkpLflqxMpO",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 4250,
+                  "variedad": "Pack x3",
+                  "minima": 3,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "6"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 4500,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "6"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 3500,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "6"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "upd": "2026-12-20T02:50:45.368Z"
+            }
+          ]
+        },
+        {
+          "codigo": 7,
+          "nombre": "Conjunto",
+          "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/conjunto.svg",
+          "producto": [
+            {
+              "codigo": 35,
+              "categoria": "Conjunto",
+              "nombre": "CONJ9305",
+              "carpeta_id": "15JPMONGa26giTD85PYeAlD-35b8hO3lu",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Bretel y Shorts Surfilado"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "Skypia"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "MUJER",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "JUVENIL",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Sublimado"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Morley Elastizado"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "SIN-TEMPORADA",
+                  "icono": "🚫"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": []
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": []
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "0",
+                  "estado": "Baja"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "19-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20CONJ9305%0A%F0%9F%94%B9%20Modelo%3A%20Bretel%20y%20Shorts%20Surfilado%0A%F0%9F%94%B9%20Marca%3A%20Skypia%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20MUJER%0A%F0%9F%94%B9%20Edad%3A%20JUVENIL%0A%F0%9F%94%B9%20Talles%3A%20"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1NzyQKXr3aMla55AN5aaERriyLRz1bZI7&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1NzyQKXr3aMla55AN5aaERriyLRz1bZI7&sz=s600-rw",
+                  "archivo_id": "1NzyQKXr3aMla55AN5aaERriyLRz1bZI7",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1v8YquGN6pjtzr4HZh1dld_zX-y5zWAxR&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1v8YquGN6pjtzr4HZh1dld_zX-y5zWAxR&sz=s600-rw",
+                  "archivo_id": "1v8YquGN6pjtzr4HZh1dld_zX-y5zWAxR",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1j14wiBseWEjbcfOMIYiyErDH4a5BEB6O&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1j14wiBseWEjbcfOMIYiyErDH4a5BEB6O&sz=s600-rw",
+                  "archivo_id": "1j14wiBseWEjbcfOMIYiyErDH4a5BEB6O",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1k7xyIscol2KyflalEJ-ZD2kldhvl63M2&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1k7xyIscol2KyflalEJ-ZD2kldhvl63M2&sz=s600-rw",
+                  "archivo_id": "1k7xyIscol2KyflalEJ-ZD2kldhvl63M2",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 4,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1stxLtSuq9WoAgZxXnOQenDFnc3RlTI9X&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1stxLtSuq9WoAgZxXnOQenDFnc3RlTI9X&sz=s600-rw",
+                  "archivo_id": "1stxLtSuq9WoAgZxXnOQenDFnc3RlTI9X",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 5,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=143yb2GJJdGImm5rRyYBq-3iaIynOzJRv&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=143yb2GJJdGImm5rRyYBq-3iaIynOzJRv&sz=s600-rw",
+                  "archivo_id": "143yb2GJJdGImm5rRyYBq-3iaIynOzJRv",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "Sistema Web",
+                  "rol": "GALERIA",
+                  "orden": 6,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1UMJis0zHnUgZKIw-v2wQEAthynTVbypB&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1UMJis0zHnUgZKIw-v2wQEAthynTVbypB&sz=s600-rw",
+                  "archivo_id": "1UMJis0zHnUgZKIw-v2wQEAthynTVbypB",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 7,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1tLqRpcNL_JaJOpasYyRpKGb_z6YByaam&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1tLqRpcNL_JaJOpasYyRpKGb_z6YByaam&sz=s600-rw",
+                  "archivo_id": "1tLqRpcNL_JaJOpasYyRpKGb_z6YByaam",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 8,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1EIjCPMEad-0d42OzIJ7QA6JwOFdH-mEp&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1EIjCPMEad-0d42OzIJ7QA6JwOFdH-mEp&sz=s600-rw",
+                  "archivo_id": "1EIjCPMEad-0d42OzIJ7QA6JwOFdH-mEp",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 9,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1dLPtkswpV82ruS51uR2aKEs66F7F4F2G&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1dLPtkswpV82ruS51uR2aKEs66F7F4F2G&sz=s600-rw",
+                  "archivo_id": "1dLPtkswpV82ruS51uR2aKEs66F7F4F2G",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "IA_Gemini",
+                  "rol": "GALERIA",
+                  "orden": 10,
+                  "fecha_carga": "2026-12-17T04:53:24.941Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 7000,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 6000,
+                  "variedad": "Pack x3",
+                  "minima": 3,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 5500,
+                  "variedad": "Curva",
+                  "minima": 5,
+                  "sub_variedad": {}
+                },
+                {
+                  "moneda": "$",
+                  "precio": 5760,
+                  "variedad": "Pack x3",
+                  "minima": 3,
+                  "sub_variedad": {}
+                }
+              ],
+              "upd": "2026-12-19T20:13:37.541Z"
+            }
+          ]
         }
       ]
     }
@@ -1189,5 +4292,5 @@
     "banco": "Mercado Pago"
   },
   "aplicar_marca_agua": false,
-  "timestamp_ms": 1796766494276
+  "timestamp_ms": 1797832231115
 }
