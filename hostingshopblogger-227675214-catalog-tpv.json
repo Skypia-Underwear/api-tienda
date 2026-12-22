@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:01:41.243Z",
-  "timestamp_ms": 1797901386924,
+  "generated_at": "2026-12-22T13:01:39.517Z",
+  "timestamp_ms": 1797944626348,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -31,7 +31,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.1.37",
+        "printerIp": "192.168.1.35",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": false,
         "afipUserToken": "",
