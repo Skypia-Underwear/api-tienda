@@ -100,7 +100,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/boxer.svg",
           "producto": [
             {
-              "codigo": 16,
+              "codigo": 19,
               "categoria": "BOXER",
               "nombre": "BOXE002",
               "carpeta_id": "1LtLQvp6922vjxdMdRKtbiuIeReVIdmAi",
@@ -656,6 +656,502 @@
                 }
               ],
               "upd": "2026-12-20T02:59:47.680Z"
+            },
+            {
+              "codigo": 4,
+              "categoria": "Bermuda",
+              "nombre": "BERM7014",
+              "carpeta_id": "1lUkTAOOZUmmU9qxarloEs8QkrH1drPzF",
+              "descripcion": {
+                "modelo": {
+                  "label": "Modelo",
+                  "valor": "Cargo c/cinturon"
+                },
+                "marca": {
+                  "label": "Marca",
+                  "valor": "YD"
+                },
+                "genero": {
+                  "label": "Género",
+                  "valor": "HOMBRE",
+                  "icono": ""
+                },
+                "grupo_edad": {
+                  "label": "Edad",
+                  "valor": "ADULTOS",
+                  "icono": "👶"
+                },
+                "estilo": {
+                  "label": "Estilo",
+                  "valor": "Liso"
+                },
+                "material": {
+                  "label": "Material",
+                  "valor": "Gabardina"
+                },
+                "temporada": {
+                  "label": "Temporada",
+                  "valor": "VERANO",
+                  "icono": "☀️"
+                },
+                "talles": {
+                  "label": "Talles",
+                  "valores": [
+                    "Surtido",
+                    40,
+                    42,
+                    44,
+                    46,
+                    48,
+                    50,
+                    52
+                  ]
+                },
+                "colores": {
+                  "label": "Colores",
+                  "valores": [
+                    {
+                      "nombre": "Surtido",
+                      "hex": "#FF69B4-800080"
+                    },
+                    {
+                      "nombre": "Gris claro",
+                      "hex": "#D3D3D3"
+                    },
+                    {
+                      "nombre": "Negro",
+                      "hex": "#000000"
+                    },
+                    {
+                      "nombre": "Verde Militar",
+                      "hex": "#4B5320"
+                    },
+                    {
+                      "nombre": "Azul marino",
+                      "hex": "#00008A"
+                    },
+                    {
+                      "nombre": "Bison",
+                      "hex": "#847450"
+                    },
+                    {
+                      "nombre": "Beige",
+                      "hex": "#F5F5DC"
+                    }
+                  ]
+                },
+                "stock": {
+                  "label": "Stock",
+                  "valor": "560",
+                  "estado": "Alta"
+                },
+                "ultima_actualizacion": {
+                  "label": "UPD",
+                  "valor": "22-12-2026"
+                },
+                "whatsapp": {
+                  "label": "Más Info",
+                  "telefono": 1123890659,
+                  "url": "https://wa.me/5491123890659?text=%C2%A1Hola!%20Interesado%20en%3A%0A%F0%9F%94%B9%20C%C3%B3digo%3A%20BERM7014%0A%F0%9F%94%B9%20Modelo%3A%20Cargo%20c%2Fcinturon%0A%F0%9F%94%B9%20Marca%3A%20YD%0A%F0%9F%94%B9%20G%C3%A9nero%3A%20HOMBRE%0A%F0%9F%94%B9%20Edad%3A%20ADULTOS%0A%F0%9F%94%B9%20Talles%3A%20Surtido%2C%2040%2C%2042%2C%2044%2C%2046%2C%2048%2C%2050%2C%2052"
+                }
+              },
+              "guia_talles_img": "",
+              "imagen": [
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1TLCQpyfSJmdPirZZxKMt7egKXnqyxji-&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1TLCQpyfSJmdPirZZxKMt7egKXnqyxji-&sz=s600-rw",
+                  "archivo_id": "1TLCQpyfSJmdPirZZxKMt7egKXnqyxji-",
+                  "estado": true,
+                  "portada": true,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "PORTADA",
+                  "orden": 1,
+                  "fecha_carga": "2026-12-23T00:04:18.685Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1YBSw_Ux6N_vKlWU_2AnFWgtCgbC3A2Fg&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1YBSw_Ux6N_vKlWU_2AnFWgtCgbC3A2Fg&sz=s600-rw",
+                  "archivo_id": "1YBSw_Ux6N_vKlWU_2AnFWgtCgbC3A2Fg",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 2,
+                  "fecha_carga": "2026-12-23T00:04:18.685Z"
+                },
+                {
+                  "url": "https://drive.google.com/thumbnail?id=1yDKgfHis8xucAD8zr05OkOl1DE2gPX_D&sz=s1600-rw",
+                  "thumbnail_url": "https://drive.google.com/thumbnail?id=1yDKgfHis8xucAD8zr05OkOl1DE2gPX_D&sz=s600-rw",
+                  "archivo_id": "1yDKgfHis8xucAD8zr05OkOl1DE2gPX_D",
+                  "estado": true,
+                  "portada": false,
+                  "tipo": "imagen",
+                  "fuente": "RESELLER_SYNC",
+                  "rol": "GALERIA",
+                  "orden": 3,
+                  "fecha_carga": "2026-12-23T00:04:18.685Z"
+                }
+              ],
+              "variedad": [
+                {
+                  "moneda": "$",
+                  "precio": 35000,
+                  "variedad": "Menor",
+                  "minima": 1,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 40,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 42,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 44,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 46,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 48,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 50,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 52,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Gris claro": {
+                      "color": "#D3D3D3",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 40,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 42,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 44,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 46,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 48,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 50,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 52,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Negro": {
+                      "color": "#000000",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 40,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 42,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 44,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 46,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 48,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 50,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 52,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Verde Militar": {
+                      "color": "#4B5320",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 40,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 42,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 44,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 46,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 48,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 50,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 52,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Azul marino": {
+                      "color": "#00008A",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 40,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 42,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 44,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 46,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 48,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 50,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 52,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Bison": {
+                      "color": "#847450",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 40,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 42,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 44,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 46,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 48,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 50,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 52,
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Beige": {
+                      "color": "#F5F5DC",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 40,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 42,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 44,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 46,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 48,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 50,
+                          "stock": "10"
+                        },
+                        {
+                          "talle": 52,
+                          "stock": "10"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 30000,
+                  "variedad": "Curva",
+                  "minima": 7,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Gris claro": {
+                      "color": "#D3D3D3",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Negro": {
+                      "color": "#000000",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Verde Militar": {
+                      "color": "#4B5320",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Azul marino": {
+                      "color": "#00008A",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Bison": {
+                      "color": "#847450",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    },
+                    "Beige": {
+                      "color": "#F5F5DC",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "10"
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "moneda": "$",
+                  "precio": 28000,
+                  "variedad": "Docena",
+                  "minima": 12,
+                  "sub_variedad": {
+                    "Surtido": {
+                      "color": "#FF69B4-800080",
+                      "talles": [
+                        {
+                          "talle": "Surtido",
+                          "stock": "80"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ],
+              "upd": "2026-12-23T00:07:45.568Z"
             }
           ]
         },
@@ -665,7 +1161,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/buzo.svg",
           "producto": [
             {
-              "codigo": 21,
+              "codigo": 24,
               "categoria": "Buzo",
               "nombre": "BUZO3000",
               "carpeta_id": "1DS9Dw2KLuiTuEpRzX1AZC-2EebeeitDH",
@@ -765,7 +1261,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/chaleco.svg",
           "producto": [
             {
-              "codigo": 23,
+              "codigo": 26,
               "categoria": "Chaleco",
               "nombre": "CHAL5451",
               "carpeta_id": "1d5aVomMpu7qA81nSUmZJvSxZFWYfyKv7",
@@ -1089,7 +1585,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/chomba.svg",
           "producto": [
             {
-              "codigo": 26,
+              "codigo": 29,
               "categoria": "Chomba",
               "nombre": "CHOM1020",
               "carpeta_id": "1hviQhTUZeH7OVkq0Piq48YdsNV7FQGmo",
@@ -1285,7 +1781,7 @@
               "upd": "2026-12-17T03:00:00.000Z"
             },
             {
-              "codigo": 29,
+              "codigo": 32,
               "categoria": "Chomba",
               "nombre": "CHOM2790",
               "carpeta_id": "1nWUbel0p6naIRjxCvpImo9DC72ZU5_OL",
@@ -1481,7 +1977,7 @@
               "upd": "2026-12-17T03:00:00.000Z"
             },
             {
-              "codigo": 32,
+              "codigo": 35,
               "categoria": "Chomba",
               "nombre": "CHOM4640",
               "carpeta_id": "1z7AVHcVBop9gIKhRjhuL8bTTL9kQPl24",
@@ -1660,7 +2156,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/conjunto_2.svg",
           "producto": [
             {
-              "codigo": 39,
+              "codigo": 42,
               "categoria": "Conjunto 2",
               "nombre": "CONJ9515",
               "carpeta_id": "1qNpfbQGPkFz-G6yyr9EFwiqaY9ATgBQk",
@@ -1803,7 +2299,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/musculosa.svg",
           "producto": [
             {
-              "codigo": 42,
+              "codigo": 45,
               "categoria": "Musculosa",
               "nombre": "MUSC1570",
               "carpeta_id": "1j4bDBUo5Ewt-a6g8GDrTmM89hXXh6LtG",
@@ -2143,7 +2639,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/remera.svg",
           "producto": [
             {
-              "codigo": 45,
+              "codigo": 48,
               "categoria": "Remera",
               "nombre": "REME7033",
               "carpeta_id": "19tpTpI0gSbidsV_sI71W5FemItLeTgHP",
@@ -2809,7 +3305,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/boxer.svg",
           "producto": [
             {
-              "codigo": 4,
+              "codigo": 7,
               "categoria": "Boxer",
               "nombre": "BOXE4793",
               "carpeta_id": "1a_nfAL8Le_zMewlkgf9onMo23M-DMeP3",
@@ -3142,7 +3638,7 @@
               "upd": "2026-12-20T02:58:12.285Z"
             },
             {
-              "codigo": 7,
+              "codigo": 10,
               "categoria": "Boxer",
               "nombre": "BOXE4797",
               "carpeta_id": "1BM2SS2bnUQgsUsnlx8QEruw_C8fcCZ7H",
@@ -3423,7 +3919,7 @@
               "upd": "2026-12-20T02:48:53.720Z"
             },
             {
-              "codigo": 10,
+              "codigo": 13,
               "categoria": "Boxer",
               "nombre": "BOXE5151",
               "carpeta_id": "1f1Eq6eVXpjmh7_FsoXqWmV13Ymaqiai3",
@@ -3499,7 +3995,7 @@
                 },
                 "stock": {
                   "label": "Stock",
-                  "valor": "1785",
+                  "valor": "1401",
                   "estado": "Alta"
                 },
                 "ultima_actualizacion": {
@@ -3646,36 +4142,24 @@
                       "color": "#FF69B4-800080",
                       "talles": [
                         {
-                          "talle": "3XL",
-                          "stock": "10"
-                        },
-                        {
-                          "talle": "4XL",
-                          "stock": "5"
-                        },
-                        {
                           "talle": "L",
-                          "stock": "29"
+                          "stock": "19"
                         },
                         {
                           "talle": "M",
-                          "stock": "39"
+                          "stock": "29"
                         },
                         {
                           "talle": "S",
-                          "stock": "47"
+                          "stock": "37"
                         },
                         {
                           "talle": "Surtido",
-                          "stock": "36"
+                          "stock": "26"
                         },
                         {
                           "talle": "XL",
-                          "stock": "20"
-                        },
-                        {
-                          "talle": "XXL",
-                          "stock": "5"
+                          "stock": "10"
                         }
                       ]
                     }
@@ -3692,35 +4176,31 @@
                       "talles": [
                         {
                           "talle": "3XL",
-                          "stock": "30"
-                        },
-                        {
-                          "talle": "4XL",
                           "stock": "20"
                         },
                         {
+                          "talle": "4XL",
+                          "stock": "10"
+                        },
+                        {
                           "talle": "L",
-                          "stock": "50"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "60"
-                        },
-                        {
-                          "talle": "S",
-                          "stock": "70"
-                        },
-                        {
-                          "talle": "Surtido",
-                          "stock": "80"
-                        },
-                        {
-                          "talle": "XL",
                           "stock": "40"
                         },
                         {
-                          "talle": "XXL",
-                          "stock": "10"
+                          "talle": "M",
+                          "stock": "50"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "60"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "70"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "30"
                         }
                       ]
                     },
@@ -3729,35 +4209,27 @@
                       "talles": [
                         {
                           "talle": "3XL",
-                          "stock": "20"
-                        },
-                        {
-                          "talle": "4XL",
-                          "stock": "9"
+                          "stock": "10"
                         },
                         {
                           "talle": "L",
-                          "stock": "40"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "50"
-                        },
-                        {
-                          "talle": "S",
-                          "stock": "50"
-                        },
-                        {
-                          "talle": "Surtido",
-                          "stock": "70"
-                        },
-                        {
-                          "talle": "XL",
                           "stock": "30"
                         },
                         {
-                          "talle": "XXL",
-                          "stock": "5"
+                          "talle": "M",
+                          "stock": "40"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "40"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "60"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "20"
                         }
                       ]
                     },
@@ -3766,35 +4238,35 @@
                       "talles": [
                         {
                           "talle": "3XL",
-                          "stock": "40"
-                        },
-                        {
-                          "talle": "4XL",
                           "stock": "30"
                         },
                         {
+                          "talle": "4XL",
+                          "stock": "20"
+                        },
+                        {
                           "talle": "L",
-                          "stock": "60"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "70"
-                        },
-                        {
-                          "talle": "S",
-                          "stock": "80"
-                        },
-                        {
-                          "talle": "Surtido",
-                          "stock": "90"
-                        },
-                        {
-                          "talle": "XL",
                           "stock": "50"
                         },
                         {
+                          "talle": "M",
+                          "stock": "60"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "70"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "80"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "40"
+                        },
+                        {
                           "talle": "XXL",
-                          "stock": "20"
+                          "stock": "10"
                         }
                       ]
                     },
@@ -3803,35 +4275,35 @@
                       "talles": [
                         {
                           "talle": "3XL",
-                          "stock": "50"
-                        },
-                        {
-                          "talle": "4XL",
                           "stock": "40"
                         },
                         {
+                          "talle": "4XL",
+                          "stock": "30"
+                        },
+                        {
                           "talle": "L",
-                          "stock": "70"
-                        },
-                        {
-                          "talle": "M",
-                          "stock": "80"
-                        },
-                        {
-                          "talle": "S",
-                          "stock": "90"
-                        },
-                        {
-                          "talle": "Surtido",
-                          "stock": "100"
-                        },
-                        {
-                          "talle": "XL",
                           "stock": "60"
                         },
                         {
+                          "talle": "M",
+                          "stock": "70"
+                        },
+                        {
+                          "talle": "S",
+                          "stock": "80"
+                        },
+                        {
+                          "talle": "Surtido",
+                          "stock": "90"
+                        },
+                        {
+                          "talle": "XL",
+                          "stock": "50"
+                        },
+                        {
                           "talle": "XXL",
-                          "stock": "30"
+                          "stock": "20"
                         }
                       ]
                     },
@@ -3839,36 +4311,24 @@
                       "color": "#FF69B4-800080",
                       "talles": [
                         {
-                          "talle": "3XL",
-                          "stock": "10"
-                        },
-                        {
-                          "talle": "4XL",
-                          "stock": "5"
-                        },
-                        {
                           "talle": "L",
-                          "stock": "29"
+                          "stock": "19"
                         },
                         {
                           "talle": "M",
-                          "stock": "39"
+                          "stock": "29"
                         },
                         {
                           "talle": "S",
-                          "stock": "47"
+                          "stock": "37"
                         },
                         {
                           "talle": "Surtido",
-                          "stock": "36"
+                          "stock": "26"
                         },
                         {
                           "talle": "XL",
-                          "stock": "20"
-                        },
-                        {
-                          "talle": "XXL",
-                          "stock": "5"
+                          "stock": "10"
                         }
                       ]
                     }
@@ -3885,7 +4345,7 @@
                       "talles": [
                         {
                           "talle": "Surtido",
-                          "stock": "191"
+                          "stock": "121"
                         }
                       ]
                     }
@@ -3895,7 +4355,7 @@
               "upd": "2026-12-20T02:49:48.690Z"
             },
             {
-              "codigo": 13,
+              "codigo": 16,
               "categoria": "Boxer",
               "nombre": "BOXE7915",
               "carpeta_id": "1zGudRnzM_JCz9ji9LhL121A9OtH7AcLU",
@@ -4039,7 +4499,7 @@
           "icono": "https://cdn.jsdelivr.net/gh/SystemBlogShop/erp-shared-assets@main/assets/icons/conjunto.svg",
           "producto": [
             {
-              "codigo": 35,
+              "codigo": 38,
               "categoria": "Conjunto",
               "nombre": "CONJ9305",
               "carpeta_id": "15JPMONGa26giTD85PYeAlD-35b8hO3lu",
@@ -4292,5 +4752,5 @@
     "banco": "Mercado Pago"
   },
   "aplicar_marca_agua": false,
-  "timestamp_ms": 1797832231115
+  "timestamp_ms": 1798008494170
 }
