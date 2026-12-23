@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:16:44.943Z",
-  "timestamp_ms": 1797988802392,
+  "generated_at": "2026-12-23T13:31:46.468Z",
+  "timestamp_ms": 1798032805331,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -1042,560 +1042,560 @@
           "store_id": "Skypia Underwear",
           "color": "Azul marino",
           "size": "3XL",
-          "stock": 30
+          "stock": 20
         },
         {
           "variation_id": "BOXE5151-Azul marino-4XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul marino",
           "size": "4XL",
-          "stock": 20
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul marino",
           "size": "L",
-          "stock": 50
+          "stock": 40
         },
         {
           "variation_id": "BOXE5151-Azul marino-M-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul marino",
           "size": "M",
-          "stock": 60
+          "stock": 50
         },
         {
           "variation_id": "BOXE5151-Azul marino-S-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul marino",
           "size": "S",
-          "stock": 70
+          "stock": 60
         },
         {
           "variation_id": "BOXE5151-Azul marino-Surtido-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul marino",
           "size": "Surtido",
-          "stock": 80
+          "stock": 70
         },
         {
           "variation_id": "BOXE5151-Azul marino-XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul marino",
           "size": "XL",
-          "stock": 40
+          "stock": 30
         },
         {
           "variation_id": "BOXE5151-Azul marino-XXL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul marino",
           "size": "XXL",
-          "stock": 10
+          "stock": 0
         },
         {
           "variation_id": "BOXE5151-Azul-3XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul",
           "size": "3XL",
-          "stock": 20
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul-4XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul",
           "size": "4XL",
-          "stock": 9
+          "stock": 0
         },
         {
           "variation_id": "BOXE5151-Azul-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul",
           "size": "L",
-          "stock": 40
+          "stock": 30
         },
         {
           "variation_id": "BOXE5151-Azul-M-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul",
           "size": "M",
-          "stock": 50
+          "stock": 40
         },
         {
           "variation_id": "BOXE5151-Azul-S-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul",
           "size": "S",
-          "stock": 50
+          "stock": 40
         },
         {
           "variation_id": "BOXE5151-Azul-Surtido-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul",
           "size": "Surtido",
-          "stock": 70
+          "stock": 60
         },
         {
           "variation_id": "BOXE5151-Azul-XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul",
           "size": "XL",
-          "stock": 30
+          "stock": 20
         },
         {
           "variation_id": "BOXE5151-Azul-XXL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Azul",
           "size": "XXL",
-          "stock": 5
+          "stock": 0
         },
         {
           "variation_id": "BOXE5151-Gris-3XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "3XL",
-          "stock": 40
+          "stock": 30
         },
         {
           "variation_id": "BOXE5151-Gris-4XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "4XL",
-          "stock": 30
+          "stock": 20
         },
         {
           "variation_id": "BOXE5151-Gris-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "L",
-          "stock": 60
+          "stock": 50
         },
         {
           "variation_id": "BOXE5151-Gris-M-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "M",
-          "stock": 70
+          "stock": 60
         },
         {
           "variation_id": "BOXE5151-Gris-S-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "S",
-          "stock": 80
+          "stock": 70
         },
         {
           "variation_id": "BOXE5151-Gris-Surtido-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "Surtido",
-          "stock": 90
+          "stock": 80
         },
         {
           "variation_id": "BOXE5151-Gris-XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "XL",
-          "stock": 50
+          "stock": 40
         },
         {
           "variation_id": "BOXE5151-Gris-XXL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Gris",
           "size": "XXL",
-          "stock": 20
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Rojo-3XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rojo",
           "size": "3XL",
-          "stock": 50
+          "stock": 40
         },
         {
           "variation_id": "BOXE5151-Rojo-4XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rojo",
           "size": "4XL",
-          "stock": 40
+          "stock": 30
         },
         {
           "variation_id": "BOXE5151-Rojo-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rojo",
           "size": "L",
-          "stock": 70
+          "stock": 60
         },
         {
           "variation_id": "BOXE5151-Rojo-M-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rojo",
           "size": "M",
-          "stock": 80
+          "stock": 70
         },
         {
           "variation_id": "BOXE5151-Rojo-S-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rojo",
           "size": "S",
-          "stock": 90
+          "stock": 80
         },
         {
           "variation_id": "BOXE5151-Rojo-Surtido-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rojo",
           "size": "Surtido",
-          "stock": 100
+          "stock": 90
         },
         {
           "variation_id": "BOXE5151-Rojo-XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rojo",
           "size": "XL",
-          "stock": 60
+          "stock": 50
         },
         {
           "variation_id": "BOXE5151-Rojo-XXL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Rojo",
           "size": "XXL",
-          "stock": 30
+          "stock": 20
         },
         {
           "variation_id": "BOXE5151-Surtido-3XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "3XL",
-          "stock": 10
+          "stock": 0
         },
         {
           "variation_id": "BOXE5151-Surtido-4XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "4XL",
-          "stock": 5
+          "stock": 0
         },
         {
           "variation_id": "BOXE5151-Surtido-L-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "L",
-          "stock": 29
+          "stock": 19
         },
         {
           "variation_id": "BOXE5151-Surtido-M-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "M",
-          "stock": 39
+          "stock": 29
         },
         {
           "variation_id": "BOXE5151-Surtido-S-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "S",
-          "stock": 47
+          "stock": 37
         },
         {
           "variation_id": "BOXE5151-Surtido-Surtido-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 36
+          "stock": 26
         },
         {
           "variation_id": "BOXE5151-Surtido-XL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "XL",
-          "stock": 20
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Surtido-XXL-Skypia Underwear",
           "store_id": "Skypia Underwear",
           "color": "Surtido",
           "size": "XXL",
-          "stock": 5
+          "stock": 0
         },
         {
           "variation_id": "BOXE5151-Surtido-Surtido-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Surtido",
           "size": "Surtido",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Surtido-S-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Surtido",
           "size": "S",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Surtido-M-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Surtido",
           "size": "M",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Surtido-L-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Surtido",
           "size": "L",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Surtido-XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Surtido",
           "size": "XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Surtido-XXL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Surtido",
           "size": "XXL",
-          "stock": 0
+          "stock": 5
         },
         {
           "variation_id": "BOXE5151-Surtido-3XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Surtido",
           "size": "3XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Surtido-4XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Surtido",
           "size": "4XL",
-          "stock": 0
+          "stock": 5
         },
         {
           "variation_id": "BOXE5151-Rojo-Surtido-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Rojo",
           "size": "Surtido",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Rojo-S-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Rojo",
           "size": "S",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Rojo-M-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Rojo",
           "size": "M",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Rojo-L-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Rojo",
           "size": "L",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Rojo-XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Rojo",
           "size": "XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Rojo-XXL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Rojo",
           "size": "XXL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Rojo-3XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Rojo",
           "size": "3XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Rojo-4XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Rojo",
           "size": "4XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul-Surtido-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul",
           "size": "Surtido",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul-S-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul",
           "size": "S",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul-M-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul",
           "size": "M",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul-L-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul",
           "size": "L",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul-XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul",
           "size": "XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul-XXL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul",
           "size": "XXL",
-          "stock": 0
+          "stock": 5
         },
         {
           "variation_id": "BOXE5151-Azul-3XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul",
           "size": "3XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul-4XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul",
           "size": "4XL",
-          "stock": 0
+          "stock": 9
         },
         {
           "variation_id": "BOXE5151-Gris-Surtido-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Gris",
           "size": "Surtido",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Gris-S-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Gris",
           "size": "S",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Gris-M-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Gris",
           "size": "M",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Gris-L-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Gris",
           "size": "L",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Gris-XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Gris",
           "size": "XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Gris-XXL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Gris",
           "size": "XXL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Gris-3XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Gris",
           "size": "3XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Gris-4XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Gris",
           "size": "4XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-Surtido-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul marino",
           "size": "Surtido",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-S-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul marino",
           "size": "S",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-M-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul marino",
           "size": "M",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-L-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul marino",
           "size": "L",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul marino",
           "size": "XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-XXL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul marino",
           "size": "XXL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-3XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul marino",
           "size": "3XL",
-          "stock": 0
+          "stock": 10
         },
         {
           "variation_id": "BOXE5151-Azul marino-4XL-Skypia Underwear 2",
           "store_id": "Skypia Underwear 2",
           "color": "Azul marino",
           "size": "4XL",
-          "stock": 0
+          "stock": 10
         }
       ],
       "prices": [
