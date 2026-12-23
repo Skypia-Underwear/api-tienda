@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:01:39.517Z",
-  "timestamp_ms": 1797944626348,
+  "generated_at": "2026-12-23T01:16:44.943Z",
+  "timestamp_ms": 1797988802392,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -14538,6 +14538,847 @@
       ],
       "lastUpdate": "2026-12-21T03:41:52.226Z",
       "fecha_creacion": ""
+    },
+    {
+      "id": "BERM7014",
+      "sku": "56",
+      "secondarySku": "56",
+      "model": "Cargo c/cinturon",
+      "name": "Cargo c/cinturon",
+      "price": 23000,
+      "minor_surcharge": 0,
+      "category": "Bermuda",
+      "categoryName": "Bermuda",
+      "parentCategory": "INDUMENTARIA",
+      "brand": "YD",
+      "gender": "HOMBRE",
+      "season": "VERANO",
+      "style": "Liso",
+      "material": "Gabardina",
+      "ageGroup": "ADULTOS",
+      "sizes": "Surtido, 40, 42, 44, 46, 48, 50, 52",
+      "colors": "Surtido, Gris claro, Negro, Verde Militar, Azul marino, Bison, Beige",
+      "image": "https://drive.google.com/thumbnail?id=1TLCQpyfSJmdPirZZxKMt7egKXnqyxji-&sz=s600-rw",
+      "variations": [
+        {
+          "variation_id": "BERM7014-Surtido-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Surtido-40-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "40",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Surtido-42-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "42",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Surtido-44-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "44",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Surtido-46-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "46",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Surtido-48-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "48",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Surtido-50-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "50",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Surtido-52-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Surtido",
+          "size": "52",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-40-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "40",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-42-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "42",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-44-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "44",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-46-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "46",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-48-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "48",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-50-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "50",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-52-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Gris claro",
+          "size": "52",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Negro-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Negro-40-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "40",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Negro-42-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "42",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Negro-44-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "44",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Negro-46-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "46",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Negro-48-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "48",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Negro-50-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "50",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Negro-52-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Negro",
+          "size": "52",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde Militar",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-40-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde Militar",
+          "size": "40",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-42-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde Militar",
+          "size": "42",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-44-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde Militar",
+          "size": "44",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-46-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde Militar",
+          "size": "46",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-48-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde Militar",
+          "size": "48",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-50-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde Militar",
+          "size": "50",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-52-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Verde Militar",
+          "size": "52",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul marino",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-40-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul marino",
+          "size": "40",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-42-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul marino",
+          "size": "42",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-44-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul marino",
+          "size": "44",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-46-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul marino",
+          "size": "46",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-48-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul marino",
+          "size": "48",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-50-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul marino",
+          "size": "50",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-52-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Azul marino",
+          "size": "52",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Bison-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Bison-40-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "40",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Bison-42-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "42",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Bison-44-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "44",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Bison-46-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "46",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Bison-48-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "48",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Bison-50-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "50",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Bison-52-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Bison",
+          "size": "52",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Beige-Surtido-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "Surtido",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Beige-40-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "40",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Beige-42-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "42",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Beige-44-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "44",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Beige-46-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "46",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Beige-48-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "48",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Beige-50-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "50",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Beige-52-Skypia Underwear",
+          "store_id": "Skypia Underwear",
+          "color": "Beige",
+          "size": "52",
+          "stock": 10
+        },
+        {
+          "variation_id": "BERM7014-Surtido-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Surtido-40-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Surtido-42-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Surtido-44-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Surtido-46-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Surtido-48-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "48",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Surtido-50-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "50",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Surtido-52-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Surtido",
+          "size": "52",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-40-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-42-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-44-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-46-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-48-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "48",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-50-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "50",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Gris claro-52-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Gris claro",
+          "size": "52",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Negro-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Negro-40-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Negro-42-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Negro-44-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Negro-46-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Negro-48-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "48",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Negro-50-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "50",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Negro-52-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Negro",
+          "size": "52",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde Militar",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-40-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde Militar",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-42-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde Militar",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-44-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde Militar",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-46-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde Militar",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-48-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde Militar",
+          "size": "48",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-50-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde Militar",
+          "size": "50",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Verde Militar-52-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Verde Militar",
+          "size": "52",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-40-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-42-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-44-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-46-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-48-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "48",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-50-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "50",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Azul marino-52-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Azul marino",
+          "size": "52",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Bison-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Bison-40-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Bison-42-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Bison-44-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Bison-46-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Bison-48-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "48",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Bison-50-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "50",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Bison-52-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Bison",
+          "size": "52",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Beige-Surtido-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "Surtido",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Beige-40-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "40",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Beige-42-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "42",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Beige-44-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "44",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Beige-46-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "46",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Beige-48-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "48",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Beige-50-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "50",
+          "stock": 0
+        },
+        {
+          "variation_id": "BERM7014-Beige-52-Skypia Underwear 2",
+          "store_id": "Skypia Underwear 2",
+          "color": "Beige",
+          "size": "52",
+          "stock": 0
+        }
+      ],
+      "prices": [
+        {
+          "id": "BERM7014-Menor",
+          "variedad_id": "BERM7014-Menor",
+          "nombre": "Menor",
+          "variedad": "Menor",
+          "precio": 35000,
+          "precio_unitario": 35000,
+          "cantidad_minima": 1,
+          "visible": true
+        },
+        {
+          "id": "BERM7014-Docena",
+          "variedad_id": "BERM7014-Docena",
+          "nombre": "Docena",
+          "variedad": "Docena",
+          "precio": 28000,
+          "precio_unitario": 28000,
+          "cantidad_minima": 12,
+          "visible": true
+        },
+        {
+          "id": "BERM7014-Curva",
+          "variedad_id": "BERM7014-Curva",
+          "nombre": "Curva",
+          "variedad": "Curva",
+          "precio": 30000,
+          "precio_unitario": 30000,
+          "cantidad_minima": 7,
+          "visible": true
+        }
+      ],
+      "lastUpdate": "2026-12-23T00:07:44.625Z",
+      "fecha_creacion": ""
     }
   ],
   "clients": [
@@ -16942,6 +17783,38 @@
         "precio": 9300,
         "precio_unitario": 9300,
         "cantidad_minima": 4,
+        "visible": true
+      }
+    ],
+    "BERM7014": [
+      {
+        "id": "BERM7014-Menor",
+        "variedad_id": "BERM7014-Menor",
+        "nombre": "Menor",
+        "variedad": "Menor",
+        "precio": 35000,
+        "precio_unitario": 35000,
+        "cantidad_minima": 1,
+        "visible": true
+      },
+      {
+        "id": "BERM7014-Docena",
+        "variedad_id": "BERM7014-Docena",
+        "nombre": "Docena",
+        "variedad": "Docena",
+        "precio": 28000,
+        "precio_unitario": 28000,
+        "cantidad_minima": 12,
+        "visible": true
+      },
+      {
+        "id": "BERM7014-Curva",
+        "variedad_id": "BERM7014-Curva",
+        "nombre": "Curva",
+        "variedad": "Curva",
+        "precio": 30000,
+        "precio_unitario": 30000,
+        "cantidad_minima": 7,
         "visible": true
       }
     ]
