@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T13:31:46.468Z",
-  "timestamp_ms": 1798032805331,
+  "generated_at": "2026-12-24T13:31:44.547Z",
+  "timestamp_ms": 1798119229017,
   "stores": {
     "Skypia Underwear": {
       "name": "Skypia Underwear",
@@ -14312,7 +14312,7 @@
           "store_id": "Skypia Underwear",
           "color": "Marron",
           "size": "M",
-          "stock": 10
+          "stock": 9
         },
         {
           "variation_id": "MUSC1570-Marron-L-Skypia Underwear",
