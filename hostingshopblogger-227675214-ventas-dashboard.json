@@ -3562,7 +3562,7 @@
         "saleMode": "MANUAL",
         "allowNegativeStock": true,
         "ticketFormat": "Formato Tabla",
-        "printerIp": "192.168.1.35",
+        "printerIp": "192.168.1.36",
         "puntoVentaAfip": 1,
         "facturacionHabilitada": false,
         "afipUserToken": "",
@@ -3785,5 +3785,5 @@
     "MUSC1570": "https://drive.google.com/thumbnail?id=19IcNDuRa9MtbZRj8Lao4iOH7YIwUYMBW&sz=s600-rw",
     "BERM7014": "https://drive.google.com/thumbnail?id=1TLCQpyfSJmdPirZZxKMt7egKXnqyxji-&sz=s600-rw"
   },
-  "timestamp_ms": 1798093515995
+  "timestamp_ms": 1798190714600
 }
